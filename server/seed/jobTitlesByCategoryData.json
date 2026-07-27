@@ -1,0 +1,3244 @@
+{
+  "agent_hourly": [
+    {
+      "code": "51044546",
+      "name": "Administrative Assistant I"
+    },
+    {
+      "code": "51086300",
+      "name": "Administrative Assistant II"
+    },
+    {
+      "code": "52000000",
+      "name": "Agent"
+    },
+    {
+      "code": "52000385",
+      "name": "Agent SME"
+    },
+    {
+      "code": "51084920",
+      "name": "Agent Team Lead"
+    },
+    {
+      "code": "52000552",
+      "name": "Agent Team Lead - Training"
+    },
+    {
+      "code": "52000021",
+      "name": "Client Specialist"
+    },
+    {
+      "code": "52000022",
+      "name": "Collections Specialist"
+    },
+    {
+      "code": "51004739",
+      "name": "Engagement Planner I"
+    },
+    {
+      "code": "51020252",
+      "name": "Facilities Assistant"
+    },
+    {
+      "code": "52000607",
+      "name": "Inside Sales Representative I"
+    },
+    {
+      "code": "51016450",
+      "name": "Maintenance Technician I"
+    },
+    {
+      "code": "52000529",
+      "name": "Mentor"
+    },
+    {
+      "code": "52000113",
+      "name": "Operations Specialist"
+    },
+    {
+      "code": "52000227",
+      "name": "Quality Analyst - Call Center"
+    },
+    {
+      "code": "52000123",
+      "name": "Senior Agent"
+    },
+    {
+      "code": "52000386",
+      "name": "Senior Agent SME"
+    },
+    {
+      "code": "51084919",
+      "name": "Senior Agent Team Lead"
+    },
+    {
+      "code": "52000553",
+      "name": "Senior Agent Team Lead - Training"
+    },
+    {
+      "code": "52000165",
+      "name": "Specialist"
+    },
+    {
+      "code": "52000387",
+      "name": "Specialist SME"
+    },
+    {
+      "code": "51084918",
+      "name": "Specialist Team Lead"
+    },
+    {
+      "code": "52000554",
+      "name": "Specialist Team Lead - Training"
+    },
+    {
+      "code": "52000179",
+      "name": "Trainee"
+    },
+    {
+      "code": "51004738",
+      "name": "Workforce Management Associate"
+    }
+  ],
+  "exempt_salaried": [
+    {
+      "code": "52000271",
+      "name": "Account Development Administrator"
+    },
+    {
+      "code": "52000596",
+      "name": "Account Executive"
+    },
+    {
+      "code": "52000597",
+      "name": "Account Executive II"
+    },
+    {
+      "code": "52000598",
+      "name": "Account Executive III"
+    },
+    {
+      "code": "51302942",
+      "name": "Account Manager"
+    },
+    {
+      "code": "51016107",
+      "name": "Accountant I"
+    },
+    {
+      "code": "51084623",
+      "name": "Accountant II"
+    },
+    {
+      "code": "51579497",
+      "name": "Accountant III"
+    },
+    {
+      "code": "52000276",
+      "name": "Accounting Analyst"
+    },
+    {
+      "code": "52000599",
+      "name": "Accounting Analyst III"
+    },
+    {
+      "code": "51016109",
+      "name": "Accounting Clerk"
+    },
+    {
+      "code": "51016456",
+      "name": "Accounts Payable Analyst I"
+    },
+    {
+      "code": "51030559",
+      "name": "Accounts Payable Analyst II"
+    },
+    {
+      "code": "51016457",
+      "name": "Accounts Payable Clerk"
+    },
+    {
+      "code": "51016459",
+      "name": "Accounts Receivable Analyst I"
+    },
+    {
+      "code": "52000617",
+      "name": "Acting Assistant Manager"
+    },
+    {
+      "code": "52000551",
+      "name": "Acting Operations Manager"
+    },
+    {
+      "code": "52000498",
+      "name": "Active Learning Coordinator I"
+    },
+    {
+      "code": "52000676",
+      "name": "Administrative Assistant III"
+    },
+    {
+      "code": "51039618",
+      "name": "Administrative Supervisor"
+    },
+    {
+      "code": "52000612",
+      "name": "Analytics Manager Digital Recruiting"
+    },
+    {
+      "code": "51016325",
+      "name": "Application Administrator I"
+    },
+    {
+      "code": "51083958",
+      "name": "Application Administrator II"
+    },
+    {
+      "code": "51083919",
+      "name": "Application Administrator III"
+    },
+    {
+      "code": "52000455",
+      "name": "Application Configuration Specialist II"
+    },
+    {
+      "code": "52000456",
+      "name": "Application Virtualization Engineer II"
+    },
+    {
+      "code": "51049670",
+      "name": "Assistant Accountant"
+    },
+    {
+      "code": "52000524",
+      "name": "Assistant Creative Manager"
+    },
+    {
+      "code": "51111028",
+      "name": "Assistant Manager Accounting"
+    },
+    {
+      "code": "52000002",
+      "name": "Assistant Manager Accounts Payable"
+    },
+    {
+      "code": "52000004",
+      "name": "Assistant Manager Admin"
+    },
+    {
+      "code": "52000288",
+      "name": "Assistant Manager Business Analysts"
+    },
+    {
+      "code": "52000005",
+      "name": "Assistant Manager Client Services"
+    },
+    {
+      "code": "52000578",
+      "name": "Assistant Manager Compensation"
+    },
+    {
+      "code": "52000624",
+      "name": "Assistant Manager Digital Recruiting"
+    },
+    {
+      "code": "51110230",
+      "name": "Assistant Manager Facilities"
+    },
+    {
+      "code": "52000007",
+      "name": "Assistant Manager Finance"
+    },
+    {
+      "code": "52000006",
+      "name": "Assistant Manager Funds Control"
+    },
+    {
+      "code": "51084582",
+      "name": "Assistant Manager HR"
+    },
+    {
+      "code": "52000307",
+      "name": "Assistant Manager HR Benefits"
+    },
+    {
+      "code": "52000008",
+      "name": "Assistant Manager HR Information Systems"
+    },
+    {
+      "code": "51084917",
+      "name": "Assistant Manager IT"
+    },
+    {
+      "code": "52000009",
+      "name": "Assistant Manager Management Information Systems"
+    },
+    {
+      "code": "52000376",
+      "name": "Assistant Manager Operations - Back Office"
+    },
+    {
+      "code": "52000010",
+      "name": "Assistant Manager Operations - Call Center"
+    },
+    {
+      "code": "52000377",
+      "name": "Assistant Manager Operations - Care"
+    },
+    {
+      "code": "52000378",
+      "name": "Assistant Manager Operations - Collection"
+    },
+    {
+      "code": "52000504",
+      "name": "Assistant Manager Operations - Sales"
+    },
+    {
+      "code": "52000011",
+      "name": "Assistant Manager Processing"
+    },
+    {
+      "code": "52000012",
+      "name": "Assistant Manager Quality - Call Center"
+    },
+    {
+      "code": "52000013",
+      "name": "Assistant Manager Regulatory Compliance"
+    },
+    {
+      "code": "52000302",
+      "name": "Assistant Manager Security"
+    },
+    {
+      "code": "52000309",
+      "name": "Assistant Manager Training and Quality"
+    },
+    {
+      "code": "51016577",
+      "name": "Assistant Manager Workforce Management"
+    },
+    {
+      "code": "52000356",
+      "name": "Assistant Manager Workforce Management - Planning"
+    },
+    {
+      "code": "52000358",
+      "name": "Assistant Manager Workforce Management - Reporting & Analytics"
+    },
+    {
+      "code": "52000357",
+      "name": "Assistant Manager Workforce Management - Scheduling"
+    },
+    {
+      "code": "52000300",
+      "name": "Assistant Marketing Manager"
+    },
+    {
+      "code": "52000615",
+      "name": "Assistant Product Manager"
+    },
+    {
+      "code": "52000369",
+      "name": "Assistant Recruiting Manager"
+    },
+    {
+      "code": "51063374",
+      "name": "Assistant Site Controller"
+    },
+    {
+      "code": "52000015",
+      "name": "Assistant Treasurer"
+    },
+    {
+      "code": "52000274",
+      "name": "Associate Accounting"
+    },
+    {
+      "code": "52000285",
+      "name": "Associate Accounts Payable"
+    },
+    {
+      "code": "52000016",
+      "name": "Associate Accounts Receivable"
+    },
+    {
+      "code": "52000017",
+      "name": "Associate Billing"
+    },
+    {
+      "code": "52000268",
+      "name": "Associate Funds Control"
+    },
+    {
+      "code": "52000018",
+      "name": "Billing Analyst"
+    },
+    {
+      "code": "52000556",
+      "name": "BPO Solutions Architect"
+    },
+    {
+      "code": "52000557",
+      "name": "BPO Solutions Coordinator"
+    },
+    {
+      "code": "52000558",
+      "name": "BPO Solutions Performance Analyst"
+    },
+    {
+      "code": "51118465",
+      "name": "Business Administrator"
+    },
+    {
+      "code": "51016460",
+      "name": "Business Analyst I"
+    },
+    {
+      "code": "51016461",
+      "name": "Business Analyst II"
+    },
+    {
+      "code": "51016462",
+      "name": "Business Analyst III"
+    },
+    {
+      "code": "51016148",
+      "name": "Business Development Analyst"
+    },
+    {
+      "code": "51058534",
+      "name": "Business Development Project Administrator"
+    },
+    {
+      "code": "52000600",
+      "name": "Business Development Representative"
+    },
+    {
+      "code": "51212836",
+      "name": "Business Intelligence Analyst I"
+    },
+    {
+      "code": "51212837",
+      "name": "Business Intelligence Analyst II"
+    },
+    {
+      "code": "51212838",
+      "name": "Business Intelligence Analyst III"
+    },
+    {
+      "code": "52000423",
+      "name": "Business Intelligence Developer II"
+    },
+    {
+      "code": "52000426",
+      "name": "Business Intelligence Developer III"
+    },
+    {
+      "code": "51071702",
+      "name": "Business Systems Analyst I"
+    },
+    {
+      "code": "51260716",
+      "name": "Business Systems Analyst II"
+    },
+    {
+      "code": "51260718",
+      "name": "Business Systems Analyst III"
+    },
+    {
+      "code": "52000516",
+      "name": "Chief Administrative Officer"
+    },
+    {
+      "code": "52000595",
+      "name": "Chief Business Officer"
+    },
+    {
+      "code": "52000530",
+      "name": "Chief Commercial Officer"
+    },
+    {
+      "code": "52000542",
+      "name": "Chief Culture Officer"
+    },
+    {
+      "code": "52000659",
+      "name": "Chief Digital Officer"
+    },
+    {
+      "code": "52000660",
+      "name": "Chief Financial Officer"
+    },
+    {
+      "code": "52000670",
+      "name": "Chief Growth Officer"
+    },
+    {
+      "code": "51690608",
+      "name": "Chief Information Security Officer"
+    },
+    {
+      "code": "52000664",
+      "name": "Chief Legal Officer"
+    },
+    {
+      "code": "52000313",
+      "name": "Chief of Staff"
+    },
+    {
+      "code": "52000658",
+      "name": "Chief of Staff IT"
+    },
+    {
+      "code": "52000654",
+      "name": "Chief of Staff Operations"
+    },
+    {
+      "code": "52000653",
+      "name": "Chief of Staff Sales"
+    },
+    {
+      "code": "52000680",
+      "name": "Chief of Staff to the Chief Administration Officer"
+    },
+    {
+      "code": "52000661",
+      "name": "Chief Operations Officer"
+    },
+    {
+      "code": "52000662",
+      "name": "Chief People Officer"
+    },
+    {
+      "code": "52000663",
+      "name": "Chief Sales Officer"
+    },
+    {
+      "code": "52000019",
+      "name": "Client Account Specialist I"
+    },
+    {
+      "code": "52000020",
+      "name": "Client Account Specialist II"
+    },
+    {
+      "code": "52000601",
+      "name": "Client Success Manager"
+    },
+    {
+      "code": "52000602",
+      "name": "Client Success Specialist"
+    },
+    {
+      "code": "52000321",
+      "name": "Coaching and Development Coordinator II"
+    },
+    {
+      "code": "52000332",
+      "name": "Communications Associate"
+    },
+    {
+      "code": "52000569",
+      "name": "Communications Manager"
+    },
+    {
+      "code": "52000286",
+      "name": "Compensation Analyst I"
+    },
+    {
+      "code": "51016932",
+      "name": "Compensation Analyst II"
+    },
+    {
+      "code": "52000287",
+      "name": "Compensation Analyst III"
+    },
+    {
+      "code": "52000235",
+      "name": "Compliance Analyst I"
+    },
+    {
+      "code": "52000236",
+      "name": "Compliance Analyst II"
+    },
+    {
+      "code": "52000237",
+      "name": "Compliance Analyst III"
+    },
+    {
+      "code": "52000609",
+      "name": "Content Marketing Associate"
+    },
+    {
+      "code": "52000608",
+      "name": "Content Marketing Manager"
+    },
+    {
+      "code": "52000580",
+      "name": "Content Strategist & Knowledge Analyst"
+    },
+    {
+      "code": "52000306",
+      "name": "Content Writer - Marketing"
+    },
+    {
+      "code": "52000024",
+      "name": "Copywriter"
+    },
+    {
+      "code": "51016288",
+      "name": "Corporate Counsel"
+    },
+    {
+      "code": "52000366",
+      "name": "Corporate Recruiter I"
+    },
+    {
+      "code": "52000367",
+      "name": "Corporate Recruiter II"
+    },
+    {
+      "code": "52000368",
+      "name": "Corporate Recruiter III"
+    },
+    {
+      "code": "52000594",
+      "name": "Corporate Recruiting Supervisor"
+    },
+    {
+      "code": "52000026",
+      "name": "Corporate Trainer I"
+    },
+    {
+      "code": "52000027",
+      "name": "Corporate Trainer II"
+    },
+    {
+      "code": "52000028",
+      "name": "Corporate Trainer III"
+    },
+    {
+      "code": "51188354",
+      "name": "Cost Analyst"
+    },
+    {
+      "code": "52000583",
+      "name": "Creative Director"
+    },
+    {
+      "code": "52000294",
+      "name": "Creative Manager"
+    },
+    {
+      "code": "52000029",
+      "name": "Customer Integrations Project Manager I"
+    },
+    {
+      "code": "52000030",
+      "name": "Customer Integrations Project Manager II"
+    },
+    {
+      "code": "52000421",
+      "name": "Data Cloud Engineer I"
+    },
+    {
+      "code": "52000424",
+      "name": "Data Cloud Engineer II"
+    },
+    {
+      "code": "52000610",
+      "name": "Data Cloud Engineer III"
+    },
+    {
+      "code": "52000447",
+      "name": "Data Integration Engineer I"
+    },
+    {
+      "code": "52000457",
+      "name": "Data Integration Engineer II"
+    },
+    {
+      "code": "52000468",
+      "name": "Data Integration Engineer III"
+    },
+    {
+      "code": "52000475",
+      "name": "Data Integration Engineer IV"
+    },
+    {
+      "code": "52000448",
+      "name": "Data Integration Specialist I"
+    },
+    {
+      "code": "52000458",
+      "name": "Data Integration Specialist II"
+    },
+    {
+      "code": "52000469",
+      "name": "Data Integration Specialist III"
+    },
+    {
+      "code": "52000031",
+      "name": "Data Scientist I"
+    },
+    {
+      "code": "52000032",
+      "name": "Data Scientist II"
+    },
+    {
+      "code": "52000033",
+      "name": "Data Scientist III"
+    },
+    {
+      "code": "51016198",
+      "name": "Database Administrator"
+    },
+    {
+      "code": "52000449",
+      "name": "Database Administrator I"
+    },
+    {
+      "code": "52000531",
+      "name": "Database Administrator II"
+    },
+    {
+      "code": "52000470",
+      "name": "Database Administrator III"
+    },
+    {
+      "code": "51046828",
+      "name": "Database Analyst I"
+    },
+    {
+      "code": "51084202",
+      "name": "Database Analyst II"
+    },
+    {
+      "code": "51083908",
+      "name": "Database Analyst III"
+    },
+    {
+      "code": "52000425",
+      "name": "Database Developer II"
+    },
+    {
+      "code": "52000486",
+      "name": "Database Specialist"
+    },
+    {
+      "code": "52000471",
+      "name": "Datacenter Technician III"
+    },
+    {
+      "code": "52000034",
+      "name": "Desktop Support Analyst"
+    },
+    {
+      "code": "52000450",
+      "name": "Desktop Technician I"
+    },
+    {
+      "code": "52000459",
+      "name": "Desktop Technician II"
+    },
+    {
+      "code": "52000641",
+      "name": "Desktop Technician III"
+    },
+    {
+      "code": "52000476",
+      "name": "Desktop Technician Supervisor"
+    },
+    {
+      "code": "52000482",
+      "name": "DevOps Director"
+    },
+    {
+      "code": "52000485",
+      "name": "DevOps Engineer"
+    },
+    {
+      "code": "52000480",
+      "name": "DevOps Manager"
+    },
+    {
+      "code": "52000490",
+      "name": "DevOps Specialist"
+    },
+    {
+      "code": "52000484",
+      "name": "DevOps Vice President"
+    },
+    {
+      "code": "52000296",
+      "name": "Digital Marketing Specialist I"
+    },
+    {
+      "code": "52000297",
+      "name": "Digital Marketing Specialist II"
+    },
+    {
+      "code": "52000614",
+      "name": "Digital Recruiting Reporting Analyst"
+    },
+    {
+      "code": "52000622",
+      "name": "Digital Recruiting Senior Reporting Analyst"
+    },
+    {
+      "code": "52000620",
+      "name": "Digital Recruiting Solutions Coordinator I"
+    },
+    {
+      "code": "52000621",
+      "name": "Digital Recruiting Solutions Coordinator II"
+    },
+    {
+      "code": "52000540",
+      "name": "Director - Performance Optimization"
+    },
+    {
+      "code": "52000545",
+      "name": "Director – Commercial Operations"
+    },
+    {
+      "code": "52000277",
+      "name": "Director Accounting"
+    },
+    {
+      "code": "52000035",
+      "name": "Director Accounts Payable"
+    },
+    {
+      "code": "52000036",
+      "name": "Director Accounts Receivable"
+    },
+    {
+      "code": "52000322",
+      "name": "Director Active Learning Design & Development"
+    },
+    {
+      "code": "52000618",
+      "name": "Director AI Deployment"
+    },
+    {
+      "code": "52000037",
+      "name": "Director Analytics"
+    },
+    {
+      "code": "52000038",
+      "name": "Director Applied Analytics"
+    },
+    {
+      "code": "52000039",
+      "name": "Director Assistant Controller"
+    },
+    {
+      "code": "52000040",
+      "name": "Director Billing"
+    },
+    {
+      "code": "51016171",
+      "name": "Director Business Development"
+    },
+    {
+      "code": "52000041",
+      "name": "Director Capacity Planning and Facilities Financial Planning and Analysis"
+    },
+    {
+      "code": "52000291",
+      "name": "Director Career and Leadership Development"
+    },
+    {
+      "code": "52000043",
+      "name": "Director Client Services"
+    },
+    {
+      "code": "51537919",
+      "name": "Director Compensation"
+    },
+    {
+      "code": "51382720",
+      "name": "Director Compliance"
+    },
+    {
+      "code": "52000044",
+      "name": "Director Controller"
+    },
+    {
+      "code": "52000045",
+      "name": "Director Corporate Controller"
+    },
+    {
+      "code": "52000374",
+      "name": "Director Corporate Counsel"
+    },
+    {
+      "code": "52000046",
+      "name": "Director Customer Integration"
+    },
+    {
+      "code": "52000416",
+      "name": "Director Data Science"
+    },
+    {
+      "code": "52000581",
+      "name": "Director Deal Process Administration"
+    },
+    {
+      "code": "52000514",
+      "name": "Director Demand Generation"
+    },
+    {
+      "code": "52000576",
+      "name": "Director Digital Recruiting"
+    },
+    {
+      "code": "52000417",
+      "name": "Director Digital Solutions"
+    },
+    {
+      "code": "52000625",
+      "name": "Director Employee Engagement"
+    },
+    {
+      "code": "52000665",
+      "name": "Director Events & Operations"
+    },
+    {
+      "code": "52000048",
+      "name": "Director Facilities Architecture and Construction"
+    },
+    {
+      "code": "52000049",
+      "name": "Director Facilities Engineering and Construction"
+    },
+    {
+      "code": "52000050",
+      "name": "Director Facilities Management"
+    },
+    {
+      "code": "51255430",
+      "name": "Director Financial Planning and Analysis"
+    },
+    {
+      "code": "52000522",
+      "name": "Director Financial Reporting"
+    },
+    {
+      "code": "51222552",
+      "name": "Director Financial Systems"
+    },
+    {
+      "code": "52000051",
+      "name": "Director Group Controller"
+    },
+    {
+      "code": "51084672",
+      "name": "Director HR"
+    },
+    {
+      "code": "52000252",
+      "name": "Director HR Information Systems"
+    },
+    {
+      "code": "51023857",
+      "name": "Director IT"
+    },
+    {
+      "code": "52000640",
+      "name": "Director IT Audit and Compliance"
+    },
+    {
+      "code": "52000394",
+      "name": "Director Leadership Development"
+    },
+    {
+      "code": "52000052",
+      "name": "Director Marketing Operations"
+    },
+    {
+      "code": "52000479",
+      "name": "Director of Communications"
+    },
+    {
+      "code": "52000512",
+      "name": "Director of Competitive Intelligence and Analyst Engagement"
+    },
+    {
+      "code": "52000323",
+      "name": "Director of Learning Systems"
+    },
+    {
+      "code": "52000652",
+      "name": "Director of Market and Competitive Intelligence"
+    },
+    {
+      "code": "52000517",
+      "name": "Director of Sales Enablement"
+    },
+    {
+      "code": "52000053",
+      "name": "Director Operations"
+    },
+    {
+      "code": "52000055",
+      "name": "Director Processing"
+    },
+    {
+      "code": "52000255",
+      "name": "Director Proposal Management"
+    },
+    {
+      "code": "51016489",
+      "name": "Director Purchasing"
+    },
+    {
+      "code": "52000056",
+      "name": "Director Quality - Call Center"
+    },
+    {
+      "code": "51275610",
+      "name": "Director Recruiting"
+    },
+    {
+      "code": "52000054",
+      "name": "Director Sales Operations"
+    },
+    {
+      "code": "52000393",
+      "name": "Director Support"
+    },
+    {
+      "code": "51084628",
+      "name": "Director Taxation"
+    },
+    {
+      "code": "52000392",
+      "name": "Director Training"
+    },
+    {
+      "code": "51216971",
+      "name": "Director Treasury"
+    },
+    {
+      "code": "52000260",
+      "name": "Director WAH Global Training Support and Solutions"
+    },
+    {
+      "code": "52000254",
+      "name": "Director Workforce Management"
+    },
+    {
+      "code": "52000348",
+      "name": "Director Workforce Management - Planning & Analytics"
+    },
+    {
+      "code": "52000515",
+      "name": "Document Management Specialist"
+    },
+    {
+      "code": "52000642",
+      "name": "Endpoint Administrator I"
+    },
+    {
+      "code": "52000643",
+      "name": "Endpoint Administrator II"
+    },
+    {
+      "code": "52000644",
+      "name": "Endpoint Administrator III"
+    },
+    {
+      "code": "51004740",
+      "name": "Engagement Planner II"
+    },
+    {
+      "code": "52000630",
+      "name": "Enterprise Architect"
+    },
+    {
+      "code": "51016931",
+      "name": "ENTERPRISE DATA STRATEGIST"
+    },
+    {
+      "code": "52000494",
+      "name": "Enterprise Development Specialist"
+    },
+    {
+      "code": "52000429",
+      "name": "Enterprise IT Asset Manager"
+    },
+    {
+      "code": "52000412",
+      "name": "Enterprise Reporting Manager"
+    },
+    {
+      "code": "51050468",
+      "name": "Enterprise Solutions Specialist I"
+    },
+    {
+      "code": "51050470",
+      "name": "Enterprise Solutions Specialist II"
+    },
+    {
+      "code": "51050472",
+      "name": "Enterprise Solutions Specialist III"
+    },
+    {
+      "code": "51583535",
+      "name": "Enterprise Technical Architect"
+    },
+    {
+      "code": "51016226",
+      "name": "Executive Administrative Assistant"
+    },
+    {
+      "code": "52000570",
+      "name": "Executive Vice President - Regional President"
+    },
+    {
+      "code": "52000062",
+      "name": "Executive Vice President and Chief Digital Officer"
+    },
+    {
+      "code": "52000063",
+      "name": "Executive Vice President and Chief Financial Officer"
+    },
+    {
+      "code": "51422839",
+      "name": "Executive Vice President and Chief HR Officer"
+    },
+    {
+      "code": "51016209",
+      "name": "Executive Vice President and Chief Operations Officer"
+    },
+    {
+      "code": "52000371",
+      "name": "Executive Vice President and Chief People Officer"
+    },
+    {
+      "code": "52000061",
+      "name": "Executive Vice President and Chief Sales Officer"
+    },
+    {
+      "code": "52000066",
+      "name": "Executive Vice President and General Counsel"
+    },
+    {
+      "code": "52000671",
+      "name": "Executive Vice President Finance"
+    },
+    {
+      "code": "52000657",
+      "name": "Executive Vice President Operations"
+    },
+    {
+      "code": "52000067",
+      "name": "Facilities Analyst"
+    },
+    {
+      "code": "51084693",
+      "name": "Facilities Services Coordinator"
+    },
+    {
+      "code": "51085869",
+      "name": "Finance Assistant"
+    },
+    {
+      "code": "51016102",
+      "name": "Financial Accountant"
+    },
+    {
+      "code": "51016103",
+      "name": "Financial Analyst I"
+    },
+    {
+      "code": "51060235",
+      "name": "Financial Analyst II"
+    },
+    {
+      "code": "51016106",
+      "name": "Financial Analyst III"
+    },
+    {
+      "code": "51300809",
+      "name": "Financial Controls Auditor I"
+    },
+    {
+      "code": "51301239",
+      "name": "Financial Controls Auditor II"
+    },
+    {
+      "code": "52000547",
+      "name": "Fraud Prevention and Physical Security Specialist"
+    },
+    {
+      "code": "52000070",
+      "name": "Funds Control Analyst"
+    },
+    {
+      "code": "52000656",
+      "name": "Global Vice President - IT"
+    },
+    {
+      "code": "52000650",
+      "name": "Global Vice President Corporate Optimization"
+    },
+    {
+      "code": "52000649",
+      "name": "Global Vice President Operations"
+    },
+    {
+      "code": "51078156",
+      "name": "Group Controller"
+    },
+    {
+      "code": "51049498",
+      "name": "HR Assistant"
+    },
+    {
+      "code": "52000673",
+      "name": "HR Data and Transformation Analyst"
+    },
+    {
+      "code": "51016224",
+      "name": "HR Generalist I"
+    },
+    {
+      "code": "51016225",
+      "name": "HR Generalist II"
+    },
+    {
+      "code": "51177776",
+      "name": "HR Generalist III"
+    },
+    {
+      "code": "52000280",
+      "name": "HR Information Systems Analyst I"
+    },
+    {
+      "code": "52000281",
+      "name": "HR Information Systems Analyst II"
+    },
+    {
+      "code": "52000282",
+      "name": "HR Information Systems Analyst III"
+    },
+    {
+      "code": "52000283",
+      "name": "HR Information Systems Program Manager"
+    },
+    {
+      "code": "52000508",
+      "name": "HR Project Coordinator I"
+    },
+    {
+      "code": "52000509",
+      "name": "HR Project Coordinator II"
+    },
+    {
+      "code": "52000510",
+      "name": "HR Project Coordinator III"
+    },
+    {
+      "code": "52000308",
+      "name": "HR Project Manager"
+    },
+    {
+      "code": "52000290",
+      "name": "HR Specialist"
+    },
+    {
+      "code": "52000460",
+      "name": "Incident Management Specialist II"
+    },
+    {
+      "code": "52000645",
+      "name": "Incident Management Specialist III"
+    },
+    {
+      "code": "52000324",
+      "name": "Instructional Designer"
+    },
+    {
+      "code": "51050702",
+      "name": "Intern"
+    },
+    {
+      "code": "52000072",
+      "name": "IT Analyst I"
+    },
+    {
+      "code": "52000073",
+      "name": "IT Analyst II"
+    },
+    {
+      "code": "52000074",
+      "name": "IT Analyst III"
+    },
+    {
+      "code": "52000075",
+      "name": "IT Analyst IV"
+    },
+    {
+      "code": "51084162",
+      "name": "IT Architect"
+    },
+    {
+      "code": "51084948",
+      "name": "IT Business Continuity Planner"
+    },
+    {
+      "code": "51091709",
+      "name": "IT Process Engineer I"
+    },
+    {
+      "code": "51091710",
+      "name": "IT Process Engineer II"
+    },
+    {
+      "code": "51083910",
+      "name": "IT Program Manager"
+    },
+    {
+      "code": "51023589",
+      "name": "IT Project Manager I"
+    },
+    {
+      "code": "51083917",
+      "name": "IT Project Manager II"
+    },
+    {
+      "code": "51083914",
+      "name": "IT Project Manager III"
+    },
+    {
+      "code": "51260558",
+      "name": "IT Remote Specialist I"
+    },
+    {
+      "code": "51260559",
+      "name": "IT Remote Specialist II"
+    },
+    {
+      "code": "51140778",
+      "name": "IT Security Analyst"
+    },
+    {
+      "code": "52000637",
+      "name": "IT Security Analyst II"
+    },
+    {
+      "code": "51462444",
+      "name": "IT Security Architect"
+    },
+    {
+      "code": "52000638",
+      "name": "IT Security Architect II"
+    },
+    {
+      "code": "51083960",
+      "name": "IT Security Engineer"
+    },
+    {
+      "code": "52000500",
+      "name": "IT Security Engineer III"
+    },
+    {
+      "code": "52000076",
+      "name": "IT Security Lead"
+    },
+    {
+      "code": "52000571",
+      "name": "IT Security Operations Analyst"
+    },
+    {
+      "code": "52000501",
+      "name": "IT SOC Engineer I"
+    },
+    {
+      "code": "51361039",
+      "name": "IT Technical Lead"
+    },
+    {
+      "code": "52000461",
+      "name": "ITSM Configuration Specialist II"
+    },
+    {
+      "code": "52000497",
+      "name": "Learning Analytics Coordinator I"
+    },
+    {
+      "code": "52000586",
+      "name": "Learning Specialist"
+    },
+    {
+      "code": "52000496",
+      "name": "Learning Systems Administrator I"
+    },
+    {
+      "code": "52000495",
+      "name": "Learning Systems Manager"
+    },
+    {
+      "code": "52000081",
+      "name": "Legal Assistant"
+    },
+    {
+      "code": "52000422",
+      "name": "Linguistic Data Analyst"
+    },
+    {
+      "code": "52000082",
+      "name": "Management Information Systems Specialist"
+    },
+    {
+      "code": "52000537",
+      "name": "Manager - Client Services"
+    },
+    {
+      "code": "51016110",
+      "name": "Manager Accounting"
+    },
+    {
+      "code": "52000083",
+      "name": "Manager Accounts Payable"
+    },
+    {
+      "code": "52000084",
+      "name": "Manager Accounts Receivable"
+    },
+    {
+      "code": "52000375",
+      "name": "Manager Administration"
+    },
+    {
+      "code": "52000430",
+      "name": "Manager Application Configuration"
+    },
+    {
+      "code": "52000085",
+      "name": "Manager Assistant Controller"
+    },
+    {
+      "code": "52000086",
+      "name": "Manager Billing"
+    },
+    {
+      "code": "52000521",
+      "name": "Manager Business Analysis"
+    },
+    {
+      "code": "51016464",
+      "name": "Manager Business Analysts"
+    },
+    {
+      "code": "51016151",
+      "name": "Manager Business Development"
+    },
+    {
+      "code": "51231575",
+      "name": "Manager Call Center Services"
+    },
+    {
+      "code": "52000088",
+      "name": "Manager Compliance"
+    },
+    {
+      "code": "51298843",
+      "name": "Manager Customer Care Services"
+    },
+    {
+      "code": "52000090",
+      "name": "Manager Customer Solutions"
+    },
+    {
+      "code": "52000431",
+      "name": "Manager Data Integration"
+    },
+    {
+      "code": "52000432",
+      "name": "Manager Database"
+    },
+    {
+      "code": "52000433",
+      "name": "Manager Desktop"
+    },
+    {
+      "code": "52000312",
+      "name": "Manager Dialer"
+    },
+    {
+      "code": "52000577",
+      "name": "Manager Digital Recruiting"
+    },
+    {
+      "code": "51016449",
+      "name": "Manager Facilities"
+    },
+    {
+      "code": "51016104",
+      "name": "Manager Finance"
+    },
+    {
+      "code": "52000092",
+      "name": "Manager Finance Reporting"
+    },
+    {
+      "code": "51126461",
+      "name": "Manager Financial Systems"
+    },
+    {
+      "code": "52000224",
+      "name": "Manager Funds Control"
+    },
+    {
+      "code": "51016276",
+      "name": "Manager HR"
+    },
+    {
+      "code": "52000267",
+      "name": "Manager HR Benefits"
+    },
+    {
+      "code": "51358573",
+      "name": "Manager HR Information Systems"
+    },
+    {
+      "code": "52000434",
+      "name": "Manager Incident Management"
+    },
+    {
+      "code": "51083909",
+      "name": "Manager Information Services"
+    },
+    {
+      "code": "51039777",
+      "name": "Manager IT"
+    },
+    {
+      "code": "52000094",
+      "name": "Manager IT Development"
+    },
+    {
+      "code": "52000396",
+      "name": "Manager Leadership Development"
+    },
+    {
+      "code": "52000096",
+      "name": "Manager Legal"
+    },
+    {
+      "code": "51579822",
+      "name": "Manager Maintenance"
+    },
+    {
+      "code": "52000435",
+      "name": "Manager Messaging & Collaboration Tools"
+    },
+    {
+      "code": "52000436",
+      "name": "Manager Network Services"
+    },
+    {
+      "code": "52000437",
+      "name": "Manager NOC IT"
+    },
+    {
+      "code": "52000390",
+      "name": "Manager of Quality and Compliance"
+    },
+    {
+      "code": "52000346",
+      "name": "Manager Operations - Back Office"
+    },
+    {
+      "code": "52000097",
+      "name": "Manager Operations - Call Center"
+    },
+    {
+      "code": "52000343",
+      "name": "Manager Operations - Care"
+    },
+    {
+      "code": "52000345",
+      "name": "Manager Operations - Chat"
+    },
+    {
+      "code": "52000344",
+      "name": "Manager Operations - Collection"
+    },
+    {
+      "code": "52000342",
+      "name": "Manager Operations - Sales"
+    },
+    {
+      "code": "51137985",
+      "name": "Manager Payroll"
+    },
+    {
+      "code": "52000305",
+      "name": "Manager Processing"
+    },
+    {
+      "code": "51570955",
+      "name": "Manager Quality - Call Center"
+    },
+    {
+      "code": "52000099",
+      "name": "Manager Recruiting"
+    },
+    {
+      "code": "51039785",
+      "name": "Manager Sales Marketing"
+    },
+    {
+      "code": "52000603",
+      "name": "Manager Sales Operations"
+    },
+    {
+      "code": "51024501",
+      "name": "Manager Security"
+    },
+    {
+      "code": "52000095",
+      "name": "Manager Security Operations"
+    },
+    {
+      "code": "52000438",
+      "name": "Manager Service Desk"
+    },
+    {
+      "code": "52000101",
+      "name": "Manager Site Controller"
+    },
+    {
+      "code": "51016200",
+      "name": "Manager Site IT"
+    },
+    {
+      "code": "52000102",
+      "name": "Manager Social Media"
+    },
+    {
+      "code": "51088142",
+      "name": "Manager Software Engineering"
+    },
+    {
+      "code": "52000232",
+      "name": "Manager Solutions"
+    },
+    {
+      "code": "52000103",
+      "name": "Manager Strategic Research and Business Intelligence"
+    },
+    {
+      "code": "52000315",
+      "name": "Manager Taxation"
+    },
+    {
+      "code": "51083913",
+      "name": "Manager Technology"
+    },
+    {
+      "code": "51016284",
+      "name": "Manager Training"
+    },
+    {
+      "code": "52000226",
+      "name": "Manager Training and Quality"
+    },
+    {
+      "code": "51084597",
+      "name": "Manager Treasury"
+    },
+    {
+      "code": "52000106",
+      "name": "Manager Workforce Management"
+    },
+    {
+      "code": "52000372",
+      "name": "Manager Workforce Management - Dialer"
+    },
+    {
+      "code": "52000353",
+      "name": "Manager Workforce Management - Planning"
+    },
+    {
+      "code": "52000355",
+      "name": "Manager Workforce Management - Reporting & Analytics"
+    },
+    {
+      "code": "52000352",
+      "name": "Manager Workforce Management - RTM"
+    },
+    {
+      "code": "52000354",
+      "name": "Manager Workforce Management - Scheduling"
+    },
+    {
+      "code": "52000591",
+      "name": "Market Research Analyst I"
+    },
+    {
+      "code": "52000525",
+      "name": "Market Research Analyst II"
+    },
+    {
+      "code": "52000301",
+      "name": "Marketing Manager"
+    },
+    {
+      "code": "52000582",
+      "name": "Marketing Project Manager"
+    },
+    {
+      "code": "52000298",
+      "name": "Marketing Specialist I"
+    },
+    {
+      "code": "52000299",
+      "name": "Marketing Specialist II"
+    },
+    {
+      "code": "52000526",
+      "name": "Mentor Coach"
+    },
+    {
+      "code": "52000527",
+      "name": "Mentor Manager"
+    },
+    {
+      "code": "52000451",
+      "name": "Messaging & Collaboration Tools   Specialist I"
+    },
+    {
+      "code": "52000462",
+      "name": "Messaging & Collaboration Tools Specialist II"
+    },
+    {
+      "code": "52000541",
+      "name": "Messaging & Collaboration Tools Specialist III"
+    },
+    {
+      "code": "51305820",
+      "name": "Multimedia Coordinator"
+    },
+    {
+      "code": "52000292",
+      "name": "Multimedia Designer I"
+    },
+    {
+      "code": "52000293",
+      "name": "Multimedia Designer II"
+    },
+    {
+      "code": "51016265",
+      "name": "Network Administrator I"
+    },
+    {
+      "code": "52000108",
+      "name": "Network Administrator II"
+    },
+    {
+      "code": "51016266",
+      "name": "Network Engineer I"
+    },
+    {
+      "code": "51023988",
+      "name": "Network Engineer II"
+    },
+    {
+      "code": "51083912",
+      "name": "Network Engineer III"
+    },
+    {
+      "code": "51271004",
+      "name": "Network Operations Center Engineer I"
+    },
+    {
+      "code": "52000109",
+      "name": "Network Operations Center Engineer II"
+    },
+    {
+      "code": "52000110",
+      "name": "Network Operations Center Engineer III"
+    },
+    {
+      "code": "52000452",
+      "name": "NOC Engineer I"
+    },
+    {
+      "code": "52000463",
+      "name": "NOC Engineer II"
+    },
+    {
+      "code": "52000472",
+      "name": "NOC Engineer III"
+    },
+    {
+      "code": "52000111",
+      "name": "Office Manager"
+    },
+    {
+      "code": "52000363",
+      "name": "Onboarding Specialist I"
+    },
+    {
+      "code": "52000364",
+      "name": "Onboarding Specialist II"
+    },
+    {
+      "code": "52000112",
+      "name": "Operations Analyst"
+    },
+    {
+      "code": "52000604",
+      "name": "Operations Analyst II"
+    },
+    {
+      "code": "51020468",
+      "name": "Operations Project Manager"
+    },
+    {
+      "code": "52000675",
+      "name": "Organizational Development Analytics Manager"
+    },
+    {
+      "code": "52000317",
+      "name": "Organizational Development Coordinator I"
+    },
+    {
+      "code": "52000318",
+      "name": "Organizational Development Coordinator II"
+    },
+    {
+      "code": "52000319",
+      "name": "Organizational Development Manager"
+    },
+    {
+      "code": "51019919",
+      "name": "Paralegal"
+    },
+    {
+      "code": "51155556",
+      "name": "Payroll Analyst"
+    },
+    {
+      "code": "52000560",
+      "name": "Payroll Assistant"
+    },
+    {
+      "code": "52000239",
+      "name": "Payroll Coordinator I"
+    },
+    {
+      "code": "52000240",
+      "name": "Payroll Coordinator II"
+    },
+    {
+      "code": "51016123",
+      "name": "Payroll Specialist"
+    },
+    {
+      "code": "52000679",
+      "name": "Performance Manager"
+    },
+    {
+      "code": "52000115",
+      "name": "President and Chief Executive Officer"
+    },
+    {
+      "code": "52000347",
+      "name": "Principal Trainer"
+    },
+    {
+      "code": "52000404",
+      "name": "Product Analyst I"
+    },
+    {
+      "code": "52000405",
+      "name": "Product Analyst II"
+    },
+    {
+      "code": "52000402",
+      "name": "Product Director"
+    },
+    {
+      "code": "52000398",
+      "name": "Product Leader"
+    },
+    {
+      "code": "52000389",
+      "name": "Product Manager"
+    },
+    {
+      "code": "51292559",
+      "name": "Program Manager"
+    },
+    {
+      "code": "51016339",
+      "name": "Programmer Analyst I"
+    },
+    {
+      "code": "51016340",
+      "name": "Programmer Analyst II"
+    },
+    {
+      "code": "51051109",
+      "name": "Programmer Analyst III"
+    },
+    {
+      "code": "51051304",
+      "name": "Programmer Analyst IV"
+    },
+    {
+      "code": "51024494",
+      "name": "Project Engineer"
+    },
+    {
+      "code": "52000408",
+      "name": "Project Management Director"
+    },
+    {
+      "code": "52000409",
+      "name": "Project Manager I"
+    },
+    {
+      "code": "52000410",
+      "name": "Project Manager II"
+    },
+    {
+      "code": "51207104",
+      "name": "Proposal Analyst"
+    },
+    {
+      "code": "52000563",
+      "name": "Proposal Operations Manager"
+    },
+    {
+      "code": "52000677",
+      "name": "Quality Analyst - B2B"
+    },
+    {
+      "code": "52000023",
+      "name": "Quality and Compliance Analyst"
+    },
+    {
+      "code": "51016218",
+      "name": "Recruiter I"
+    },
+    {
+      "code": "51016926",
+      "name": "Recruiter II"
+    },
+    {
+      "code": "52000120",
+      "name": "Recruiter III"
+    },
+    {
+      "code": "52000365",
+      "name": "Recruiting Assistant"
+    },
+    {
+      "code": "51273400",
+      "name": "Recruiting Coordinator"
+    },
+    {
+      "code": "51016116",
+      "name": "Recruiting Supervisor"
+    },
+    {
+      "code": "52000574",
+      "name": "Recruiting Supervisor Backend"
+    },
+    {
+      "code": "51016114",
+      "name": "Regional Controller"
+    },
+    {
+      "code": "52000121",
+      "name": "Regulatory Compliance Specialist"
+    },
+    {
+      "code": "52000413",
+      "name": "Reporting Project Manager II"
+    },
+    {
+      "code": "52000613",
+      "name": "Reporting Supervisor Digital Recruiting"
+    },
+    {
+      "code": "52000528",
+      "name": "Sales Development Representative, Demand Generation"
+    },
+    {
+      "code": "51046034",
+      "name": "Security Administrator"
+    },
+    {
+      "code": "52000502",
+      "name": "Security Operations Director"
+    },
+    {
+      "code": "51016115",
+      "name": "Senior Accountant"
+    },
+    {
+      "code": "52000505",
+      "name": "Senior Advisor"
+    },
+    {
+      "code": "52000003",
+      "name": "Senior Architect"
+    },
+    {
+      "code": "52000427",
+      "name": "Senior Architect Digital Solutions"
+    },
+    {
+      "code": "52000275",
+      "name": "Senior Associate Accounting"
+    },
+    {
+      "code": "52000126",
+      "name": "Senior Associate Accounts Payable"
+    },
+    {
+      "code": "52000124",
+      "name": "Senior Associate Accounts Receivable"
+    },
+    {
+      "code": "52000125",
+      "name": "Senior Associate Billing"
+    },
+    {
+      "code": "52000269",
+      "name": "Senior Associate Funds Control"
+    },
+    {
+      "code": "52000428",
+      "name": "Senior Business Solutions Architect"
+    },
+    {
+      "code": "52000127",
+      "name": "Senior Corporate Counsel"
+    },
+    {
+      "code": "51016000",
+      "name": "Senior Cost Accountant"
+    },
+    {
+      "code": "52000295",
+      "name": "Senior Creative Manager"
+    },
+    {
+      "code": "52000414",
+      "name": "Senior Data Engineering Manager"
+    },
+    {
+      "code": "51267527",
+      "name": "Senior Data Modeler"
+    },
+    {
+      "code": "52000631",
+      "name": "Senior Database Developer II"
+    },
+    {
+      "code": "52000632",
+      "name": "Senior Database Developer III"
+    },
+    {
+      "code": "52000628",
+      "name": "Senior Database Manager"
+    },
+    {
+      "code": "52000487",
+      "name": "Senior DevOps Engineer"
+    },
+    {
+      "code": "52000633",
+      "name": "Senior DevOps Engineer II"
+    },
+    {
+      "code": "52000634",
+      "name": "Senior DevOps Engineer III"
+    },
+    {
+      "code": "52000635",
+      "name": "Senior DevOps Engineer IV"
+    },
+    {
+      "code": "52000481",
+      "name": "Senior DevOps Manager"
+    },
+    {
+      "code": "52000539",
+      "name": "Senior Director - Performance Optimization"
+    },
+    {
+      "code": "52000261",
+      "name": "Senior Director Assistant Controller"
+    },
+    {
+      "code": "52000555",
+      "name": "Senior Director Client Services"
+    },
+    {
+      "code": "52000651",
+      "name": "Senior Director Communications"
+    },
+    {
+      "code": "52000304",
+      "name": "Senior Director Compensation"
+    },
+    {
+      "code": "52000257",
+      "name": "Senior Director Customer Integration"
+    },
+    {
+      "code": "52000566",
+      "name": "Senior Director Demand Generation"
+    },
+    {
+      "code": "52000593",
+      "name": "Senior Director Digital Recruiting"
+    },
+    {
+      "code": "52000549",
+      "name": "Senior Director Digital Solutions"
+    },
+    {
+      "code": "52000418",
+      "name": "Senior Director Enterprise Reporting"
+    },
+    {
+      "code": "52000520",
+      "name": "Senior Director Facilities Management"
+    },
+    {
+      "code": "52000333",
+      "name": "Senior Director Financial Reporting"
+    },
+    {
+      "code": "52000334",
+      "name": "Senior Director Financial Systems"
+    },
+    {
+      "code": "52000619",
+      "name": "Senior Director Global Security"
+    },
+    {
+      "code": "52000256",
+      "name": "Senior Director HR"
+    },
+    {
+      "code": "52000446",
+      "name": "Senior Director IT"
+    },
+    {
+      "code": "52000626",
+      "name": "Senior Director New Logo Sales"
+    },
+    {
+      "code": "52000616",
+      "name": "Senior Director of Brand Marketing and Communications"
+    },
+    {
+      "code": "51004734",
+      "name": "Senior Director Operations"
+    },
+    {
+      "code": "52000262",
+      "name": "Senior Director Recruiting"
+    },
+    {
+      "code": "52000518",
+      "name": "Senior Director Workforce Management"
+    },
+    {
+      "code": "52000519",
+      "name": "Senior Director Workforce Management - Planning & Analytics"
+    },
+    {
+      "code": "52000681",
+      "name": "Senior Director, Analyst Relations & Strategic Intelligence"
+    },
+    {
+      "code": "52000129",
+      "name": "Senior Enterprise Proposal Writer"
+    },
+    {
+      "code": "52000130",
+      "name": "Senior Facilities Analyst"
+    },
+    {
+      "code": "52000561",
+      "name": "Senior Funds Control Analyst"
+    },
+    {
+      "code": "52000532",
+      "name": "Senior Instructional Designer"
+    },
+    {
+      "code": "52000636",
+      "name": "Senior IT Program Manager"
+    },
+    {
+      "code": "52000399",
+      "name": "Senior IT Recruiting Manager"
+    },
+    {
+      "code": "52000503",
+      "name": "Senior IT Security Analyst"
+    },
+    {
+      "code": "52000544",
+      "name": "Senior Manager - Client Services"
+    },
+    {
+      "code": "52000548",
+      "name": "Senior Manager – Deal Process Administration"
+    },
+    {
+      "code": "52000335",
+      "name": "Senior Manager Accounting"
+    },
+    {
+      "code": "52000131",
+      "name": "Senior Manager Accounts Payable"
+    },
+    {
+      "code": "52000132",
+      "name": "Senior Manager Accounts Receivable"
+    },
+    {
+      "code": "52000325",
+      "name": "Senior Manager Active Learning Classroom"
+    },
+    {
+      "code": "52000326",
+      "name": "Senior Manager Active Learning Programs"
+    },
+    {
+      "code": "52000133",
+      "name": "Senior Manager Administration"
+    },
+    {
+      "code": "52000134",
+      "name": "Senior Manager Billing"
+    },
+    {
+      "code": "52000289",
+      "name": "Senior Manager Business Analysts"
+    },
+    {
+      "code": "52000327",
+      "name": "Senior Manager Coaching & Development"
+    },
+    {
+      "code": "52000263",
+      "name": "Senior Manager Communications"
+    },
+    {
+      "code": "51591705",
+      "name": "Senior Manager Compensation"
+    },
+    {
+      "code": "52000135",
+      "name": "Senior Manager Compliance"
+    },
+    {
+      "code": "52000575",
+      "name": "Senior Manager Corporate Recruiting"
+    },
+    {
+      "code": "52000439",
+      "name": "Senior Manager Data Integration"
+    },
+    {
+      "code": "52000440",
+      "name": "Senior Manager Datacenter"
+    },
+    {
+      "code": "52000441",
+      "name": "Senior Manager Desktop"
+    },
+    {
+      "code": "52000592",
+      "name": "Senior Manager Digital Recruiting"
+    },
+    {
+      "code": "52000415",
+      "name": "Senior Manager Enterprise Reporting"
+    },
+    {
+      "code": "52000273",
+      "name": "Senior Manager Facilities"
+    },
+    {
+      "code": "51570623",
+      "name": "Senior Manager Financial Controls"
+    },
+    {
+      "code": "51298907",
+      "name": "Senior Manager Financial Planning and Analysis"
+    },
+    {
+      "code": "51565480",
+      "name": "Senior Manager Financial Systems"
+    },
+    {
+      "code": "52000336",
+      "name": "Senior Manager Funds Control"
+    },
+    {
+      "code": "51569090",
+      "name": "Senior Manager HR"
+    },
+    {
+      "code": "52000303",
+      "name": "Senior Manager HR Benefits"
+    },
+    {
+      "code": "52000138",
+      "name": "Senior Manager HR Information Systems"
+    },
+    {
+      "code": "52000442",
+      "name": "Senior Manager Infrastructure"
+    },
+    {
+      "code": "51016517",
+      "name": "Senior Manager IT"
+    },
+    {
+      "code": "52000270",
+      "name": "Senior Manager IT Audit and Compliance"
+    },
+    {
+      "code": "52000647",
+      "name": "Senior Manager IT Infrastructure Operations"
+    },
+    {
+      "code": "52000395",
+      "name": "Senior Manager Leadership Development"
+    },
+    {
+      "code": "52000140",
+      "name": "Senior Manager Legal Operations"
+    },
+    {
+      "code": "52000646",
+      "name": "Senior Manager NOC IT"
+    },
+    {
+      "code": "52000370",
+      "name": "Senior Manager of Continuous Improvement"
+    },
+    {
+      "code": "52000381",
+      "name": "Senior Manager Operations - Back Office"
+    },
+    {
+      "code": "52000141",
+      "name": "Senior Manager Operations - Call Center"
+    },
+    {
+      "code": "52000379",
+      "name": "Senior Manager Operations - Care"
+    },
+    {
+      "code": "52000380",
+      "name": "Senior Manager Operations - Collection"
+    },
+    {
+      "code": "52000143",
+      "name": "Senior Manager Operations Talent"
+    },
+    {
+      "code": "52000145",
+      "name": "Senior Manager Payroll"
+    },
+    {
+      "code": "52000228",
+      "name": "Senior Manager Quality - Call Center"
+    },
+    {
+      "code": "51527351",
+      "name": "Senior Manager Recruiting"
+    },
+    {
+      "code": "52000639",
+      "name": "Senior Manager Security Operations"
+    },
+    {
+      "code": "51634168",
+      "name": "Senior Manager Shared Services"
+    },
+    {
+      "code": "52000146",
+      "name": "Senior Manager Site Controller"
+    },
+    {
+      "code": "52000443",
+      "name": "Senior Manager Storage Support"
+    },
+    {
+      "code": "51128247",
+      "name": "Senior Manager Supply Chain"
+    },
+    {
+      "code": "52000148",
+      "name": "Senior Manager Tax Reporting and Compliance"
+    },
+    {
+      "code": "52000444",
+      "name": "Senior Manager Telephony"
+    },
+    {
+      "code": "52000144",
+      "name": "Senior Manager Training"
+    },
+    {
+      "code": "52000320",
+      "name": "Senior Manager Training and Quality"
+    },
+    {
+      "code": "52000564",
+      "name": "Senior Manager Treasury"
+    },
+    {
+      "code": "52000445",
+      "name": "Senior Manager Virtualization"
+    },
+    {
+      "code": "52000149",
+      "name": "Senior Manager Workforce Management"
+    },
+    {
+      "code": "52000349",
+      "name": "Senior Manager Workforce Management - Planning"
+    },
+    {
+      "code": "52000350",
+      "name": "Senior Manager Workforce Management - Reporting & Analytics"
+    },
+    {
+      "code": "52000669",
+      "name": "Senior Manager, Events"
+    },
+    {
+      "code": "52000682",
+      "name": "Senior Market Research Analyst"
+    },
+    {
+      "code": "52000241",
+      "name": "Senior Marketing Project Manager"
+    },
+    {
+      "code": "52000407",
+      "name": "Senior Product Analyst"
+    },
+    {
+      "code": "52000403",
+      "name": "Senior Product Director"
+    },
+    {
+      "code": "52000400",
+      "name": "Senior Product Leader"
+    },
+    {
+      "code": "51524356",
+      "name": "Senior Program Manager"
+    },
+    {
+      "code": "52000411",
+      "name": "Senior Project Manager"
+    },
+    {
+      "code": "51078155",
+      "name": "Senior Site Controller"
+    },
+    {
+      "code": "52000523",
+      "name": "Senior Social Media Manager"
+    },
+    {
+      "code": "51296144",
+      "name": "Senior Software Developer"
+    },
+    {
+      "code": "52000488",
+      "name": "Senior Software Developer II"
+    },
+    {
+      "code": "52000491",
+      "name": "Senior Software Developer III"
+    },
+    {
+      "code": "52000493",
+      "name": "Senior Software Developer IV"
+    },
+    {
+      "code": "52000492",
+      "name": "Senior Software QA Analyst"
+    },
+    {
+      "code": "51016202",
+      "name": "Senior Tax Accountant"
+    },
+    {
+      "code": "52000579",
+      "name": "Senior Technical Manager"
+    },
+    {
+      "code": "52000150",
+      "name": "Senior Technical Writer"
+    },
+    {
+      "code": "52000265",
+      "name": "Senior Training Manager WAH Support and Optimization"
+    },
+    {
+      "code": "51004737",
+      "name": "Senior Treasury Project Manager"
+    },
+    {
+      "code": "52000588",
+      "name": "Senior UX Lead"
+    },
+    {
+      "code": "52000401",
+      "name": "Senior UX Manager"
+    },
+    {
+      "code": "52000388",
+      "name": "Senior UX/UI Designer"
+    },
+    {
+      "code": "52000535",
+      "name": "Senior Vice President - Client Services"
+    },
+    {
+      "code": "52000534",
+      "name": "Senior Vice President - Corporate Optimization"
+    },
+    {
+      "code": "52000231",
+      "name": "Senior Vice President Account Management"
+    },
+    {
+      "code": "52000258",
+      "name": "Senior Vice President Applied Analytics"
+    },
+    {
+      "code": "52000152",
+      "name": "Senior Vice President Associate General Counsel"
+    },
+    {
+      "code": "51016145",
+      "name": "Senior Vice President Business Development"
+    },
+    {
+      "code": "52000153",
+      "name": "Senior Vice President Chief Litigation Counsel and Chief Compliance Officer"
+    },
+    {
+      "code": "52000627",
+      "name": "Senior Vice President Commercial Operations"
+    },
+    {
+      "code": "51249117",
+      "name": "Senior Vice President Controller"
+    },
+    {
+      "code": "52000278",
+      "name": "Senior Vice President Corporate Development"
+    },
+    {
+      "code": "51134133",
+      "name": "Senior Vice President Finance"
+    },
+    {
+      "code": "52000222",
+      "name": "Senior Vice President Financial Planning and Analysis"
+    },
+    {
+      "code": "52000648",
+      "name": "Senior Vice President Global HR Operations"
+    },
+    {
+      "code": "52000279",
+      "name": "Senior Vice President Global Learning and Development"
+    },
+    {
+      "code": "52000272",
+      "name": "Senior Vice President HR"
+    },
+    {
+      "code": "52000154",
+      "name": "Senior Vice President IT"
+    },
+    {
+      "code": "52000506",
+      "name": "Senior Vice President IT Strategy"
+    },
+    {
+      "code": "52000151",
+      "name": "Senior Vice President Legal"
+    },
+    {
+      "code": "52000259",
+      "name": "Senior Vice President Marketing and Communications"
+    },
+    {
+      "code": "52000511",
+      "name": "Senior Vice President New Logo Sales"
+    },
+    {
+      "code": "52000155",
+      "name": "Senior Vice President Operations"
+    },
+    {
+      "code": "52000157",
+      "name": "Senior Vice President Shared Services"
+    },
+    {
+      "code": "52000251",
+      "name": "Senior Vice President Strategic Accounts"
+    },
+    {
+      "code": "51210497",
+      "name": "Senior Vice President Taxation"
+    },
+    {
+      "code": "52000234",
+      "name": "Senior Vice President Technology Innovation"
+    },
+    {
+      "code": "52000674",
+      "name": "Senior Video Designer"
+    },
+    {
+      "code": "52000477",
+      "name": "Service Desk Supervisor"
+    },
+    {
+      "code": "52000453",
+      "name": "Service Desk Technician I"
+    },
+    {
+      "code": "51016112",
+      "name": "Site Controller"
+    },
+    {
+      "code": "52000668",
+      "name": "Social Media and Reputation Manager"
+    },
+    {
+      "code": "52000584",
+      "name": "Social Media Coordinator"
+    },
+    {
+      "code": "52000629",
+      "name": "Software Developer"
+    },
+    {
+      "code": "51016254",
+      "name": "Software Engineer"
+    },
+    {
+      "code": "52000605",
+      "name": "Software Engineer II"
+    },
+    {
+      "code": "52000606",
+      "name": "Software Engineer III"
+    },
+    {
+      "code": "52000489",
+      "name": "Software QA Analyst"
+    },
+    {
+      "code": "52000572",
+      "name": "Sourcing Manager"
+    },
+    {
+      "code": "52000162",
+      "name": "Sourcing Specialist I"
+    },
+    {
+      "code": "52000163",
+      "name": "Sourcing Specialist II"
+    },
+    {
+      "code": "52000573",
+      "name": "Sourcing Supervisor"
+    },
+    {
+      "code": "30000389",
+      "name": "Staff Accountant"
+    },
+    {
+      "code": "52000464",
+      "name": "Storage Support Engineer II"
+    },
+    {
+      "code": "51152383",
+      "name": "Strategist Employee Engagement"
+    },
+    {
+      "code": "51016111",
+      "name": "Supervisor Accounting"
+    },
+    {
+      "code": "51020253",
+      "name": "Supervisor Accounts Payable"
+    },
+    {
+      "code": "52000221",
+      "name": "Supervisor Accounts Receivable"
+    },
+    {
+      "code": "52000166",
+      "name": "Supervisor Administration"
+    },
+    {
+      "code": "52000167",
+      "name": "Supervisor Billing"
+    },
+    {
+      "code": "51016463",
+      "name": "Supervisor Business Analysts"
+    },
+    {
+      "code": "52000168",
+      "name": "Supervisor Consumer Advocacy Group"
+    },
+    {
+      "code": "51339970",
+      "name": "Supervisor Customer Care Services"
+    },
+    {
+      "code": "52000623",
+      "name": "Supervisor Digital Recruiting"
+    },
+    {
+      "code": "51024638",
+      "name": "Supervisor Facilities"
+    },
+    {
+      "code": "51016448",
+      "name": "Supervisor Facilities Support"
+    },
+    {
+      "code": "51016277",
+      "name": "Supervisor HR"
+    },
+    {
+      "code": "51024479",
+      "name": "Supervisor Information Services"
+    },
+    {
+      "code": "51046840",
+      "name": "Supervisor Information Systems"
+    },
+    {
+      "code": "51260562",
+      "name": "Supervisor IT"
+    },
+    {
+      "code": "52000169",
+      "name": "Supervisor Leadership Academy"
+    },
+    {
+      "code": "52000171",
+      "name": "Supervisor Legal Operations"
+    },
+    {
+      "code": "52000391",
+      "name": "Supervisor of Quality and Compliance"
+    },
+    {
+      "code": "52000341",
+      "name": "Supervisor Operations - Back Office"
+    },
+    {
+      "code": "52000172",
+      "name": "Supervisor Operations - Call Center"
+    },
+    {
+      "code": "52000337",
+      "name": "Supervisor Operations - Care"
+    },
+    {
+      "code": "52000340",
+      "name": "Supervisor Operations - Chat"
+    },
+    {
+      "code": "52000339",
+      "name": "Supervisor Operations - Collection"
+    },
+    {
+      "code": "52000338",
+      "name": "Supervisor Operations - Sales"
+    },
+    {
+      "code": "52000173",
+      "name": "Supervisor Operations Support"
+    },
+    {
+      "code": "51016124",
+      "name": "Supervisor Payroll"
+    },
+    {
+      "code": "51016478",
+      "name": "Supervisor Purchasing"
+    },
+    {
+      "code": "52000175",
+      "name": "Supervisor Quality - Call Center"
+    },
+    {
+      "code": "51016220",
+      "name": "Supervisor Recruiting - Operations"
+    },
+    {
+      "code": "52000176",
+      "name": "Supervisor Reporting"
+    },
+    {
+      "code": "52000242",
+      "name": "Supervisor Training - Call Center"
+    },
+    {
+      "code": "52000229",
+      "name": "Supervisor Training and Quality"
+    },
+    {
+      "code": "52000177",
+      "name": "Supervisor Workforce Management"
+    },
+    {
+      "code": "52000373",
+      "name": "Supervisor Workforce Management - Dialer"
+    },
+    {
+      "code": "52000360",
+      "name": "Supervisor Workforce Management - Planning"
+    },
+    {
+      "code": "52000362",
+      "name": "Supervisor Workforce Management - Reporting & Analytics"
+    },
+    {
+      "code": "52000359",
+      "name": "Supervisor Workforce Management - RTM"
+    },
+    {
+      "code": "52000361",
+      "name": "Supervisor Workforce Management - Scheduling"
+    },
+    {
+      "code": "51016304",
+      "name": "Support Technician I"
+    },
+    {
+      "code": "51016576",
+      "name": "Support Technician II"
+    },
+    {
+      "code": "52000672",
+      "name": "SVP, WorkForce Management & AI Optimization"
+    },
+    {
+      "code": "51016315",
+      "name": "Systems Administrator"
+    },
+    {
+      "code": "51016194",
+      "name": "Systems Analyst I"
+    },
+    {
+      "code": "51077182",
+      "name": "Systems Analyst II"
+    },
+    {
+      "code": "51083916",
+      "name": "Systems Analyst III"
+    },
+    {
+      "code": "51016320",
+      "name": "Systems Engineer I"
+    },
+    {
+      "code": "51023987",
+      "name": "Systems Engineer II"
+    },
+    {
+      "code": "51083925",
+      "name": "Systems Engineer III"
+    },
+    {
+      "code": "51083965",
+      "name": "Systems Security Administrator"
+    },
+    {
+      "code": "51016203",
+      "name": "Tax Accountant"
+    },
+    {
+      "code": "52000465",
+      "name": "Technical Support Specialist II"
+    },
+    {
+      "code": "52000478",
+      "name": "Technical Support Supervisor"
+    },
+    {
+      "code": "51119030",
+      "name": "Technical Writer"
+    },
+    {
+      "code": "52000483",
+      "name": "Technology Program Director"
+    },
+    {
+      "code": "52000466",
+      "name": "Telephony Engineer II"
+    },
+    {
+      "code": "52000473",
+      "name": "Telephony Engineer III"
+    },
+    {
+      "code": "52000384",
+      "name": "Trainer I - Back Office"
+    },
+    {
+      "code": "52000246",
+      "name": "Trainer I - Call Center"
+    },
+    {
+      "code": "52000383",
+      "name": "Trainer I - Care"
+    },
+    {
+      "code": "52000382",
+      "name": "Trainer I - Collection"
+    },
+    {
+      "code": "52000247",
+      "name": "Trainer II - Call Center"
+    },
+    {
+      "code": "52000397",
+      "name": "Trainer Leadership Development"
+    },
+    {
+      "code": "52000499",
+      "name": "Training Content Writer II"
+    },
+    {
+      "code": "51275420",
+      "name": "Training Coordinator"
+    },
+    {
+      "code": "52000182",
+      "name": "Treasurer"
+    },
+    {
+      "code": "51004733",
+      "name": "Treasury Analyst I"
+    },
+    {
+      "code": "51011403",
+      "name": "Treasury Analyst II"
+    },
+    {
+      "code": "52000314",
+      "name": "Treasury Analyst III"
+    },
+    {
+      "code": "52000507",
+      "name": "UX Lead"
+    },
+    {
+      "code": "52000589",
+      "name": "UX Manager"
+    },
+    {
+      "code": "52000587",
+      "name": "UX/UI Designer I"
+    },
+    {
+      "code": "52000406",
+      "name": "UX/UI Designer II"
+    },
+    {
+      "code": "52000536",
+      "name": "Vice President - Client Services"
+    },
+    {
+      "code": "52000546",
+      "name": "Vice President - IT Service Operations"
+    },
+    {
+      "code": "52000543",
+      "name": "Vice President - New Logo Sales"
+    },
+    {
+      "code": "52000538",
+      "name": "Vice President - Performance Optimization"
+    },
+    {
+      "code": "52000666",
+      "name": "Vice President - Regional Leader"
+    },
+    {
+      "code": "52000310",
+      "name": "Vice president Account Management"
+    },
+    {
+      "code": "52000183",
+      "name": "Vice President Applied Analytics"
+    },
+    {
+      "code": "52000186",
+      "name": "Vice President Assistant Global Controller"
+    },
+    {
+      "code": "52000184",
+      "name": "Vice President Associate General Counsel"
+    },
+    {
+      "code": "51016146",
+      "name": "Vice President Business Development"
+    },
+    {
+      "code": "52000562",
+      "name": "Vice President Commercial Operations"
+    },
+    {
+      "code": "52000678",
+      "name": "Vice President Communications"
+    },
+    {
+      "code": "52000185",
+      "name": "Vice President Compensation"
+    },
+    {
+      "code": "51016490",
+      "name": "Vice President Compliance"
+    },
+    {
+      "code": "52000284",
+      "name": "Vice President Contract Compliance"
+    },
+    {
+      "code": "52000187",
+      "name": "Vice President Controller APAC"
+    },
+    {
+      "code": "52000223",
+      "name": "Vice President Corporate Controller"
+    },
+    {
+      "code": "52000513",
+      "name": "Vice President Corporate Counsel"
+    },
+    {
+      "code": "52000559",
+      "name": "Vice President Customer Experience (CX) Solutions"
+    },
+    {
+      "code": "52000419",
+      "name": "Vice President Data Engineering"
+    },
+    {
+      "code": "52000420",
+      "name": "Vice President Data Science"
+    },
+    {
+      "code": "52000533",
+      "name": "Vice President Demand Generation"
+    },
+    {
+      "code": "52000550",
+      "name": "Vice President Digital Solutions"
+    },
+    {
+      "code": "52000590",
+      "name": "Vice President Employee Engagement"
+    },
+    {
+      "code": "51004736",
+      "name": "Vice President Employment Counsel"
+    },
+    {
+      "code": "52000565",
+      "name": "Vice President Enterprise Procurement"
+    },
+    {
+      "code": "51269068",
+      "name": "Vice President Finance"
+    },
+    {
+      "code": "52000193",
+      "name": "Vice President Finance Retail and Residential"
+    },
+    {
+      "code": "52000194",
+      "name": "Vice President Finance Shared Services"
+    },
+    {
+      "code": "52000611",
+      "name": "Vice President Finance Transformation"
+    },
+    {
+      "code": "51570809",
+      "name": "Vice President Financial Planning and Analysis"
+    },
+    {
+      "code": "52000197",
+      "name": "Vice President Financial Reporting"
+    },
+    {
+      "code": "52000264",
+      "name": "Vice President Global Content Marketing"
+    },
+    {
+      "code": "52000568",
+      "name": "Vice President Head of Workforce Management"
+    },
+    {
+      "code": "51066781",
+      "name": "Vice President HR"
+    },
+    {
+      "code": "52000200",
+      "name": "Vice President HR Information Systems"
+    },
+    {
+      "code": "51016230",
+      "name": "Vice President IT"
+    },
+    {
+      "code": "52000202",
+      "name": "Vice President Learning"
+    },
+    {
+      "code": "52000316",
+      "name": "Vice President of Continuous Improvement"
+    },
+    {
+      "code": "52000655",
+      "name": "Vice President of Marketing"
+    },
+    {
+      "code": "52000328",
+      "name": "Vice President of Organizational Development"
+    },
+    {
+      "code": "52000204",
+      "name": "Vice President Operations"
+    },
+    {
+      "code": "52000205",
+      "name": "Vice President Operations Finance"
+    },
+    {
+      "code": "52000208",
+      "name": "Vice President Real Estate and Facilities Strategy"
+    },
+    {
+      "code": "52000266",
+      "name": "Vice President Talent Acquisition"
+    },
+    {
+      "code": "52000311",
+      "name": "Vice President Technology Procurement"
+    },
+    {
+      "code": "52000567",
+      "name": "Vice President Workforce Management"
+    },
+    {
+      "code": "52000667",
+      "name": "Video Design Manager"
+    },
+    {
+      "code": "52000329",
+      "name": "Virtual Support Coordinator I"
+    },
+    {
+      "code": "52000330",
+      "name": "Virtual Support Coordinator II"
+    },
+    {
+      "code": "52000331",
+      "name": "Virtual Support Manager"
+    },
+    {
+      "code": "52000454",
+      "name": "Virtualization Engineer I"
+    },
+    {
+      "code": "52000467",
+      "name": "Virtualization Engineer II"
+    },
+    {
+      "code": "52000474",
+      "name": "Virtualization Engineer III"
+    },
+    {
+      "code": "52000585",
+      "name": "Webmaster"
+    },
+    {
+      "code": "52000212",
+      "name": "Workforce Management Analyst I"
+    },
+    {
+      "code": "51004732",
+      "name": "Workforce Management Analyst II"
+    },
+    {
+      "code": "51004735",
+      "name": "Workforce Management Analyst III"
+    }
+  ],
+  "contingent_worker": [
+    {
+      "code": "52000213",
+      "name": "Contingent Worker - Business Development"
+    },
+    {
+      "code": "52000214",
+      "name": "Contingent Worker - Finance"
+    },
+    {
+      "code": "52000215",
+      "name": "Contingent Worker - Human Resources"
+    },
+    {
+      "code": "52000216",
+      "name": "Contingent Worker - Information Technology"
+    },
+    {
+      "code": "52000217",
+      "name": "Contingent Worker - Legal"
+    },
+    {
+      "code": "52000220",
+      "name": "Contingent Worker - Marketing and Communications"
+    },
+    {
+      "code": "52000218",
+      "name": "Contingent Worker - Operations - Call Center"
+    }
+  ]
+}

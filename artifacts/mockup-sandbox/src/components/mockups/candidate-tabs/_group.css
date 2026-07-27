@@ -1,0 +1,293 @@
+/* iQor Tokens — copied from iqor_tokens_V1.5.css for mockup isolation */
+/* Import Aptos font */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* ── Primitive palette ── */
+  --navy-25:  #f8f8f8;
+  --navy-50:  #e2e7eD;
+  --navy-100: #b2bbc7;
+  --navy-200: #8c9aab;
+  --navy-300: #596d85;
+  --navy-400: #334b69;
+  --navy-500: #001e44;
+  --navy-600: #001b3e;
+  --navy-700: #001530;
+  --navy-800: #001125;
+  --navy-900: #000d1d;
+
+  --navy-light-25:  #f5f9ff;
+  --navy-light-50:  #e4f0ff;
+  --navy-light-100: #d4e7ff;
+  --navy-light-200: #c3ddff;
+  --navy-light-300: #b2d4ff;
+  --navy-light-400: #a1caff;
+  --navy-light-500: #75a7e7;
+  --navy-light-600: #487cbe;
+  --navy-light-700: #265796;
+  --navy-light-800: #0e386d;
+  --navy-light-900: #001e44;
+
+  --grey-0:    #ffffff;
+  --grey-25:   #fcfcfc;
+  --grey-50:   #f5f5f5;
+  --grey-100:  #f0f0f0;
+  --grey-200:  #d9d9d9;
+  --grey-300:  #bdbdbd;
+  --grey-400:  #8c8c8c;
+  --grey-500:  #595959;
+  --grey-600:  #454545;
+  --grey-700:  #262626;
+  --grey-800:  #1f1f1f;
+  --grey-900:  #141414;
+
+  --yellow-25:  #fffbf0;
+  --yellow-50:  #fef8ea;
+  --yellow-100: #fdeecd;
+  --yellow-200: #fbe1a5;
+  --yellow-300: #f9d47b;
+  --yellow-400: #fdcc3c;
+  --yellow-500: #f5c32e;
+  --yellow-600: #8f6914;
+  --yellow-700: #6f5110;
+  --yellow-800: #50390b;
+  --yellow-900: #332407;
+
+  --orange-25:  #fff8f5;
+  --orange-50:  #fdf3ee;
+  --orange-100: #fbe2d5;
+  --orange-200: #fcc8ad;
+  --orange-300: #f7ae89;
+  --orange-400: #f99866;
+  --orange-500: #f67e42;
+  --orange-600: #b5490f;
+  --orange-700: #8c3809;
+  --orange-800: #632806;
+  --orange-900: #3f1903;
+
+  --red-25:  #fffafb;
+  --red-50:  #fff1f4;
+  --red-100: #f7d5db;
+  --red-200: #f3b2bd;
+  --red-300: #ef8294;
+  --red-400: #ea5c74;
+  --red-500: #e53855;
+  --red-600: #cc2440;
+  --red-700: #a3283c;
+  --red-800: #7b1929;
+  --red-900: #5e1320;
+
+  --pink-25:  #fffafc;
+  --pink-50:  #fff4f8;
+  --pink-100: #ffe3ee;
+  --pink-200: #ffc9de;
+  --pink-300: #ffb9d5;
+  --pink-400: #f99cc1;
+  --pink-500: #f57faf;
+  --pink-600: #b83476;
+  --pink-700: #8f2259;
+  --pink-800: #66153f;
+  --pink-900: #420c28;
+
+  --violet-25:  #f9f7fd;
+  --violet-50:  #f3f0f9;
+  --violet-100: #e3daf2;
+  --violet-200: #ccbde7;
+  --violet-300: #b59edc;
+  --violet-400: #9e81d1;
+  --violet-500: #8965c7;
+  --violet-600: #7456a9;
+  --violet-700: #61488d;
+  --violet-800: #4e3a71;
+  --violet-900: #3e2d5a;
+
+  --blue-25:  #f5faff;
+  --blue-50:  #eaf1f8;
+  --blue-100: #d4e3f1;
+  --blue-200: #a6c4e1;
+  --blue-300: #7ca9d3;
+  --blue-400: #548fc6;
+  --blue-500: #2f76b9;
+  --blue-600: #28649d;
+  --blue-700: #215483;
+  --blue-800: #1b4369;
+  --blue-900: #153553;
+
+  --teal-25:  #f4fbfa;
+  --teal-50:  #ebf5f4;
+  --teal-100: #d0e6e4;
+  --teal-200: #abd2cf;
+  --teal-300: #84bdb9;
+  --teal-400: #5eaaa4;
+  --teal-500: #3b9790;
+  --teal-600: #32807a;
+  --teal-700: #2a6b66;
+  --teal-800: #225652;
+  --teal-900: #1b4441;
+
+  --green-25:  #f8fdf7;
+  --green-50:  #edf5ec;
+  --green-100: #d5e9d4;
+  --green-200: #aad3a8;
+  --green-300: #83bf80;
+  --green-400: #6bb267;
+  --green-500: #469f41;
+  --green-600: #2d7a29;
+  --green-700: #1f5c1c;
+  --green-800: #134011;
+  --green-900: #092909;
+
+  /* ── Shape tokens ── */
+  --border-radius-4: 0.25rem;
+  --border-radius-8: 0.5rem;
+  --border-radius-10: 0.625rem;
+  --border-radius-12: 0.75rem;
+  --border-radius-16: 1rem;
+  --border-radius-24: 1.5rem;
+  --border-radius-pill: 62.5rem;
+  --stroke-1: 0.0625rem;
+  --stroke-2: 0.125rem;
+
+  /* ── Spacing tokens ── */
+  --spacing-2: 0.125rem;
+  --spacing-4: 0.25rem;
+  --spacing-8: 0.5rem;
+  --spacing-10: 0.625rem;
+  --spacing-12: 0.75rem;
+  --spacing-14: 0.875rem;
+  --spacing-16: 1rem;
+  --spacing-18: 1.125rem;
+  --spacing-20: 1.25rem;
+  --spacing-24: 1.5rem;
+  --spacing-28: 1.75rem;
+  --spacing-32: 2rem;
+  --spacing-40: 2.5rem;
+  --spacing-44: 2.75rem;
+  --spacing-48: 3rem;
+  --spacing-56: 3.5rem;
+  --spacing-64: 4rem;
+
+  /* ── Text semantic tokens ── */
+  --text-disabled: var(--grey-400);
+  --text-primary-main: var(--navy-600);
+  --text-primary-soft: var(--navy-200);
+  --text-primary-hard: var(--navy-700);
+  --text-secondary-main: var(--blue-600);
+  --text-neutral-main: var(--grey-600);
+  --text-neutral-soft: var(--grey-300);
+  --text-neutral-hard: var(--grey-700);
+  --text-success-main: var(--green-600);
+  --text-success-hard: var(--green-700);
+  --text-warning-main: var(--yellow-600);
+  --text-error-main: var(--red-600);
+  --text-error-hard: var(--red-700);
+  --text-extended-orange-main: var(--orange-600);
+  --text-extended-orange-hard: var(--orange-700);
+  --text-extended-violet-main: var(--violet-600);
+  --text-extended-blue-main: var(--blue-600);
+  --text-extended-teal-main: var(--teal-600);
+  --text-extended-teal-hard: var(--teal-700);
+  --text-extended-green-main: var(--green-600);
+  --text-extended-pink-main: var(--pink-600);
+  --text-extended-pink-hard: var(--pink-700);
+
+  /* ── Background semantic tokens ── */
+  --background-paper-main: var(--grey-0);
+  --background-paper-subtle: var(--navy-25);
+  --background-paper-soft: var(--navy-50);
+  --background-neutral-main: var(--grey-500);
+  --background-neutral-subtle: var(--grey-50);
+  --background-neutral-soft: var(--grey-100);
+  --background-success-main: var(--green-500);
+  --background-success-subtle: var(--green-50);
+  --background-success-soft: var(--green-100);
+  --background-info-subtle: var(--blue-50);
+  --background-info-soft: var(--blue-100);
+  --background-warning-subtle: var(--yellow-50);
+  --background-warning-soft: var(--yellow-100);
+  --background-error-main: var(--red-500);
+  --background-error-subtle: var(--red-50);
+  --background-error-soft: var(--red-100);
+  --background-primary-main: var(--navy-500);
+  --background-primary-subtle: var(--navy-25);
+  --background-primary-soft: var(--navy-100);
+  --background-secondary-main: var(--blue-500);
+  --background-secondary-subtle: var(--blue-25);
+  --background-extended-orange-soft: var(--orange-100);
+  --background-extended-orange-subtle: var(--orange-50);
+  --background-extended-violet-soft: var(--violet-100);
+  --background-extended-violet-subtle: var(--violet-50);
+  --background-extended-blue-soft: var(--blue-100);
+  --background-extended-blue-subtle: var(--blue-50);
+  --background-extended-teal-soft: var(--teal-100);
+  --background-extended-teal-subtle: var(--teal-50);
+  --background-extended-green-soft: var(--green-100);
+  --background-extended-pink-soft: var(--pink-100);
+  --background-extended-yellow-soft: var(--yellow-100);
+  --background-extended-red-soft: var(--red-100);
+
+  /* ── Border semantic tokens ── */
+  --border-disabled: var(--grey-300);
+  --border-neutral-soft: var(--grey-200);
+  --border-neutral-subtle: var(--grey-50);
+  --border-primary-main: var(--navy-500);
+  --border-primary-subtle: var(--navy-50);
+  --border-primary-soft: var(--navy-200);
+  --border-success-soft: var(--green-200);
+  --border-error-soft: var(--red-200);
+  --border-warning-soft: var(--yellow-200);
+  --border-extended-teal-main: var(--teal-500);
+  --border-extended-teal-soft: var(--teal-200);
+  --border-extended-violet-main: var(--violet-500);
+  --border-extended-violet-soft: var(--violet-200);
+  --border-extended-blue-soft: var(--blue-200);
+  --border-extended-orange-soft: var(--orange-200);
+  --border-extended-green-soft: var(--green-200);
+  --border-extended-pink-soft: var(--pink-200);
+
+  /* ── Icon semantic tokens ── */
+  --icon-primary-main: var(--navy-500);
+  --icon-neutral-main: var(--grey-500);
+  --icon-neutral-soft: var(--grey-200);
+  --icon-success-main: var(--green-500);
+  --icon-warning-main: var(--yellow-600);
+  --icon-error-main: var(--red-500);
+  --icon-disabled: var(--grey-300);
+  --icon-extended-teal-main: var(--teal-500);
+  --icon-extended-blue-main: var(--blue-500);
+  --icon-extended-red-main: var(--red-500);
+  --icon-extended-violet-main: var(--violet-500);
+  --icon-extended-orange-main: var(--orange-500);
+  --icon-extended-pink-hard: var(--pink-700);
+
+  /* ── Action semantic tokens ── */
+  --action-primary-hovered: var(--navy-25);
+  --action-primary-hovered-surface: var(--navy-50);
+  --action-disabled: var(--grey-100);
+
+  /* ── Shadow tokens ── */
+  --shadow-1: 0 0.0625rem 0.25rem rgba(51,75,105,0.10);
+  --shadow-2: 0 0.125rem 0.5rem rgba(51,75,105,0.12);
+  --shadow-3: 0 0.25rem 0.875rem rgba(51,75,105,0.14);
+  --shadow-4: 0 0.375rem 1.5rem rgba(51,75,105,0.15);
+
+  /* ── Typography ── */
+  --font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-3: 0.625rem;
+  --font-size-4: 0.75rem;
+  --font-size-5: 0.875rem;
+  --font-size-6: 1rem;
+  --font-size-7: 1.125rem;
+  --font-size-8: 1.25rem;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semi-bold: 600;
+  --font-weight-bold: 700;
+  --line-height-default: 1.4;
+}
+
+/* Apply iQor font globally within this mockup group */
+* {
+  font-family: var(--font-family);
+  box-sizing: border-box;
+}

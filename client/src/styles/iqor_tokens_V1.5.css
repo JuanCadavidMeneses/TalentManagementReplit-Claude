@@ -1,0 +1,1374 @@
+/* STYLE TOKENS */
+/* Breakpoints Tokens */
+/* All rem calculations assume 1rem = 16px. */
+:root {
+  /* xs — Extra small screens
+  – Range: 0px → 599px
+  – Typical devices: very small phones, constrained viewports
+  – Base styles apply here (no media query)
+  – Focus on content priority and single-column layouts */
+  --breakpoint-extra-small: 0rem;
+
+  /* sm — Small screens
+  – Range: 600px → 899px
+  – Typical devices: small mobile phones
+  – Default styles apply (no media query required) */
+  --breakpoint-small: 37.5rem;
+
+  /* md — Medium screens
+  – Range: 900px → 1199px
+  – Typical devices: large phones, small tablets
+  – Use for layout adjustments and typography scaling */
+  --breakpoint-medium: 56.25rem;
+
+  /* lg — Large screens
+  – Range: 1200px → 1599px
+  – Typical devices: tablets (landscape), laptops, desktops
+  – Introduce multi-column layouts and increased spacing */
+  --breakpoint-large: 75rem;
+
+  /* xl — Extra large screens
+  – Range: 1600px and up
+  – Typical devices: large desktops and wide monitors
+  – Apply max-width constraints to prevent overly wide layouts
+  – Avoid excessive scaling; prioritize readability and usability */
+  --breakpoint-extra-large: 100rem;
+}
+/* Shape Tokens */
+:root {
+  --border-radius-4: 0.25rem;   /* 4px */
+  --border-radius-8: 0.5rem;    /* 8px */
+  --border-radius-10: 0.625rem; /* 10px */
+  --border-radius-12: 0.75rem;  /* 12px */
+  --border-radius-16: 1rem;     /* 16px */
+  --border-radius-24: 1.5rem;   /* 24px */
+  --border-radius-32: 2rem;     /* 32px */
+  --border-radius-40: 2.5rem;   /* 40px */
+  --border-radius-pill: 62.5rem; /* 1000px — always fully rounds */
+
+  --stroke-1: 0.0625rem;        /* 1px */
+  --stroke-2: 0.125rem;         /* 2px */
+  --stroke-3: 0.1875rem;        /* 3px */
+  --stroke-4: 0.25rem;          /* 4px */
+}
+/* Spacing Tokens */
+:root {
+  /* Use these tokens for all dimensions including margin, padding, gap, width, height, and component sizing.*/
+  --spacing-2: 0.125rem;   /* 2px */
+  --spacing-4: 0.25rem;    /* 4px */
+  --spacing-8: 0.5rem;     /* 8px */
+  --spacing-10: 0.625rem;  /* 10px */
+  --spacing-12: 0.75rem;   /* 12px */
+  --spacing-14: 0.875rem;  /* 14px */
+  --spacing-16: 1rem;      /* 16px */
+  --spacing-18: 1.125rem;  /* 18px */
+  --spacing-20: 1.25rem;   /* 20px */
+  --spacing-24: 1.5rem;    /* 24px */
+  --spacing-28: 1.75rem;   /* 28px */
+  --spacing-32: 2rem;      /* 32px */
+  --spacing-40: 2.5rem;    /* 40px */
+  --spacing-44: 2.75rem;   /* 44px — minimum touch target (WCAG 2.5.5) */
+  --spacing-48: 3rem;      /* 48px */
+  --spacing-56: 3.5rem;    /* 56px */
+  --spacing-64: 4rem;      /* 64px */
+  --spacing-72: 4.5rem;    /* 72px */
+  --spacing-80: 5rem;      /* 80px */
+  --spacing-88: 5.5rem;    /* 88px */
+  --spacing-96: 6rem;      /* 96px */
+  --spacing-112: 7rem;     /* 112px */
+  --spacing-128: 8rem;     /* 128px */
+  --spacing-144: 9rem;     /* 144px */
+  --spacing-160: 10rem;    /* 160px */
+  --spacing-176: 11rem;    /* 176px */
+  --spacing-192: 12rem;    /* 192px */
+  --spacing-208: 13rem;    /* 208px */
+  --spacing-224: 14rem;    /* 224px */
+  --spacing-240: 15rem;    /* 240px */
+  --spacing-256: 16rem;    /* 256px */
+  --spacing-288: 18rem;    /* 288px */
+  --spacing-320: 20rem;    /* 320px */
+  --spacing-384: 24rem;    /* 384px */
+  --spacing-448: 28rem;    /* 448px */
+  --spacing-512: 32rem;    /* 512px */
+}
+
+
+/* LIGHT THEME TOKENS */
+/* Text Tokens */
+:root {
+  --text-disabled: var(--grey-400);
+  --text-softer: var(--grey-0);
+  --text-harder: var(--navy-800);
+
+  --text-primary-main: var(--navy-600);
+  --text-primary-soft: var(--navy-200);
+  --text-primary-hard: var(--navy-700);
+
+  --text-secondary-main: var(--blue-600);
+  --text-secondary-soft: var(--blue-300);
+  --text-secondary-hard: var(--blue-700);
+
+  --text-neutral-main: var(--grey-600);
+  --text-neutral-soft: var(--grey-300);
+  --text-neutral-hard: var(--grey-700);
+
+  --text-success-main: var(--green-600);
+  --text-success-soft: var(--green-300);
+  --text-success-hard: var(--green-700);
+
+  --text-info-main: var(--blue-600);
+  --text-info-soft: var(--blue-300);
+  --text-info-hard: var(--blue-700);
+
+  --text-warning-main: var(--yellow-600);
+  --text-warning-soft: var(--yellow-300);
+  --text-warning-hard: var(--yellow-700);
+
+  --text-error-main: var(--red-600);
+  --text-error-soft: var(--red-300);
+  --text-error-hard: var(--red-700);
+
+  --text-extended-yellow-main: var(--yellow-600);
+  --text-extended-yellow-soft: var(--yellow-300);
+  --text-extended-yellow-hard: var(--yellow-700);
+
+  --text-extended-orange-main: var(--orange-600);
+  --text-extended-orange-soft: var(--orange-300);
+  --text-extended-orange-hard: var(--orange-700);
+
+  --text-extended-red-main: var(--red-600);
+  --text-extended-red-soft: var(--red-300);
+  --text-extended-red-hard: var(--red-700);
+
+  --text-extended-pink-main: var(--pink-600);
+  --text-extended-pink-soft: var(--pink-300);
+  --text-extended-pink-hard: var(--pink-700);
+
+  --text-extended-violet-main: var(--violet-600);
+  --text-extended-violet-soft: var(--violet-300);
+  --text-extended-violet-hard: var(--violet-700);
+
+  --text-extended-blue-main: var(--blue-600);
+  --text-extended-blue-soft: var(--blue-300);
+  --text-extended-blue-hard: var(--blue-700);
+
+  --text-extended-teal-main: var(--teal-600);
+  --text-extended-teal-soft: var(--teal-300);
+  --text-extended-teal-hard: var(--teal-700);
+
+  --text-extended-green-main: var(--green-600);
+  --text-extended-green-soft: var(--green-300);
+  --text-extended-green-hard: var(--green-700);
+}
+/* Background Tokens */
+:root {
+  --background-paper-main: var(--grey-0);
+  --background-paper-subtle: var(--navy-25);
+  --background-paper-soft: var(--navy-50);
+  --background-paper-hard: var(--navy-800);
+
+  --background-primary-main: var(--navy-500);
+  --background-primary-subtle: var(--navy-25);
+  --background-primary-soft: var(--navy-100);
+  --background-primary-hard: var(--navy-800);
+
+  --background-secondary-main: var(--blue-500);
+  --background-secondary-subtle: var(--blue-25);
+  --background-secondary-soft: var(--blue-100);    
+  --background-secondary-hard: var(--blue-800);
+
+  --background-neutral-main: var(--grey-500);
+  --background-neutral-subtle: var(--grey-50);
+  --background-neutral-soft: var(--grey-100);    
+  --background-neutral-hard: var(--grey-800);
+
+  --background-success-main: var(--green-500);    
+  --background-success-subtle: var(--green-50);
+  --background-success-soft: var(--green-100);
+  --background-success-hard: var(--green-800);
+
+  --background-info-main: var(--blue-500);
+  --background-info-subtle: var(--blue-50);
+  --background-info-soft: var(--blue-100);
+  --background-info-hard: var(--blue-800);
+
+  --background-warning-main: var(--yellow-500);
+  --background-warning-subtle: var(--yellow-50);
+  --background-warning-soft: var(--yellow-100);
+  --background-warning-hard: var(--yellow-800);
+
+  --background-error-main: var(--red-500);
+  --background-error-subtle: var(--red-50);
+  --background-error-soft: var(--red-100);
+  --background-error-hard: var(--red-800);    
+
+  --background-extended-yellow-main: var(--yellow-500);
+  --background-extended-yellow-subtle: var(--yellow-50);
+  --background-extended-yellow-soft: var(--yellow-100);
+  --background-extended-yellow-hard: var(--yellow-800);
+
+  --background-extended-orange-main: var(--orange-500);
+  --background-extended-orange-subtle: var(--orange-50);
+  --background-extended-orange-soft: var(--orange-100);
+  --background-extended-orange-hard: var(--orange-800);
+
+  --background-extended-red-main: var(--red-500);
+  --background-extended-red-subtle: var(--red-50);
+  --background-extended-red-soft: var(--red-100);
+  --background-extended-red-hard: var(--red-800);    
+
+  --background-extended-pink-main: var(--pink-500);
+  --background-extended-pink-subtle: var(--pink-50);
+  --background-extended-pink-soft: var(--pink-100);
+  --background-extended-pink-hard: var(--pink-800);
+
+  --background-extended-violet-main: var(--violet-500);
+  --background-extended-violet-subtle: var(--violet-50);
+  --background-extended-violet-soft: var(--violet-100);
+  --background-extended-violet-hard: var(--violet-800);
+
+  --background-extended-blue-main: var(--blue-500);
+  --background-extended-blue-subtle: var(--blue-50);
+  --background-extended-blue-soft: var(--blue-100);
+  --background-extended-blue-hard: var(--blue-800);
+
+  --background-extended-teal-main: var(--teal-500);
+  --background-extended-teal-subtle: var(--teal-50);
+  --background-extended-teal-soft: var(--teal-100);
+  --background-extended-teal-hard: var(--teal-800);
+
+  --background-extended-green-main: var(--green-500);
+  --background-extended-green-subtle: var(--green-50);
+  --background-extended-green-soft: var(--green-100);
+  --background-extended-green-hard: var(--green-800);
+}
+/* Icon Tokens */
+:root {
+  --icon-disabled: var(--grey-300);
+  --icon-softer: var(--grey-0);
+
+  --icon-primary-main: var(--navy-500);
+  --icon-primary-subtle: var(--navy-100);
+  --icon-primary-soft: var(--navy-200);
+  --icon-primary-hard: var(--navy-800);
+
+  --icon-secondary-main: var(--blue-500);
+  --icon-secondary-subtle: var(--blue-100);
+  --icon-secondary-soft: var(--blue-200);
+  --icon-secondary-hard: var(--blue-800);
+
+  --icon-neutral-main: var(--grey-500);
+  --icon-neutral-subtle: var(--grey-100);
+  --icon-neutral-soft: var(--grey-200);
+  --icon-neutral-hard: var(--grey-800);
+
+  --icon-success-main: var(--green-500);
+  --icon-success-subtle: var(--green-100);
+  --icon-success-soft: var(--green-200);
+  --icon-success-hard: var(--green-800);
+
+  --icon-info-main: var(--blue-500);
+  --icon-info-subtle: var(--blue-100);
+  --icon-info-soft: var(--blue-200);
+  --icon-info-hard: var(--blue-800);
+
+  --icon-warning-main: var(--yellow-600);
+  --icon-warning-subtle: var(--yellow-200);
+  --icon-warning-soft: var(--yellow-300);
+  --icon-warning-hard: var(--yellow-800);
+
+  --icon-error-main: var(--red-500);
+  --icon-error-subtle: var(--red-100);
+  --icon-error-soft: var(--red-200);
+  --icon-error-hard: var(--red-800);
+
+  --icon-extended-yellow-main: var(--yellow-600);
+  --icon-extended-yellow-subtle: var(--yellow-200);
+  --icon-extended-yellow-soft: var(--yellow-300);
+  --icon-extended-yellow-hard: var(--yellow-800);
+
+  --icon-extended-orange-main: var(--orange-500);
+  --icon-extended-orange-subtle: var(--orange-100);
+  --icon-extended-orange-soft: var(--orange-200);
+  --icon-extended-orange-hard: var(--orange-800);
+
+  --icon-extended-red-main: var(--red-500);
+  --icon-extended-red-subtle: var(--red-100);
+  --icon-extended-red-soft: var(--red-200);
+  --icon-extended-red-hard: var(--red-800);
+
+  --icon-extended-pink-main: var(--pink-500);
+  --icon-extended-pink-subtle: var(--pink-100);
+  --icon-extended-pink-soft: var(--pink-200);
+  --icon-extended-pink-hard: var(--pink-800);
+
+  --icon-extended-violet-main: var(--violet-500);
+  --icon-extended-violet-subtle: var(--violet-100);
+  --icon-extended-violet-soft: var(--violet-200);
+  --icon-extended-violet-hard: var(--violet-800);
+
+  --icon-extended-blue-main: var(--blue-500);
+  --icon-extended-blue-subtle: var(--blue-100);
+  --icon-extended-blue-soft: var(--blue-200);
+  --icon-extended-blue-hard: var(--blue-800);
+
+  --icon-extended-teal-main: var(--teal-500);
+  --icon-extended-teal-subtle: var(--teal-100);
+  --icon-extended-teal-soft: var(--teal-200);
+  --icon-extended-teal-hard: var(--teal-800);
+
+  --icon-extended-green-main: var(--green-500);
+  --icon-extended-green-subtle: var(--green-100);
+  --icon-extended-green-soft: var(--green-200);
+  --icon-extended-green-hard: var(--green-800);
+}
+/* Border Tokens */
+:root {
+  --border-disabled: var(--grey-300);
+  --border-softer: var(--grey-0);
+
+  --border-primary-main: var(--navy-500);
+  --border-primary-subtle: var(--navy-50);
+  --border-primary-soft: var(--navy-200);
+  --border-primary-hard: var(--navy-800);
+
+  --border-secondary-main: var(--blue-500);
+  --border-secondary-subtle: var(--blue-50);
+  --border-secondary-soft: var(--blue-200);
+  --border-secondary-hard: var(--blue-800);
+
+  --border-neutral-main: var(--grey-500);
+  --border-neutral-subtle: var(--grey-50);
+  --border-neutral-soft: var(--grey-200);
+  --border-neutral-hard: var(--grey-800);
+
+  --border-success-main: var(--green-500);
+  --border-success-subtle: var(--green-50);
+  --border-success-soft: var(--green-200);
+  --border-success-hard: var(--green-800);
+
+  --border-info-main: var(--blue-500);
+  --border-info-subtle: var(--blue-50);
+  --border-info-soft: var(--blue-200);
+  --border-info-hard: var(--blue-800);
+
+  --border-warning-main: var(--yellow-500);
+  --border-warning-subtle: var(--yellow-50);
+  --border-warning-soft: var(--yellow-200);
+  --border-warning-hard: var(--yellow-800);
+
+  --border-error-main: var(--red-500);
+  --border-error-subtle: var(--red-50);
+  --border-error-soft: var(--red-200);
+  --border-error-hard: var(--red-800);
+
+  --border-extended-yellow-main: var(--yellow-500);
+  --border-extended-yellow-subtle: var(--yellow-50);
+  --border-extended-yellow-soft: var(--yellow-200);
+  --border-extended-yellow-hard: var(--yellow-800);
+
+  --border-extended-orange-main: var(--orange-500);
+  --border-extended-orange-subtle: var(--orange-50);
+  --border-extended-orange-soft: var(--orange-200);
+  --border-extended-orange-hard: var(--orange-800);
+
+  --border-extended-red-main: var(--red-500);
+  --border-extended-red-subtle: var(--red-50);
+  --border-extended-red-soft: var(--red-200);
+  --border-extended-red-hard: var(--red-800);
+
+  --border-extended-pink-main: var(--pink-500);
+  --border-extended-pink-subtle: var(--pink-50);
+  --border-extended-pink-soft: var(--pink-200);
+  --border-extended-pink-hard: var(--pink-800);
+
+  --border-extended-violet-main: var(--violet-500);
+  --border-extended-violet-subtle: var(--violet-50);
+  --border-extended-violet-soft: var(--violet-200);
+  --border-extended-violet-hard: var(--violet-800);
+
+  --border-extended-blue-main: var(--blue-500);
+  --border-extended-blue-subtle: var(--blue-50);
+  --border-extended-blue-soft: var(--blue-200);
+  --border-extended-blue-hard: var(--blue-800);
+
+  --border-extended-teal-main: var(--teal-500);
+  --border-extended-teal-subtle: var(--teal-50);
+  --border-extended-teal-soft: var(--teal-200);
+  --border-extended-teal-hard: var(--teal-800);
+
+  --border-extended-green-main: var(--green-500);
+  --border-extended-green-subtle: var(--green-50);
+  --border-extended-green-soft: var(--green-200);
+  --border-extended-green-hard: var(--green-800);
+}
+/* Action Tokens */
+:root {
+  --action-disabled: var(--grey-100);
+  --action-focused-visible: var(--navy-light-600);
+
+  --action-primary-hovered: var(--navy-25);
+  --action-primary-hovered-surface: var(--navy-50);
+  --action-primary-focused: var(--navy-700);
+  --action-primary-selected: var(--navy-400);
+  --action-primary-selected-hovered: var(--navy-600);
+  --action-primary-pressed: var(--navy-200);
+
+  --action-secondary-hovered: var(--blue-50);
+  --action-secondary-hovered-surface: var(--blue-100);
+  --action-secondary-focused: var(--blue-700);
+  --action-secondary-selected: var(--blue-400);
+  --action-secondary-selected-hovered: var(--blue-600);
+  --action-secondary-pressed: var(--blue-200);
+
+  --action-neutral-hovered: var(--grey-50);
+  --action-neutral-hovered-surface: var(--grey-100);
+  --action-neutral-focused: var(--grey-700);
+  --action-neutral-selected: var(--grey-400);
+  --action-neutral-selected-hovered: var(--grey-600);
+  --action-neutral-pressed: var(--grey-200);
+
+  --action-success-hovered: var(--green-50);
+  --action-success-hovered-surface: var(--green-100);
+  --action-success-focused: var(--green-700);
+  --action-success-selected: var(--green-400);
+  --action-success-selected-hovered: var(--green-600);
+  --action-success-pressed: var(--green-200);
+
+  --action-info-hovered: var(--blue-50);
+  --action-info-hovered-surface: var(--blue-100);
+  --action-info-focused: var(--blue-700);
+  --action-info-selected: var(--blue-400);
+  --action-info-selected-hovered: var(--blue-600);
+  --action-info-pressed: var(--blue-200);
+
+  --action-warning-hovered: var(--yellow-50);
+  --action-warning-hovered-surface: var(--yellow-100);
+  --action-warning-focused: var(--yellow-700);
+  --action-warning-selected: var(--yellow-400);
+  --action-warning-selected-hovered: var(--yellow-600);
+  --action-warning-pressed: var(--yellow-200);
+
+  --action-error-hovered: var(--red-50);
+  --action-error-hovered-surface: var(--red-100);
+  --action-error-focused: var(--red-700);
+  --action-error-selected: var(--red-400);
+  --action-error-selected-hovered: var(--red-600);
+  --action-error-pressed: var(--red-200);
+
+  --action-extended-yellow-hovered: var(--yellow-50);
+  --action-extended-yellow-hovered-surface: var(--yellow-100);
+  --action-extended-yellow-focused: var(--yellow-700);
+  --action-extended-yellow-selected: var(--yellow-400);
+  --action-extended-yellow-selected-hovered: var(--yellow-600);
+  --action-extended-yellow-pressed: var(--yellow-200);
+
+  --action-extended-orange-hovered: var(--orange-50);
+  --action-extended-orange-hovered-surface: var(--orange-100);
+  --action-extended-orange-focused: var(--orange-700);
+  --action-extended-orange-selected: var(--orange-400);
+  --action-extended-orange-selected-hovered: var(--orange-600);
+  --action-extended-orange-pressed: var(--orange-200);
+
+  --action-extended-red-hovered: var(--red-50);
+  --action-extended-red-hovered-surface: var(--red-100);
+  --action-extended-red-focused: var(--red-700);
+  --action-extended-red-selected: var(--red-400);
+  --action-extended-red-selected-hovered: var(--red-600);
+  --action-extended-red-pressed: var(--red-200);
+
+  --action-extended-pink-hovered: var(--pink-50);
+  --action-extended-pink-hovered-surface: var(--pink-100);
+  --action-extended-pink-focused: var(--pink-700);
+  --action-extended-pink-selected: var(--pink-400);
+  --action-extended-pink-selected-hovered: var(--pink-600);
+  --action-extended-pink-pressed: var(--pink-200);
+
+  --action-extended-violet-hovered: var(--violet-50);
+  --action-extended-violet-hovered-surface: var(--violet-100);
+  --action-extended-violet-focused: var(--violet-700);
+  --action-extended-violet-selected: var(--violet-400);
+  --action-extended-violet-selected-hovered: var(--violet-600);
+  --action-extended-violet-pressed: var(--violet-200);
+
+  --action-extended-blue-hovered: var(--blue-50);
+  --action-extended-blue-hovered-surface: var(--blue-100);
+  --action-extended-blue-focused: var(--blue-700);
+  --action-extended-blue-selected: var(--blue-400);
+  --action-extended-blue-selected-hovered: var(--blue-600);
+  --action-extended-blue-pressed: var(--blue-200);
+
+  --action-extended-teal-hovered: var(--teal-50);
+  --action-extended-teal-hovered-surface: var(--teal-100);
+  --action-extended-teal-focused: var(--teal-700);
+  --action-extended-teal-selected: var(--teal-400);
+  --action-extended-teal-selected-hovered: var(--teal-600);
+  --action-extended-teal-pressed: var(--teal-200);
+
+  --action-extended-green-hovered: var(--green-50);
+  --action-extended-green-hovered-surface: var(--green-100);
+  --action-extended-green-focused: var(--green-700);
+  --action-extended-green-selected: var(--green-400);
+  --action-extended-green-selected-hovered: var(--green-600);
+  --action-extended-green-pressed: var(--green-200);
+}
+/* Shadows Tokens */
+:root {
+  /* Shadow base channels: iQor Navy-900 */
+  /* Elevation 1 — barely lifted (hover state, input focus ring) */
+  --shadow-1: 0 0.0625rem 0.25rem   rgba(from var(--navy-400) r g b / 0.10);
+  /* Elevation 2 — low lift (resting cards, dropdown menus) */
+  --shadow-2: 0 0.125rem  0.5rem    rgba(from var(--navy-400) r g b / 0.12);
+  /* Elevation 3 — medium lift (sticky nav, side panels) */
+  --shadow-3: 0 0.25rem   0.875rem  rgba(from var(--navy-400) r g b / 0.14);
+  /* Elevation 4 — high lift (modals, dialogs, popovers) */
+  --shadow-4: 0 0.375rem  1.5rem    rgba(from var(--navy-400) r g b / 0.15);
+  /* Elevation 5 — max lift (toasts, command palette, drawers) */
+  --shadow-5: 0 0.75rem   2.5rem    rgba(from var(--navy-400) r g b / 0.16);
+}
+
+
+/* DARK THEME TOKENS */
+/* Text Tokens */
+.dark-theme {
+  --text-disabled:   var(--grey-400);
+  --text-softer:     var(--grey-25);
+  --text-harder:     var(--grey-25);
+
+  --text-primary-main: var(--grey-25);
+  --text-primary-soft: var(--grey-400);
+  --text-primary-hard: var(--navy-light-50);
+
+  --text-secondary-main: var(--blue-200);
+  --text-secondary-soft: var(--blue-300);
+  --text-secondary-hard: var(--blue-100);
+
+  --text-neutral-main: var(--grey-100);
+  --text-neutral-soft: var(--grey-300);
+  --text-neutral-hard: var(--grey-50);
+
+  --text-success-main: var(--green-400);
+  --text-success-soft: var(--green-300);
+  --text-success-hard: var(--green-50);
+
+  --text-info-main: var(--blue-400);
+  --text-info-soft: var(--blue-300);
+  --text-info-hard: var(--blue-50);
+
+  --text-warning-main: var(--yellow-400);
+  --text-warning-soft: var(--yellow-300);
+  --text-warning-hard: var(--yellow-50);
+
+  --text-error-main: var(--red-400);
+  --text-error-soft: var(--red-300);
+  --text-error-hard: var(--red-50);
+
+  --text-extended-yellow-main: var(--yellow-400);
+  --text-extended-yellow-soft: var(--yellow-300);
+  --text-extended-yellow-hard: var(--yellow-50);
+
+  --text-extended-orange-main: var(--orange-400);
+  --text-extended-orange-soft: var(--orange-300);
+  --text-extended-orange-hard: var(--orange-50);
+
+  --text-extended-red-main: var(--red-400);
+  --text-extended-red-soft: var(--red-300);
+  --text-extended-red-hard: var(--red-50);
+
+  --text-extended-pink-main: var(--pink-400);
+  --text-extended-pink-soft: var(--pink-300);
+  --text-extended-pink-hard: var(--pink-50);
+
+  --text-extended-violet-main: var(--violet-400);
+  --text-extended-violet-soft: var(--violet-300);
+  --text-extended-violet-hard: var(--violet-50);
+
+  --text-extended-blue-main: var(--blue-400);
+  --text-extended-blue-soft: var(--blue-300);
+  --text-extended-blue-hard: var(--blue-50);
+
+  --text-extended-teal-main: var(--teal-400);
+  --text-extended-teal-soft: var(--teal-300);
+  --text-extended-teal-hard: var(--teal-50);
+
+  --text-extended-green-main: var(--green-400);
+  --text-extended-green-soft: var(--green-300);
+  --text-extended-green-hard: var(--green-50);
+}
+/* Background Tokens */
+.dark-theme {
+  --background-paper-main:   var(--navy-700);
+  --background-paper-subtle: var(--navy-800);
+  --background-paper-soft: var(--navy-500);
+  --background-paper-hard:   var(--navy-900);
+
+  --background-primary-main:   var(--navy-500);
+  --background-primary-subtle: var(--navy-800);
+  --background-primary-soft:   var(--navy-700);
+  --background-primary-hard:   var(--navy-400);
+
+  --background-secondary-main:   var(--blue-800);
+  --background-secondary-subtle: var(--blue-900);
+  --background-secondary-soft:   var(--blue-700);
+  --background-secondary-hard:   var(--navy-800);
+
+  --background-neutral-main:   var(--grey-800);
+  --background-neutral-subtle: var(--navy-900);
+  --background-neutral-soft:   var(--navy-800);
+  --background-neutral-hard:   var(--navy-700);
+
+  --background-success-main:   var(--green-700);
+  --background-success-subtle: var(--green-800);
+  --background-success-soft:   var(--green-700);
+  --background-success-hard:   var(--navy-800);
+
+  --background-info-main:   var(--blue-700);
+  --background-info-subtle: var(--blue-800);
+  --background-info-soft:   var(--blue-700);
+  --background-info-hard:   var(--navy-800);
+
+  --background-warning-main:   var(--yellow-700);
+  --background-warning-subtle: var(--yellow-800);
+  --background-warning-soft:   var(--yellow-700);
+  --background-warning-hard:   var(--navy-800);
+
+  --background-error-main:   var(--red-700);
+  --background-error-subtle: var(--red-800);
+  --background-error-soft:   var(--red-700);
+  --background-error-hard:   var(--navy-800);
+
+  --background-extended-yellow-main:   var(--yellow-700);
+  --background-extended-yellow-subtle: var(--yellow-800);
+  --background-extended-yellow-soft:   var(--yellow-700);
+  --background-extended-yellow-hard:   var(--navy-800);
+
+  --background-extended-orange-main:   var(--orange-700);
+  --background-extended-orange-subtle: var(--orange-800);
+  --background-extended-orange-soft:   var(--orange-700);
+  --background-extended-orange-hard:   var(--navy-800);
+
+  --background-extended-red-main:   var(--red-700);
+  --background-extended-red-subtle: var(--red-900);
+  --background-extended-red-soft:   var(--red-600);
+  --background-extended-red-hard:   var(--navy-800);
+
+  --background-extended-pink-main:   var(--pink-700);
+  --background-extended-pink-subtle: var(--pink-800);
+  --background-extended-pink-soft:   var(--pink-700);
+  --background-extended-pink-hard:   var(--navy-800);
+
+  --background-extended-violet-main:   var(--violet-700);
+  --background-extended-violet-subtle: var(--violet-800);
+  --background-extended-violet-soft:   var(--violet-700);
+  --background-extended-violet-hard:   var(--navy-800);
+
+  --background-extended-blue-main:   var(--blue-700);
+  --background-extended-blue-subtle: var(--blue-900);
+  --background-extended-blue-soft:   var(--blue-700);
+  --background-extended-blue-hard:   var(--navy-800);
+
+  --background-extended-teal-main:   var(--teal-700);
+  --background-extended-teal-subtle: var(--teal-800);
+  --background-extended-teal-soft:   var(--teal-700);
+  --background-extended-teal-hard:   var(--navy-800);
+
+  --background-extended-green-main:   var(--green-700);
+  --background-extended-green-subtle: var(--green-800);
+  --background-extended-green-soft:   var(--green-700);
+  --background-extended-green-hard:   var(--navy-800);
+}
+/* Icon Tokens */
+.dark-theme {
+  --icon-disabled: var(--grey-300);
+  --icon-softer:   var(--grey-0);
+
+  --icon-primary-main:   var(--grey-0);
+  --icon-primary-subtle: var(--navy-500);
+  --icon-primary-soft:   var(--navy-light-400);
+  --icon-primary-hard:   var(--navy-light-50);
+
+  --icon-secondary-main:   var(--blue-200);
+  --icon-secondary-subtle: var(--blue-500);
+  --icon-secondary-soft:   var(--blue-300);
+  --icon-secondary-hard:   var(--blue-100);
+
+  --icon-neutral-main:   var(--grey-200);
+  --icon-neutral-subtle: var(--grey-500);
+  --icon-neutral-soft:   var(--grey-300);
+  --icon-neutral-hard:   var(--grey-100);
+
+  --icon-success-main:   var(--green-200);
+  --icon-success-subtle: var(--green-500);
+  --icon-success-soft:   var(--green-300);
+  --icon-success-hard:   var(--green-100);
+
+  --icon-info-main:   var(--blue-200);
+  --icon-info-subtle: var(--blue-500);
+  --icon-info-soft:   var(--blue-300);
+  --icon-info-hard:   var(--blue-100);
+
+  --icon-warning-main:   var(--yellow-200);
+  --icon-warning-subtle: var(--yellow-500);
+  --icon-warning-soft:   var(--yellow-300);
+  --icon-warning-hard:   var(--yellow-100);
+
+  --icon-error-main:   var(--red-200);
+  --icon-error-subtle: var(--red-500);
+  --icon-error-soft:   var(--red-300);
+  --icon-error-hard:   var(--red-100);
+
+  --icon-extended-yellow-main:   var(--yellow-200);
+  --icon-extended-yellow-subtle: var(--yellow-500);
+  --icon-extended-yellow-soft:   var(--yellow-300);
+  --icon-extended-yellow-hard:   var(--yellow-100);
+
+  --icon-extended-orange-main:   var(--orange-200);
+  --icon-extended-orange-subtle: var(--orange-500);
+  --icon-extended-orange-soft:   var(--orange-300);
+  --icon-extended-orange-hard:   var(--orange-100);
+
+  --icon-extended-red-main:   var(--red-200);
+  --icon-extended-red-subtle: var(--red-500);
+  --icon-extended-red-soft:   var(--red-300);
+  --icon-extended-red-hard:   var(--red-100);
+
+  --icon-extended-pink-main:   var(--pink-200);
+  --icon-extended-pink-subtle: var(--pink-500);
+  --icon-extended-pink-soft:   var(--pink-300);
+  --icon-extended-pink-hard:   var(--pink-100);
+
+  --icon-extended-violet-main:   var(--violet-200);
+  --icon-extended-violet-subtle: var(--violet-500);
+  --icon-extended-violet-soft:   var(--violet-300);
+  --icon-extended-violet-hard:   var(--violet-100);
+
+  --icon-extended-blue-main:   var(--blue-200);
+  --icon-extended-blue-subtle: var(--blue-500);
+  --icon-extended-blue-soft:   var(--blue-300);
+  --icon-extended-blue-hard:   var(--blue-100);
+
+  --icon-extended-teal-main:   var(--teal-200);
+  --icon-extended-teal-subtle: var(--teal-500);
+  --icon-extended-teal-soft:   var(--teal-300);
+  --icon-extended-teal-hard:   var(--teal-100);
+
+  --icon-extended-green-main:   var(--green-200);
+  --icon-extended-green-subtle: var(--green-500);
+  --icon-extended-green-soft:   var(--green-300);
+  --icon-extended-green-hard:   var(--green-100);
+}
+/* Border Tokens */
+.dark-theme {
+  --border-disabled: var(--grey-500);
+  --border-softer:   var(--grey-0);
+
+  --border-primary-main: var(--blue-200);
+  --border-primary-subtle: var(--navy-400);
+  --border-primary-soft:   var(--grey-300);
+  --border-primary-hard:   var(--navy-light-400);
+
+  --border-secondary-main:   var(--blue-500);
+  --border-secondary-subtle: var(--blue-800);
+  --border-secondary-soft:   var(--blue-700);
+  --border-secondary-hard:   var(--blue-300);
+
+  --border-neutral-main:   var(--grey-500);
+  --border-neutral-subtle: var(--grey-700);
+  --border-neutral-soft:   var(--grey-600);
+  --border-neutral-hard:   var(--grey-300);
+
+  --border-success-main:   var(--green-600);
+  --border-success-subtle: var(--green-800);
+  --border-success-soft:   var(--green-700);
+  --border-success-hard:   var(--green-400);
+
+  --border-info-main:   var(--blue-500);
+  --border-info-subtle: var(--blue-800);
+  --border-info-soft:   var(--blue-700);
+  --border-info-hard:   var(--blue-300);
+
+  --border-warning-main:   var(--yellow-600);
+  --border-warning-subtle: var(--yellow-800);
+  --border-warning-soft:   var(--yellow-700);
+  --border-warning-hard:   var(--yellow-400);
+
+  --border-error-main:   var(--red-600);
+  --border-error-subtle: var(--red-800);
+  --border-error-soft:   var(--red-700);
+  --border-error-hard:   var(--red-400);
+
+  --border-extended-yellow-main:   var(--yellow-600);
+  --border-extended-yellow-subtle: var(--yellow-800);
+  --border-extended-yellow-soft:   var(--yellow-700);
+  --border-extended-yellow-hard:   var(--yellow-400);
+
+  --border-extended-orange-main:   var(--orange-600);
+  --border-extended-orange-subtle: var(--orange-800);
+  --border-extended-orange-soft:   var(--orange-700);
+  --border-extended-orange-hard:   var(--orange-400);
+
+  --border-extended-red-main:   var(--red-600);
+  --border-extended-red-subtle: var(--red-800);
+  --border-extended-red-soft:   var(--red-700);
+  --border-extended-red-hard:   var(--red-400);
+
+  --border-extended-pink-main:   var(--pink-600);
+  --border-extended-pink-subtle: var(--pink-800);
+  --border-extended-pink-soft:   var(--pink-700);
+  --border-extended-pink-hard:   var(--pink-400);
+
+  --border-extended-violet-main:   var(--violet-600);
+  --border-extended-violet-subtle: var(--violet-800);
+  --border-extended-violet-soft:   var(--violet-700);
+  --border-extended-violet-hard:   var(--violet-400);
+
+  --border-extended-blue-main:   var(--blue-500);
+  --border-extended-blue-subtle: var(--blue-800);
+  --border-extended-blue-soft:   var(--blue-700);
+  --border-extended-blue-hard:   var(--blue-300);
+
+  --border-extended-teal-main:   var(--teal-500);
+  --border-extended-teal-subtle: var(--teal-800);
+  --border-extended-teal-soft:   var(--teal-700);
+  --border-extended-teal-hard:   var(--teal-300);
+
+  --border-extended-green-main:   var(--green-600);
+  --border-extended-green-subtle: var(--green-800);
+  --border-extended-green-soft:   var(--green-700);
+  --border-extended-green-hard:   var(--green-400);
+}
+/* Action Tokens */
+.dark-theme {
+  --action-disabled:       var(--grey-700);
+  --action-focused-visible: var(--navy-light-400);
+
+  --action-primary-hovered: var(--navy-500);
+  --action-primary-hovered-surface: var(--navy-400);
+  --action-primary-focused:         var(--navy-light-300);
+  --action-primary-selected:        var(--blue-700);
+  --action-primary-selected-hovered: var(--navy-light-700);
+  --action-primary-pressed:         var(--navy-light-900);
+
+  --action-secondary-hovered:         var(--blue-900);
+  --action-secondary-hovered-surface: var(--blue-800);
+  --action-secondary-focused:         var(--blue-300);
+  --action-secondary-selected:        var(--blue-800);
+  --action-secondary-selected-hovered: var(--blue-700);
+  --action-secondary-pressed:         var(--blue-900);
+
+  --action-neutral-hovered:         var(--grey-800);
+  --action-neutral-hovered-surface: var(--grey-700);
+  --action-neutral-focused:         var(--grey-300);
+  --action-neutral-selected:        var(--grey-700);
+  --action-neutral-selected-hovered: var(--grey-600);
+  --action-neutral-pressed:         var(--grey-800);
+
+  --action-success-hovered:         var(--green-900);
+  --action-success-hovered-surface: var(--green-800);
+  --action-success-focused:         var(--green-300);
+  --action-success-selected:        var(--green-800);
+  --action-success-selected-hovered: var(--green-700);
+  --action-success-pressed:         var(--green-900);
+
+  --action-info-hovered:         var(--blue-900);
+  --action-info-hovered-surface: var(--blue-800);
+  --action-info-focused:         var(--blue-300);
+  --action-info-selected:        var(--blue-800);
+  --action-info-selected-hovered: var(--blue-700);
+  --action-info-pressed:         var(--blue-900);
+
+  --action-warning-hovered:         var(--yellow-900);
+  --action-warning-hovered-surface: var(--yellow-800);
+  --action-warning-focused:         var(--yellow-300);
+  --action-warning-selected:        var(--yellow-800);
+  --action-warning-selected-hovered: var(--yellow-700);
+  --action-warning-pressed:         var(--yellow-900);
+
+  --action-error-hovered:         var(--red-900);
+  --action-error-hovered-surface: var(--red-800);
+  --action-error-focused:         var(--red-300);
+  --action-error-selected:        var(--red-800);
+  --action-error-selected-hovered: var(--red-700);
+  --action-error-pressed:         var(--red-900);
+
+  --action-extended-yellow-hovered:         var(--yellow-900);
+  --action-extended-yellow-hovered-surface: var(--yellow-800);
+  --action-extended-yellow-focused:         var(--yellow-300);
+  --action-extended-yellow-selected:        var(--yellow-800);
+  --action-extended-yellow-selected-hovered: var(--yellow-700);
+  --action-extended-yellow-pressed:         var(--yellow-900);
+
+  --action-extended-orange-hovered:         var(--orange-900);
+  --action-extended-orange-hovered-surface: var(--orange-800);
+  --action-extended-orange-focused:         var(--orange-300);
+  --action-extended-orange-selected:        var(--orange-800);
+  --action-extended-orange-selected-hovered: var(--orange-700);
+  --action-extended-orange-pressed:         var(--orange-900);
+
+  --action-extended-red-hovered:         var(--red-900);
+  --action-extended-red-hovered-surface: var(--red-800);
+  --action-extended-red-focused:         var(--red-300);
+  --action-extended-red-selected:        var(--red-800);
+  --action-extended-red-selected-hovered: var(--red-700);
+  --action-extended-red-pressed:         var(--red-900);
+
+  --action-extended-pink-hovered:         var(--pink-900);
+  --action-extended-pink-hovered-surface: var(--pink-800);
+  --action-extended-pink-focused:         var(--pink-300);
+  --action-extended-pink-selected:        var(--pink-800);
+  --action-extended-pink-selected-hovered: var(--pink-700);
+  --action-extended-pink-pressed:         var(--pink-900);
+
+  --action-extended-violet-hovered:         var(--violet-900);
+  --action-extended-violet-hovered-surface: var(--violet-800);
+  --action-extended-violet-focused:         var(--violet-300);
+  --action-extended-violet-selected:        var(--violet-800);
+  --action-extended-violet-selected-hovered: var(--violet-700);
+  --action-extended-violet-pressed:         var(--violet-900);
+
+  --action-extended-blue-hovered:         var(--blue-900);
+  --action-extended-blue-hovered-surface: var(--blue-800);
+  --action-extended-blue-focused:         var(--blue-300);
+  --action-extended-blue-selected:        var(--blue-800);
+  --action-extended-blue-selected-hovered: var(--blue-700);
+  --action-extended-blue-pressed:         var(--blue-900);
+
+  --action-extended-teal-hovered:         var(--teal-900);
+  --action-extended-teal-hovered-surface: var(--teal-800);
+  --action-extended-teal-focused:         var(--teal-300);
+  --action-extended-teal-selected:        var(--teal-800);
+  --action-extended-teal-selected-hovered: var(--teal-700);
+  --action-extended-teal-pressed:         var(--teal-900);
+
+  --action-extended-green-hovered:         var(--green-900);
+  --action-extended-green-hovered-surface: var(--green-800);
+  --action-extended-green-focused:         var(--green-300);
+  --action-extended-green-selected:        var(--green-800);
+  --action-extended-green-selected-hovered: var(--green-700);
+  --action-extended-green-pressed:         var(--green-900);
+}
+/* Shadows Tokens */
+.dark-theme {
+  /* Shadow base channels: iQor Navy-900 */
+  /* Elevation 1 — barely lifted (hover state, input focus ring) */
+  --shadow-1: 0 0.0625rem 0.25rem   rgba(from var(--grey-1000) r g b / 0.10);
+  /* Elevation 2 — low lift (resting cards, dropdown menus) */
+  --shadow-2: 0 0.125rem  0.5rem    rgba(from var(--grey-1000) r g b / 0.12);
+  /* Elevation 3 — medium lift (sticky nav, side panels) */
+  --shadow-3: 0 0.25rem   0.875rem  rgba(from var(--grey-1000) r g b / 0.14);
+  /* Elevation 4 — high lift (modals, dialogs, popovers) */
+  --shadow-4: 0 0.375rem  1.5rem    rgba(from var(--grey-1000) r g b / 0.15);
+  /* Elevation 5 — max lift (toasts, command palette, drawers) */
+  --shadow-5: 0 0.75rem   2.5rem    rgba(from var(--grey-1000) r g b / 0.16);
+}
+
+
+/* FONT STYLE TOKENS */
+/* font.style 1-2: font-size-1 (0.375rem/6px) */
+.font-style-1 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-1) !important;
+  font-weight: var(--font-weight-regular) !important;
+  line-height: var(--line-height-default) !important;
+}
+.font-style-2 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-1) !important;
+  font-weight: var(--font-weight-semi-bold) !important;
+  line-height: var(--line-height-default) !important;
+}
+/* font.style 3-4: font-size-2 (0.5rem/8px) */
+.font-style-3 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-2) !important;
+  font-weight: var(--font-weight-regular) !important;
+  line-height: var(--line-height-default) !important;
+}
+.font-style-4 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-2) !important;
+  font-weight: var(--font-weight-semi-bold) !important;
+  line-height: var(--line-height-default) !important;
+}
+/* font.style 5-6: font-size-3 (0.625rem/10px) */
+.font-style-5 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-3) !important;
+  font-weight: var(--font-weight-regular) !important;
+  line-height: var(--line-height-default) !important;
+}
+.font-style-6 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-3) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 7-8: font-size-4 (0.75rem/12px) */
+.font-style-7 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-4) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-8 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-4) !important; 
+  font-weight: var(--font-weight-medium) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 9-10: font-size-5 (0.875rem/14px) */
+.font-style-9,
+:where(.MuiMenuItem-root) {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-5) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-10 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-5) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 11-12: font-size-6 (1rem/16px) */
+.font-style-11 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-6) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-12 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-6) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 13-14: font-size-7 (1.125rem/18px) */
+.font-style-13 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-7) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-14 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-7) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 15-16: font-size-8 (1.25/20px) */
+.font-style-15 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-8) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-16 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-8) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 17-18: font-size-9 (1.5rem/24px) */
+.font-style-17 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-9) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-18 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-9) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 19-20: font-size-10 (1.75/28px) */
+.font-style-19 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-10) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-20 {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-10) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 21-22: font-size-11 (2rem/32px) */
+.font-style-21 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-11) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-22 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-11) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 23-24: font-size-12 (2.5rem/40px) */
+.font-style-23 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-12) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-24 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-12) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 25-26: font-size-13 (3rem/48px) */
+.font-style-25 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-13) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-26 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-13) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 27-28: font-size-14 (3.5rem/56px) */
+.font-style-27 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-14) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-28 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-14) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 29-30: font-size-15 (4rem/64px) */
+.font-style-29 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-15) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-30 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-15) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 31-32: font-size-16 (4.5rem/72px) */
+.font-style-31 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-16) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-32 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-16) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+/* font.style 33-34: font-size-17 (5rem/80px) */
+.font-style-33 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-17) !important; 
+  font-weight: var(--font-weight-regular) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+.font-style-34 { 
+  font-family: var(--font-family) !important; 
+  font-size: var(--font-size-17) !important; 
+  font-weight: var(--font-weight-semi-bold) !important; 
+  line-height: var(--line-height-default) !important; 
+}
+
+
+/* -------------------------------------------------------------------------- 
+----------------------------------------------------------------------------- */
+
+/* PRIMITIVES.NOT USE DIRECTLY */
+
+/* Color Primitives */
+:root {
+  --navy-25:  #f8f8f8;
+  --navy-50:  #e2e7eD;
+  --navy-100: #b2bbc7;
+  --navy-200: #8c9aab;
+  --navy-300: #596d85;
+  --navy-400: #334b69;
+  --navy-500: #001e44;  /* iQor Navy */
+  --navy-600: #001b3e;
+  --navy-700: #001530;
+  --navy-800: #001125;
+  --navy-900: #000d1d;
+
+  --navy-light-25:  #f5f9ff;
+  --navy-light-50:  #e4f0ff;
+  --navy-light-100: #d4e7ff;
+  --navy-light-200: #c3ddff;
+  --navy-light-300: #b2d4ff;
+  --navy-light-400: #a1caff;
+  --navy-light-500: #75a7e7;
+  --navy-light-600: #487cbe;
+  --navy-light-700: #265796;
+  --navy-light-800: #0e386d;
+  --navy-light-900: #001e44;
+
+  --grey-0:    #ffffff;
+  --grey-25:   #fcfcfc;
+  --grey-50:   #f5f5f5;
+  --grey-100:  #f0f0f0;
+  --grey-200:  #d9d9d9;
+  --grey-300:  #bdbdbd;
+  --grey-400:  #8c8c8c;
+  --grey-500:  #595959;
+  --grey-600:  #454545;
+  --grey-700:  #262626;
+  --grey-800:  #1f1f1f;
+  --grey-900:  #141414;
+  --grey-1000: #000000;
+
+  --yellow-25:  #fffbf0;
+  --yellow-50:  #fef8ea;
+  --yellow-100: #fdeecd;
+  --yellow-200: #fbe1a5;
+  --yellow-300: #f9d47b;
+  --yellow-400: #fdcc3c;
+  --yellow-500: #f5c32e;  /* iQor Yellow */
+  --yellow-600: #8f6914;
+  --yellow-700: #6f5110;
+  --yellow-800: #50390b;
+  --yellow-900: #332407;
+
+  --orange-25:  #fff8f5;
+  --orange-50:  #fdf3ee;
+  --orange-100: #fbe2d5;
+  --orange-200: #fcc8ad;
+  --orange-300: #f7ae89;
+  --orange-400: #f99866;
+  --orange-500: #f67e42;
+  --orange-600: #b5490f;
+  --orange-700: #8c3809;
+  --orange-800: #632806;
+  --orange-900: #3f1903;
+
+  --red-25:  #fffafb;
+  --red-50:  #fff1f4;
+  --red-100: #f7d5db;
+  --red-200: #f3b2bd;
+  --red-300: #ef8294;
+  --red-400: #ea5c74;
+  --red-500: #e53855;   /* iQor Red */
+  --red-600: #cc2440;
+  --red-700: #a3283c;
+  --red-800: #7b1929;
+  --red-900: #5e1320;
+
+  --pink-25:  #fffafc;
+  --pink-50:  #fff4f8;
+  --pink-100: #ffe3ee;
+  --pink-200: #ffc9de;
+  --pink-300: #ffb9d5;
+  --pink-400: #f99cc1;
+  --pink-500: #f57faf;
+  --pink-600: #b83476;
+  --pink-700: #8f2259;
+  --pink-800: #66153f;
+  --pink-900: #420c28;
+
+  --violet-25:  #f9f7fd;
+  --violet-50:  #f3f0f9;
+  --violet-100: #e3daf2;
+  --violet-200: #ccbde7;
+  --violet-300: #b59edc;
+  --violet-400: #9e81d1;
+  --violet-500: #8965c7;
+  --violet-600: #7456a9;
+  --violet-700: #61488d;
+  --violet-800: #4e3a71;
+  --violet-900: #3e2d5a;
+
+  --blue-25:  #f5faff;
+  --blue-50:  #eaf1f8;
+  --blue-100: #d4e3f1;
+  --blue-200: #a6c4e1;
+  --blue-300: #7ca9d3;
+  --blue-400: #548fc6;
+  --blue-500: #2f76b9;
+  --blue-600: #28649d;
+  --blue-700: #215483;
+  --blue-800: #1b4369;
+  --blue-900: #153553;
+
+  --teal-25:  #f4fbfa;
+  --teal-50:  #ebf5f4;
+  --teal-100: #d0e6e4;
+  --teal-200: #abd2cf;
+  --teal-300: #84bdb9;
+  --teal-400: #5eaaa4;
+  --teal-500: #3b9790;   /* iQor Teal */
+  --teal-600: #32807a;
+  --teal-700: #2a6b66;
+  --teal-800: #225652;
+  --teal-900: #1b4441;
+
+  --green-25:  #f8fdf7;
+  --green-50:  #edf5ec;
+  --green-100: #d5e9d4;
+  --green-200: #aad3a8;
+  --green-300: #83bf80;
+  --green-400: #6bb267;
+  --green-500: #469f41;
+  --green-600: #2d7a29;
+  --green-700: #1f5c1c;
+  --green-800: #134011;
+  --green-900: #092909;
+}
+
+/* Font Family */
+:root {
+  --font-family: 'Aptos', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Font Size */
+:root {
+  --font-size-1: 0.375rem;  /* 6px */
+  --font-size-2: 0.5rem;    /* 8px */
+  --font-size-3: 0.625rem;  /* 10px */
+  --font-size-4: 0.75rem;   /* 12px */
+  --font-size-5: 0.875rem;  /* 14px */
+  --font-size-6: 1rem;      /* 16px */
+  --font-size-7: 1.125rem;  /* 18px */
+  --font-size-8: 1.25rem;   /* 20px */
+  --font-size-9: 1.5rem;    /* 24px */
+  --font-size-10: 1.75rem;  /* 28px */
+  --font-size-11: 2rem;     /* 32px */
+  --font-size-12: 2.5rem;   /* 40px */
+  --font-size-13: 3rem;     /* 48px */
+  --font-size-14: 3.5rem;   /* 56px */
+  --font-size-15: 4rem;     /* 64px */
+  --font-size-16: 4.5rem;   /* 72px */
+  --font-size-17: 5rem;     /* 80px */
+}
+
+/* Font Weight */
+:root {
+  --font-weight-light: 300;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semi-bold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extra-bold: 800;
+}
+
+/* Line Height */
+:root {
+  --line-height-tight: 1.1;
+  --line-height-default: 1.4;
+  --line-height-relaxed: 1.6;
+}

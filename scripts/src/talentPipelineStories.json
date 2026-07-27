@@ -1,0 +1,927 @@
+{
+  "module": "Talent Pipeline",
+  "generated": "2026-06-02",
+  "author": "Replit Agent (Planning)",
+  "totalStories": 60,
+  "features": [
+    {
+      "id": 1,
+      "title": "Pipeline Main View & Candidate Table",
+      "intro": "The default landing view of the Talent Pipeline module: a full-featured candidate DataTable showing Candidate, Requisition, Status, Sub-Status, Document Status, Location, Recruiter, Date Applied, and Actions columns. These stories improve sortability, readability, performance, and export capability of that table.",
+      "stories": [
+        {
+          "id": "TP-1.1",
+          "title": "Sort candidate table by column",
+          "priority": "High",
+          "userStory": "As a recruiter, I want to sort the candidate table by any column (name, requisition, status, date applied, recruiter) so that I can quickly organize a large candidate pool.",
+          "requirements": "Click a column header to sort asc/desc/none (3-state). Visual sort indicator (arrow). Sort persists while filtering. Default sort = Date Applied descending.",
+          "ac": [
+            "Given the table has results, when I click a sortable header, then rows reorder and an arrow shows the direction.",
+            "When I click the same header again, then it reverses; a third click clears sort back to default.",
+            "Sorting respects the currently applied filters (only visible rows are sorted)."
+          ],
+          "uiux": "Sort indicator uses semantic icon tokens; header hover shows pointer. Keep header text style consistent with the rest of the table.",
+          "dev": "`DataTable.tsx`, `TalentPipeline.tsx`. Add `data-testid` to sortable headers (`talent-pipeline__col-header-<key>`).",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-1.2",
+          "title": "Consistent table text styling & truncation with tooltips",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want long values (names, job titles, locations) to truncate cleanly with a tooltip so that the table stays readable and aligned.",
+          "requirements": "Cells truncate with ellipsis at fixed widths; hovering reveals full value via tooltip. Typography uses the project `.font-style-*` classes consistently across all columns.",
+          "ac": [
+            "Given a value longer than its column, when rendered, then it shows an ellipsis and no layout shift.",
+            "When I hover a truncated cell, then a tooltip shows the full text."
+          ],
+          "uiux": "Match the text-consistency direction already requested for the Requisitions Tracker.",
+          "dev": "`DataTable.tsx`.",
+          "existingDraft": "#344"
+        },
+        {
+          "id": "TP-1.3",
+          "title": "Sticky header & horizontal scroll on narrow screens",
+          "priority": "Medium",
+          "userStory": "As a recruiter on a laptop, I want the table header to stay visible while scrolling and the table to scroll horizontally when columns don't fit so that I never lose column context.",
+          "requirements": null,
+          "ac": [
+            "Given many rows, when I scroll vertically, then the header row remains pinned.",
+            "Given a narrow viewport, when columns overflow, then a horizontal scrollbar appears (no clipped/overlapping content)."
+          ],
+          "uiux": null,
+          "dev": "`DataTable.tsx`, container overflow handling.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-1.4",
+          "title": "Empty state for no matching candidates",
+          "priority": "High",
+          "userStory": "As a recruiter, I want a clear empty state when no candidates match my filters so that I understand the table isn't broken and know how to recover.",
+          "requirements": null,
+          "ac": [
+            "Given filters that match nothing, then an illustrated empty state shows a message and a \"Clear filters\" action.",
+            "When I click \"Clear filters\", then filters reset and results return."
+          ],
+          "uiux": "Distinguish \"no candidates at all\" vs \"no matches for filters\" copy.",
+          "dev": "`TalentPipeline.tsx` list render branch.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-1.5",
+          "title": "Loading skeletons for the table",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want skeleton rows while candidates load so that the page feels responsive and I know data is coming.",
+          "requirements": null,
+          "ac": [
+            "Given data is loading, then skeleton rows render with the same column layout.",
+            "When data arrives, skeletons are replaced without layout shift."
+          ],
+          "uiux": null,
+          "dev": "`DataTable.tsx` loading prop; `data-testid=\"talent-pipeline__table-skeleton\"`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-1.6",
+          "title": "Export current view to Excel/CSV",
+          "priority": "Medium",
+          "userStory": "As a recruiter/manager, I want to export the currently filtered candidate list to Excel/CSV so that I can share or report offline.",
+          "requirements": "Export respects active filters, sort, and visible columns. File name includes typology + date.",
+          "ac": [
+            "Given a filtered table, when I click Export, then a file downloads containing exactly the visible rows and columns.",
+            "Personally identifiable fields included match what's on screen (no hidden columns leaked)."
+          ],
+          "uiux": null,
+          "dev": "Reuse any existing export util; otherwise client-side CSV. `data-testid=\"talent-pipeline__export-button\"`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-1.7",
+          "title": "Pagination / virtualized scrolling for large pools",
+          "priority": "Medium",
+          "userStory": "As a recruiter with thousands of candidates, I want the table to paginate or virtualize so that the page stays fast.",
+          "requirements": null,
+          "ac": [
+            "Given a large dataset, then rendering stays responsive (no multi-second freeze).",
+            "Page controls (or smooth virtual scroll) let me reach all rows.",
+            "Selection state survives page changes."
+          ],
+          "uiux": null,
+          "dev": "`DataTable.tsx`. Confirm interaction with bulk-select across pages.",
+          "existingDraft": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Typology & Lifecycle Navigation",
+      "intro": "The typology cards (Agent/Hourly, Exempt, Confidential) and the lifecycle stepper cards act as both progress indicators and stage filters. These stories ensure the navigation layer is accurate, responsive, and accessible.",
+      "stories": [
+        {
+          "id": "TP-2.1",
+          "title": "Typology cards show live counts and persist selection",
+          "priority": "High",
+          "userStory": "As a recruiter, I want each typology card to show the number of candidates and remember my selection so that I can focus on one population at a time.",
+          "requirements": null,
+          "ac": [
+            "Given the pipeline loads, then each typology card displays an accurate candidate count for that typology.",
+            "When I select a typology and navigate away and back, then the same typology stays selected."
+          ],
+          "uiux": "A typology is always selected (no \"none\" state). Active card has clear selected styling.",
+          "dev": "`TalentPipeline.tsx` typology row.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-2.2",
+          "title": "Lifecycle stepper cards filter the table with live counts",
+          "priority": "High",
+          "userStory": "As a recruiter, I want to click a lifecycle stage card to filter the table to that stage and see per-stage counts so that I can work one stage at a time.",
+          "requirements": null,
+          "ac": [
+            "Given a typology is selected, then each stage card shows the count of candidates currently in that stage.",
+            "When I click a stage card, then the table filters to that stage and the card shows an active state; clicking again clears the stage filter.",
+            "Counts update when candidates move stage."
+          ],
+          "uiux": null,
+          "dev": "`lifecycleStages.map` in `TalentPipeline.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-2.3",
+          "title": "Stepper card labels wrap/truncate cleanly on narrow screens",
+          "priority": "Medium",
+          "userStory": "As a recruiter on a small screen, I want stage labels (e.g. \"Apply / Prescreen\") to wrap or truncate cleanly so that cards never overflow.",
+          "requirements": null,
+          "ac": [
+            "Given common laptop widths, then no stage card overflows its flex container.",
+            "Long labels wrap to two lines or truncate with ellipsis within the card min-width."
+          ],
+          "uiux": null,
+          "dev": "Stepper card component in `TalentPipeline.tsx`.",
+          "existingDraft": "#347"
+        },
+        {
+          "id": "TP-2.4",
+          "title": "Keyboard navigation across typology & stepper",
+          "priority": "Low",
+          "userStory": "As a keyboard user, I want to tab to and activate typology/stage cards so that I can navigate without a mouse.",
+          "requirements": null,
+          "ac": [
+            "Cards are focusable, show a visible focus ring, and activate on Enter/Space.",
+            "Tab order is logical left-to-right."
+          ],
+          "uiux": null,
+          "dev": "role/aria + keydown handlers.",
+          "existingDraft": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Filtering & Search",
+      "intro": "Quick search, inline column filters, the Advanced Requisitions Filter widget, date ranges, and posting status. These stories cover the full spectrum of filter interactions from a fast one-box search to persisted filter presets.",
+      "stories": [
+        {
+          "id": "TP-3.1",
+          "title": "Unified quick search",
+          "priority": "High",
+          "userStory": "As a recruiter, I want one search box that matches candidate name, email, candidate ID, and requisition ID so that I can find anyone fast.",
+          "requirements": null,
+          "ac": [
+            "Given text in the search box, then the table filters in real time across all four fields.",
+            "Clearing the box restores results.",
+            "Search combines (AND) with active filters."
+          ],
+          "uiux": "Debounced input; clear (\"x\") affordance; consistent placeholder copy.",
+          "dev": "`TalentPipeline.tsx` quick search (~line 1070).",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-3.2",
+          "title": "Restore the Filters icon button",
+          "priority": "High",
+          "userStory": "As a recruiter, I want the Filters icon button back in the toolbar so that I can open advanced filters from a familiar place.",
+          "requirements": null,
+          "ac": [
+            "Given the toolbar, then a Filters icon button is present and opens the advanced filter UI.",
+            "Its state reflects whether filters are active."
+          ],
+          "uiux": null,
+          "dev": "Toolbar in `TalentPipeline.tsx`.",
+          "existingDraft": "#93"
+        },
+        {
+          "id": "TP-3.3",
+          "title": "Inline column filters",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want inline dropdown filters (Country, Work Location, Profit Center, Client, Functional Area, Vertical) so that I can narrow the table without opening a drawer.",
+          "requirements": null,
+          "ac": [
+            "Given inline filters, then each applies immediately to candidate rows.",
+            "Multiple inline filters combine (AND).",
+            "Options come from DB-driven lookups."
+          ],
+          "uiux": null,
+          "dev": "`TalentPipeline.tsx` inline filters (~lines 1206–1280), `useLookup`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-3.4",
+          "title": "Advanced Requisitions Filter widget",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want an advanced filter panel for requisition attributes (ID, Job Title, Status, Target Hire Date, Work Location, Hiring Manager, Profit Center, Posting Status) so that I can filter candidates by their requisition.",
+          "requirements": null,
+          "ac": [
+            "Given advanced filters, when applied, then the candidate list narrows to candidates whose requisition matches.",
+            "An Apply and a Reset action are available.",
+            "Applied criteria are summarized."
+          ],
+          "uiux": null,
+          "dev": "`RequisitionsFilterWidget.tsx`, `applyRequisitionsFilters`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-3.5",
+          "title": "Date-range filters (profile created, applied)",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to filter by Profile Creation Date and Application Date ranges so that I can focus on recent or specific time windows.",
+          "requirements": null,
+          "ac": [
+            "Given from/to dates, then only candidates within the inclusive range remain.",
+            "Invalid ranges (from > to) are prevented or flagged."
+          ],
+          "uiux": null,
+          "dev": "`SingleDatePicker.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-3.6",
+          "title": "Active filter chips with individual & bulk clear",
+          "priority": "High",
+          "userStory": "As a recruiter, I want active filters shown as removable chips with a \"Clear all\" so that I always know what's applied and can reset quickly.",
+          "requirements": null,
+          "ac": [
+            "Given any active filter (typology stage, inline, advanced, search, date), then a chip appears summarizing it.",
+            "When I remove a chip, then only that filter clears.",
+            "\"Clear all\" resets everything."
+          ],
+          "uiux": "Mirror the existing \"Clear Filters\" pattern from the Requisitions header (a kept user preference).",
+          "dev": "`TalentPipeline.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-3.7",
+          "title": "Persist filter state across navigation",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want my filters (and stage/typology) to persist when I leave the pipeline and return so that I don't rebuild my view each time.",
+          "requirements": null,
+          "ac": [
+            "Given applied filters, when I navigate away and back within the session, then the same filters are restored."
+          ],
+          "uiux": null,
+          "dev": "Component state or localStorage; coordinate with TP-2.1.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-3.8",
+          "title": "Move inline date-range & posting-status into the Finder panel",
+          "priority": "Low",
+          "userStory": "As a recruiter, I want the date-range and posting-status filters consolidated into the Finder panel so that all requisition-level filters live in one place.",
+          "requirements": null,
+          "ac": [
+            "Given the Finder panel, then date-range and posting-status controls appear inside it alongside Country/Work Location/Profit Center.",
+            "They still filter correctly.",
+            "The old external controls are removed."
+          ],
+          "uiux": null,
+          "dev": "`TalentPipeline.tsx`, `RequisitionWidget.tsx`.",
+          "existingDraft": "#360"
+        },
+        {
+          "id": "TP-3.9",
+          "title": "Saved filter presets / views",
+          "priority": "Low",
+          "userStory": "As a power recruiter, I want to save and reapply named filter presets so that I can switch between recurring views (e.g. \"My USA agents this week\").",
+          "requirements": null,
+          "ac": [
+            "Given a configured filter set, when I save it with a name, then it appears in a presets list and reapplies all criteria on selection.",
+            "Presets persist per user."
+          ],
+          "uiux": null,
+          "dev": "Persistence layer TBD (localStorage or backend).",
+          "existingDraft": null
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Requisitions Finder Widget",
+      "intro": "The left-docked panel of requisition cards that filter the candidate table. These stories improve discoverability, panel ergonomics, and the connection between the Finder and the table.",
+      "stories": [
+        {
+          "id": "TP-4.1",
+          "title": "Click a requisition card to filter the table",
+          "priority": "High",
+          "userStory": "As a recruiter, I want clicking a requisition card in the Finder to filter the table to only that requisition's candidates so that I can focus on one req.",
+          "requirements": null,
+          "ac": [
+            "Given the Finder shows cards, when I click a card, then the table shows only that requisition's candidates and the card is highlighted as selected.",
+            "Clicking it again clears the selection."
+          ],
+          "uiux": null,
+          "dev": "`RequisitionWidget.tsx` `onRequisitionClick` → `handleRequisitionSelect` in `TalentPipeline.tsx`.",
+          "existingDraft": "#408 (in progress)"
+        },
+        {
+          "id": "TP-4.2",
+          "title": "Collapse / expand the Finder panel",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to collapse the Finder to reclaim horizontal space and expand it when I need it.",
+          "requirements": null,
+          "ac": [
+            "Given the Finder, when I click collapse, then it animates closed and the table widens.",
+            "Expand restores it; a clear toggle affordance is always visible."
+          ],
+          "uiux": null,
+          "dev": "`reqPanelOpen`, `Collapse` in `TalentPipeline.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-4.3",
+          "title": "Resize the Finder panel by dragging",
+          "priority": "Low",
+          "userStory": "As a recruiter, I want to drag the Finder's edge to resize it (and double-click to snap to presets) so that I can balance panel vs table space.",
+          "requirements": null,
+          "ac": [
+            "Given the panel, then a drag handle on its right edge resizes width within min/max bounds.",
+            "Double-click snaps to a narrow/wide preset.",
+            "Layout reflows without overlap."
+          ],
+          "uiux": null,
+          "dev": "Panel currently fixed 288px in `RequisitionWidget.tsx`.",
+          "existingDraft": "#355"
+        },
+        {
+          "id": "TP-4.4",
+          "title": "Persist Finder collapsed/expanded state",
+          "priority": "Low",
+          "userStory": "As a recruiter who always collapses the Finder, I want it to remember that choice between sessions so that I don't toggle every load.",
+          "requirements": null,
+          "ac": [
+            "Given I collapse the Finder, when I reload or revisit later, then it stays collapsed.",
+            "The preference survives page reloads."
+          ],
+          "uiux": null,
+          "dev": "localStorage key (e.g. `requisitions_finder_collapsed`).",
+          "existingDraft": "#361"
+        },
+        {
+          "id": "TP-4.5",
+          "title": "Remember the last open Finder tab",
+          "priority": "Low",
+          "userStory": "As a recruiter, I want the Finder to reopen on the tab I last used (Requisition Finder vs Candidate Filters) so that I keep my context.",
+          "requirements": null,
+          "ac": [
+            "Given I switch Finder tabs and navigate away, when I return, then the last active tab is restored."
+          ],
+          "uiux": null,
+          "dev": "Persist active tab + open state.",
+          "existingDraft": "#356"
+        },
+        {
+          "id": "TP-4.6",
+          "title": "Auto-collapse Finder when split-screen detail opens",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want the Finder to auto-collapse when a candidate detail opens in split-screen so that the three-pane layout isn't cramped, and to restore when I close the detail.",
+          "requirements": null,
+          "ac": [
+            "Given the Finder is open, when split-screen detail opens, then the Finder collapses automatically.",
+            "When the detail closes, then the Finder restores to its prior state."
+          ],
+          "uiux": null,
+          "dev": "Coordinate with TP-5.1.",
+          "existingDraft": "#357"
+        },
+        {
+          "id": "TP-4.7",
+          "title": "Search & highlight within the Finder card list",
+          "priority": "Medium",
+          "userStory": "As a recruiter with many open reqs, I want to search/scroll the Finder card list and see the selected card highlighted so that I can find a requisition quickly.",
+          "requirements": null,
+          "ac": [
+            "Given many cards, then a search field filters the card list.",
+            "The list scrolls independently.",
+            "The active req card is visually highlighted and scrolled into view."
+          ],
+          "uiux": null,
+          "dev": "`RequisitionWidget.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-4.8",
+          "title": "Finder cards show per-stage candidate counts",
+          "priority": "Low",
+          "userStory": "As a recruiter, I want each Finder card to show how many candidates it has (optionally by stage) so that I can prioritize which req to work.",
+          "requirements": null,
+          "ac": [
+            "Given a req card, then it displays an accurate candidate count.",
+            "The count reflects current filters where applicable."
+          ],
+          "uiux": null,
+          "dev": "`RequisitionWidget.tsx`.",
+          "existingDraft": null
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Candidate Detail Panel",
+      "intro": "The split-screen / fullscreen detail panel and its tabs (Summary, Interview/Assessments, Notes/Comms, Documents, Offers/BGC, Audit Trail, PreHire). These stories cover panel behaviour, navigation context preservation, and tab content completeness.",
+      "stories": [
+        {
+          "id": "TP-5.1",
+          "title": "Split-screen vs fullscreen toggle",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to toggle the candidate detail between a split-screen panel and fullscreen so that I can choose focus vs context.",
+          "requirements": null,
+          "ac": [
+            "Given the detail is open, then a header control toggles split/fullscreen.",
+            "The chosen mode is remembered for the session.",
+            "Content reflows correctly in both modes."
+          ],
+          "uiux": null,
+          "dev": "`CandidateDetailPanel.tsx` (split width `min(840px, calc(100vw - var(--spacing-32)))`).",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-5.2",
+          "title": "Slide-in animation for the detail panel",
+          "priority": "Low",
+          "userStory": "As a recruiter, I want the detail panel to slide in from the right (and out on close) with the scrim fading in sync so that transitions feel polished.",
+          "requirements": null,
+          "ac": [
+            "Given I open a candidate, then the panel slides in from the right over ~200ms and the scrim fades in.",
+            "Closing reverses both in sync."
+          ],
+          "uiux": null,
+          "dev": "`CandidateDetailPanel.tsx`.",
+          "existingDraft": "#364"
+        },
+        {
+          "id": "TP-5.3",
+          "title": "Open detail without losing place in the list",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want opening (and closing) a candidate detail to preserve my scroll position and keep the selected row in view so that I don't lose my place.",
+          "requirements": null,
+          "ac": [
+            "Given I scroll the list and open a candidate, when I close the detail, then the list is at the same scroll position.",
+            "The previously selected row is visible/highlighted."
+          ],
+          "uiux": null,
+          "dev": "`TalentPipeline.tsx`.",
+          "existingDraft": "#365"
+        },
+        {
+          "id": "TP-5.4",
+          "title": "Keep filtered view in sync when navigating back from a candidate",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want returning from a candidate to land on the same typology/stage/filter context I left so that there's no jarring reset.",
+          "requirements": null,
+          "ac": [
+            "Given a selected typology/stage and filters, when I drill into a candidate and press Back, then I return to the exact same filtered view."
+          ],
+          "uiux": null,
+          "dev": "`TalentPipeline.tsx`; coordinate with TP-3.7.",
+          "existingDraft": "#342"
+        },
+        {
+          "id": "TP-5.5",
+          "title": "Tabbed detail navigation",
+          "priority": "High",
+          "userStory": "As a recruiter, I want the detail organized into clear tabs (Summary, Interview/Assessments, Notes/Comms, Documents, Offers/BGC, Audit Trail, PreHire) so that I can find information fast.",
+          "requirements": null,
+          "ac": [
+            "Given an open candidate, then tabs are present and switch content without closing the panel.",
+            "Tabs not relevant to the stage are hidden (e.g. PreHire only in PreHire stage).",
+            "The active tab is clearly indicated."
+          ],
+          "uiux": null,
+          "dev": "`CandidateDetailPanel.tsx` tab definitions.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-5.6",
+          "title": "Complete, scannable Summary tab",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want the Summary tab to show key identifiers (ID, email, phone, location, source) and current status/sub-status at a glance so that I can orient instantly.",
+          "requirements": null,
+          "ac": [
+            "Given the Summary tab, then all key fields render (or show a clear \"—\" when missing).",
+            "The current status/sub-status/document-status chips match the row in the table."
+          ],
+          "uiux": null,
+          "dev": "`CandidateDetailPanel.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-5.7",
+          "title": "Unified Notes / Comms timeline",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want recruiter notes, system communications, and email history in one chronological timeline so that I see the full interaction history.",
+          "requirements": null,
+          "ac": [
+            "Given the Notes/Comms tab, then entries are ordered newest-first with type indicators (note/system/email).",
+            "I can add a note inline.",
+            "New notes appear immediately."
+          ],
+          "uiux": null,
+          "dev": "`CandidateDetailPanel.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-5.8",
+          "title": "Consistent placeholder copy in comment/note inputs",
+          "priority": "Low",
+          "userStory": "As a recruiter, I want comment/note/reason inputs to use consistent placeholder style so that the app feels polished.",
+          "requirements": null,
+          "ac": [
+            "Given any note/comment/reason field in the pipeline, then placeholders follow one style guide (consistent capitalization, no trailing ellipsis)."
+          ],
+          "uiux": null,
+          "dev": "Audit detail-panel and modal textareas.",
+          "existingDraft": "#350"
+        },
+        {
+          "id": "TP-5.9",
+          "title": "Next/Previous candidate navigation within the panel",
+          "priority": "Medium",
+          "userStory": "As a recruiter reviewing many candidates, I want Next/Previous controls inside the detail panel so that I can move through the filtered list without closing it.",
+          "requirements": null,
+          "ac": [
+            "Given the detail is open, then Next/Prev move to the adjacent candidate in the current filtered/sorted order.",
+            "Controls disable at list ends.",
+            "The underlying list selection/scroll follows."
+          ],
+          "uiux": null,
+          "dev": "`CandidateDetailPanel.tsx` + list ordering from `TalentPipeline.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-5.10",
+          "title": "Shareable deep link to a candidate",
+          "priority": "Low",
+          "userStory": "As a recruiter, I want a way to copy a link/identifier that reopens a specific candidate so that I can share context with a colleague.",
+          "requirements": null,
+          "ac": [
+            "Given an open candidate, then a \"copy link\" affordance copies a stable identifier/URL.",
+            "Opening it (in-app) navigates to that candidate's detail."
+          ],
+          "uiux": null,
+          "dev": "Navigation is state-based (no react-router); may require an addressable state mechanism.",
+          "existingDraft": null
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Candidate Actions & Workflow",
+      "intro": "Stage moves, disposition, communications, documents, interviews, and prehire — all context-aware by stage and pipeline mode (Agent/Hourly vs Exempt vs Confidential). These stories ensure recruiters can take the right action at the right time with a clear audit trail.",
+      "stories": [
+        {
+          "id": "TP-6.1",
+          "title": "Move/advance stage with confirmation",
+          "priority": "High",
+          "userStory": "As a recruiter, I want to advance a candidate to the next stage (e.g. \"Forward to Verbal Offer\") with a confirmation so that progression is deliberate and logged.",
+          "requirements": null,
+          "ac": [
+            "Given a candidate, when I choose the advance action, then a confirmation appears.",
+            "On confirm the status/sub-status updates, the row reflects the new stage, and an audit entry is recorded."
+          ],
+          "uiux": null,
+          "dev": "Actions are context-aware by `pipelineMode` (Agent/Hourly vs Exempt).",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-6.2",
+          "title": "Reject / disposition with reason",
+          "priority": "High",
+          "userStory": "As a recruiter, I want to reject a candidate by selecting a disposition reason and optional feedback so that rejections are consistent and auditable.",
+          "requirements": null,
+          "ac": [
+            "Given the reject action, then a modal requires a reason (e.g. \"Poor Communication\", \"Ineligible for rehire\") and allows feedback.",
+            "On confirm the candidate moves to Rejected/Withdraw with the reason stored and an audit entry created."
+          ],
+          "uiux": null,
+          "dev": "Disposition modal in `TalentPipeline.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-6.3",
+          "title": "Email candidate with templates",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to email a candidate using templates and a priority level so that I communicate quickly and consistently.",
+          "requirements": null,
+          "ac": [
+            "Given the email action, then I can pick a template, edit before sending, set priority, and send.",
+            "The sent email appears in the Notes/Comms timeline."
+          ],
+          "uiux": null,
+          "dev": "Template support exists (`/templates`).",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-6.4",
+          "title": "Document upload, verify, and bulk download",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to upload, verify, and download candidate documents (including a ZIP of all) with clear statuses so that I can manage pre-hire paperwork.",
+          "requirements": null,
+          "ac": [
+            "Given the Documents tab, then I can upload files, set status (Uploaded/Validated/Rejected/Verified/Pending), and download all as a ZIP.",
+            "Mandatory docs are clearly flagged when missing."
+          ],
+          "uiux": null,
+          "dev": "`CandidateDetailPanel.tsx`, JSZip.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-6.5",
+          "title": "Schedule interview & Teams link",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to schedule/update an interview and attach a Teams meeting link so that interviews are coordinated from the candidate record.",
+          "requirements": null,
+          "ac": [
+            "Given a candidate in an interview stage, then I can set date/time and a Teams link.",
+            "The schedule shows in the Interview tab and an audit entry is recorded."
+          ],
+          "uiux": null,
+          "dev": "Interview/tasks handling in detail panel.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-6.6",
+          "title": "Complete PreHire validation",
+          "priority": "High",
+          "userStory": "As a recruiter, I want to complete PreHire validation so that the candidate gets a Domain ID and advances toward hire.",
+          "requirements": null,
+          "ac": [
+            "Given a candidate in PreHire Validation, when I complete validation, then a unique Domain ID is generated.",
+            "Status becomes \"PreHire Validation Completed\".",
+            "Terminal-state guards hide further edits as defined."
+          ],
+          "uiux": null,
+          "dev": "`CandidatePrehirePage.tsx`, `server/lib/prehire.ts`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-6.7",
+          "title": "Context-aware action availability",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want only the actions valid for a candidate's current stage and pipeline mode to be shown so that I can't make invalid transitions.",
+          "requirements": null,
+          "ac": [
+            "Given a candidate, then the actions menu lists only stage/mode-appropriate actions.",
+            "Terminal states (Hired, PreHire Completed) hide mutating actions."
+          ],
+          "uiux": null,
+          "dev": "Action gating logic in `CandidateDetailPanel.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-6.8",
+          "title": "Audit trail of all actions",
+          "priority": "Medium",
+          "userStory": "As a recruiter/auditor, I want every status change, document action, communication, and AI action logged chronologically so that the candidate's history is fully traceable.",
+          "requirements": null,
+          "ac": [
+            "Given the Audit Trail tab, then all material actions appear with timestamp, actor, and description in chronological order."
+          ],
+          "uiux": null,
+          "dev": "Audit Trail tab.",
+          "existingDraft": null
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Offers & Background Check",
+      "intro": "Verbal and legal offer generation, offer preview, and background check tracking. The offer calculator respects geo pay components and currency, and the BGC integration surfaces vendor status in the candidate record.",
+      "stories": [
+        {
+          "id": "TP-7.1",
+          "title": "Generate a verbal offer via the calculator",
+          "priority": "High",
+          "userStory": "As a recruiter, I want a guided calculator to compute salary and generate a verbal offer so that offers are accurate and fast.",
+          "requirements": null,
+          "ac": [
+            "Given the offer calculator, then a multi-step wizard collects inputs and computes salary (respecting geo pay components/currency).",
+            "The result is saved to the candidate's Offers tab."
+          ],
+          "uiux": null,
+          "dev": "`OfferCalculatorModal.tsx`; geo pay auto-population conventions.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-7.2",
+          "title": "Create a legal offer",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to create a formal legal offer letter so that the candidate receives a binding offer.",
+          "requirements": null,
+          "ac": [
+            "Given a candidate with an approved verbal offer, then I can create a legal offer.",
+            "It is recorded in the Offers/BGC tab with status."
+          ],
+          "uiux": null,
+          "dev": "`CreateLegalOfferModal.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-7.3",
+          "title": "Preview an offer before sending",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to preview the generated offer before sending so that I can catch errors.",
+          "requirements": null,
+          "ac": [
+            "Given a generated offer, then a preview shows the final content.",
+            "I can go back to edit or confirm to send."
+          ],
+          "uiux": null,
+          "dev": "`VerbalOfferPreviewModal.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-7.4",
+          "title": "Initiate and track background check",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to initiate a background check and track its status (vendor, result) so that I know when a candidate is cleared.",
+          "requirements": null,
+          "ac": [
+            "Given the Offers/BGC tab, then I can initiate a BGC and see vendor + status updates (e.g. Sterling).",
+            "Status changes are reflected and audited."
+          ],
+          "uiux": null,
+          "dev": "BGC section in `CandidateDetailPanel.tsx`.",
+          "existingDraft": null
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Bulk Actions & Selection",
+      "intro": "Multi-select rows and the floating selection bar that surfaces bulk actions. These stories ensure recruiters can efficiently act on many candidates at once, with appropriate safeguards for destructive operations.",
+      "stories": [
+        {
+          "id": "TP-8.1",
+          "title": "Multi-select rows & select-all",
+          "priority": "High",
+          "userStory": "As a recruiter, I want to select multiple candidates (and select-all on the page) so that I can act on many at once.",
+          "requirements": null,
+          "ac": [
+            "Given checkboxes, then I can select individual rows.",
+            "A header checkbox selects/deselects all visible rows.",
+            "The count reflects the selection accurately."
+          ],
+          "uiux": null,
+          "dev": "`DataTable.tsx`, `TalentPipeline.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-8.2",
+          "title": "Floating selection bar with count",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want a floating bar showing how many candidates are selected and the available actions so that bulk actions are discoverable.",
+          "requirements": null,
+          "ac": [
+            "Given ≥1 selected, then a bottom selection bar shows the count, a Clear action, and bulk actions.",
+            "Clearing hides the bar."
+          ],
+          "uiux": null,
+          "dev": "`talent-pipeline__selection-actions-bar`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-8.3",
+          "title": "Slide-up animation for the selection bar",
+          "priority": "Low",
+          "userStory": "As a recruiter, I want the selection bar to slide up/fade in when it appears and slide down/fade out when it leaves so that it feels intentional.",
+          "requirements": null,
+          "ac": [
+            "Given the first candidate is selected, then the bar slides up and fades in over ~200ms.",
+            "Deselecting all reverses the animation."
+          ],
+          "uiux": null,
+          "dev": "`TalentPipeline.tsx`.",
+          "existingDraft": "#354"
+        },
+        {
+          "id": "TP-8.4",
+          "title": "Context-aware bulk actions",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want bulk actions to adapt to the selection (stage-specific actions when all share a status, safe defaults when mixed) so that I don't trigger invalid transitions.",
+          "requirements": null,
+          "ac": [
+            "Given all selected share a status, then stage-specific bulk actions appear.",
+            "Given mixed statuses, then only safe actions (Email, Disposition/Reject) appear."
+          ],
+          "uiux": null,
+          "dev": "`TalentPipeline.tsx`.",
+          "existingDraft": null
+        },
+        {
+          "id": "TP-8.5",
+          "title": "Mass reject with confirmation",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want to reject all selected candidates at once with a confirmation so that I can clear out a batch efficiently and safely.",
+          "requirements": null,
+          "ac": [
+            "Given a multi-selection, when I choose Mass Reject, then a confirmation summarizes the count.",
+            "On confirm all move to Rejected with a reason and audit entries.",
+            "The action is transactional (all-or-nothing)."
+          ],
+          "uiux": null,
+          "dev": "High-visibility danger button; bulk-reject route is the canonical transaction example.",
+          "existingDraft": null
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Cross-Cutting Quality",
+      "intro": "Standards and requirements that apply across the entire Talent Pipeline module: accessibility, responsiveness, consistent state patterns, performance, and test-ID coverage. These are not optional polish items — they define the baseline quality bar for every feature.",
+      "stories": [
+        {
+          "id": "TP-9.1",
+          "title": "Accessibility (keyboard, ARIA, focus)",
+          "priority": "Medium",
+          "userStory": "As a keyboard/screen-reader user, I want the pipeline to be navigable and announced correctly so that I can use it without a mouse.",
+          "requirements": null,
+          "ac": [
+            "Interactive elements are focusable with visible focus rings.",
+            "Modals/panels trap and restore focus.",
+            "Chips, tabs, and cards expose appropriate roles/labels."
+          ],
+          "uiux": null,
+          "dev": null,
+          "existingDraft": null
+        },
+        {
+          "id": "TP-9.2",
+          "title": "Responsive behavior across breakpoints",
+          "priority": "Medium",
+          "userStory": "As a recruiter on varied screens, I want the pipeline (cards, table, Finder, detail) to adapt gracefully so that it's usable on smaller laptops and tablets.",
+          "requirements": null,
+          "ac": [
+            "At/below the md breakpoint, the Finder becomes full-width.",
+            "The table scrolls horizontally.",
+            "The detail prefers fullscreen.",
+            "No overlapping/clipped content."
+          ],
+          "uiux": null,
+          "dev": null,
+          "existingDraft": null
+        },
+        {
+          "id": "TP-9.3",
+          "title": "Consistent loading / error / empty states",
+          "priority": "Medium",
+          "userStory": "As a recruiter, I want consistent loading, error, and empty states across the module so that the app behaves predictably and surfaces failures instead of hiding them.",
+          "requirements": null,
+          "ac": [
+            "Every async surface shows a loading state.",
+            "A clear error with retry appears on failure.",
+            "Meaningful empty states shown; no silent fallbacks."
+          ],
+          "uiux": null,
+          "dev": null,
+          "existingDraft": null
+        },
+        {
+          "id": "TP-9.4",
+          "title": "Performance with large datasets",
+          "priority": "Medium",
+          "userStory": "As a recruiter with a large pipeline, I want the module to stay responsive when filtering/sorting/selecting so that my workflow isn't blocked.",
+          "requirements": null,
+          "ac": [
+            "Filtering/sorting a large pool returns in well under a second perceptually.",
+            "No UI freeze on selection or stage counts."
+          ],
+          "uiux": null,
+          "dev": null,
+          "existingDraft": null
+        },
+        {
+          "id": "TP-9.5",
+          "title": "data-testid coverage per project rules",
+          "priority": "Low",
+          "userStory": "As a QA/automation engineer, I want every meaningful element to carry a `data-testid` following the project naming rules so that UI tests are stable.",
+          "requirements": null,
+          "ac": [
+            "New/changed pipeline elements include `{component-name}__{element-description}` testids.",
+            "Proper uniqueness/indexing per the project rules is applied."
+          ],
+          "uiux": null,
+          "dev": null,
+          "existingDraft": null
+        }
+      ]
+    }
+  ]
+}

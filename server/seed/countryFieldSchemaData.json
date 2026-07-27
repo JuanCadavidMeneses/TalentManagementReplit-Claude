@@ -1,0 +1,4687 @@
+{
+  "generatedFrom": "attached_assets/Country_Specific_Fields_1779370015955.xlsx + attached_assets/Country_Specific_Fields_Phone_Number_1779370015955.xlsx",
+  "generatedAt": "2026-05-21T00:00:00.000Z",
+  "schemaShape": "See server/seed/seedCountryFieldSchemas.ts header comment",
+  "countries": {
+    "AUS": {
+      "country": "AUS",
+      "sections": {
+        "additionalInfo": null,
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "addressLine1",
+              "label": "Address Line 1",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "addressLine2",
+              "label": "Address Line 2",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "suburbTown",
+              "label": "Suburb/ Town",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "stateTerritory",
+              "label": "State/Territory",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_state_aus"
+            },
+            {
+              "key": "postcode",
+              "label": "Postcode",
+              "type": "numeric",
+              "required": true,
+              "validation": "4 digits Numeric only",
+              "digitsMin": 4,
+              "digitsMax": 4
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "tfnTaxFileNumber",
+              "label": "TFN (Tax File Number)",
+              "type": "numeric",
+              "required": true,
+              "validation": "8-9 Digits Numeric only",
+              "digitsMin": 8,
+              "digitsMax": 9,
+              "validationFormatExample": "NNNNNNNNN"
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "9 digits format",
+              "digitsMin": 9,
+              "digitsMax": 9,
+              "displayFormat": "_________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [],
+      "payComponents": [
+        {
+          "id": 173,
+          "code": "AUS_MON_BASE",
+          "name": "Monthly Base Salary code",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": "AUD",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "CAN": {
+      "country": "CAN",
+      "sections": {
+        "additionalInfo": null,
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "streetAndHouseNo",
+              "label": "Street and House No.",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "addressLine2",
+              "label": "Address Line 2",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "city",
+              "label": "City",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "province",
+              "label": "Province",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_province_can"
+            },
+            {
+              "key": "postalCode",
+              "label": "Postal Code",
+              "type": "text",
+              "required": true,
+              "validation": "ANA NAN"
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdCardType",
+              "label": "National Id Card Type",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "national_id_type_can"
+            },
+            {
+              "key": "nationalId",
+              "label": "National Id",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "10 digits format",
+              "digitsMin": 10,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [
+        {
+          "code": "SIN",
+          "name": "Social Insurance Number",
+          "displayFormat": "XXX-XXX-XXX",
+          "regex": "[\\d]{3}-[\\d]{3}-[\\d]{3}"
+        }
+      ],
+      "payComponents": [
+        {
+          "id": 101,
+          "code": "CAN_BIWEEK_BASE",
+          "name": "CAN_BiweeklyBase",
+          "frequencyCode": "BWK",
+          "frequencyName": "Bi-weekly",
+          "currency": "CAD",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 151,
+          "code": "CAN_BIWEEK_BASE1",
+          "name": "CAN_BIWEEK_BASE",
+          "frequencyCode": "BWK",
+          "frequencyName": "Bi-weekly",
+          "currency": "CAD",
+          "defaultOnOffer": false,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 102,
+          "code": "CAN_HRLY_BASE",
+          "name": "CAN_HourlyBase",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "CAD",
+          "defaultOnOffer": false,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "COL": {
+      "country": "COL",
+      "sections": {
+        "additionalInfo": null,
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "streetAvenueNumber",
+              "label": "Street/Avenue Number",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "department",
+              "label": "Department",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_department_col"
+            },
+            {
+              "key": "city",
+              "label": "City",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "postalCode",
+              "label": "Postal Code",
+              "type": "numeric",
+              "required": false,
+              "validation": "NNNNNN",
+              "displayFormat": "NNNNNN"
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdCardType",
+              "label": "National Id Card Type",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "national_id_type_col"
+            },
+            {
+              "key": "nationalId",
+              "label": "National Id",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "10 digits format",
+              "digitsMin": 10,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [
+        {
+          "code": "Cedula",
+          "name": "Cedula",
+          "displayFormat": "NNNNNNNNNNNNNNN",
+          "regex": null
+        }
+      ],
+      "payComponents": [
+        {
+          "id": 167,
+          "code": "COL_ANN_BASE",
+          "name": "COL_AnnualBase",
+          "frequencyCode": "ANN",
+          "frequencyName": "Annual",
+          "currency": "COP",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 168,
+          "code": "COL_HRLY_BASE",
+          "name": "COL_HourlyBase",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "COP",
+          "defaultOnOffer": false,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 169,
+          "code": "COL_SM_BASE",
+          "name": "COL_SemiMonthlyBase",
+          "frequencyCode": "SMT",
+          "frequencyName": "Semi-monthly",
+          "currency": "COP",
+          "defaultOnOffer": false,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "EGY": {
+      "country": "EGY",
+      "sections": {
+        "additionalInfo": {
+          "title": "Additional Personal Information",
+          "fields": [
+            {
+              "key": "religion",
+              "label": "Religion",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "egy_religion"
+            },
+            {
+              "key": "militaryStatus",
+              "label": "Military Status",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "egy_military_status"
+            },
+            {
+              "key": "graduate",
+              "label": "Graduate",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "egy_graduate"
+            },
+            {
+              "key": "university",
+              "label": "University",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "faculty",
+              "label": "Faculty",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "graduationYear",
+              "label": "Graduation Year",
+              "type": "yearPicklist",
+              "required": false,
+              "picklistCode": "egy_graduation_year"
+            }
+          ]
+        },
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "apartmentFloorBuildingNumberStreetName",
+              "label": "Apartment/Floor/Building Number/Street Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "districtNeighborhoodLandmark",
+              "label": "District/Neighborhood/Landmark",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "cityTown",
+              "label": "City / Town",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_city_egy"
+            },
+            {
+              "key": "governorate",
+              "label": "Governorate",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_governorate_egy"
+            },
+            {
+              "key": "postalCode",
+              "label": "Postal Code",
+              "type": "numeric",
+              "required": false,
+              "validation": "7 digits Numeric only",
+              "digitsMin": 7,
+              "digitsMax": 7
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdentificationCard",
+              "label": "National Identification Card",
+              "type": "numeric",
+              "required": true,
+              "validation": "14 Digits Numeric only",
+              "digitsMin": 14,
+              "digitsMax": 14,
+              "validationFormatExample": "NNNNNNNNNNNNNN"
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "10 digits format",
+              "digitsMin": 10,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [],
+      "payComponents": [
+        {
+          "id": 170,
+          "code": "EGY_MON_BASE",
+          "name": "Monthly Base Salary code",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": "EGP",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 171,
+          "code": "EGY_TRANSPORT_ALLW_MON",
+          "name": "Monthly Transport Allowance",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": "EGP",
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "HKG": {
+      "country": "HKG",
+      "sections": {
+        "additionalInfo": null,
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "extraAddressLine",
+              "label": "Extra Address Line",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "street",
+              "label": "Street",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "district",
+              "label": "District",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "areaCode",
+              "label": "Area Code",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdCardType",
+              "label": "National Id Card Type",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "national_id_type_hkg"
+            },
+            {
+              "key": "nationalId",
+              "label": "National Id",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "8 digits format",
+              "digitsMin": 8,
+              "digitsMax": 8,
+              "displayFormat": "________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [
+        {
+          "code": "HKID",
+          "name": "HKID Number",
+          "displayFormat": "ANNNNNNX",
+          "regex": null
+        }
+      ],
+      "payComponents": [
+        {
+          "id": 120,
+          "code": "HKG_ANN_BASE",
+          "name": "HKG_AnnualsBase",
+          "frequencyCode": "ANN",
+          "frequencyName": "Annual",
+          "currency": "HKD",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 121,
+          "code": "HKG_MON_BASE",
+          "name": "HKG_MonthlyBase",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": "HKD",
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "IND": {
+      "country": "IND",
+      "sections": {
+        "additionalInfo": {
+          "title": "Additional Personal Information",
+          "fields": [
+            {
+              "key": "fatherHusbandLegalGuardianName",
+              "label": "Father Husband Legal Guardian Name",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "houseNumber",
+              "label": "House Number",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "street",
+              "label": "Street",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "extraAddressLine",
+              "label": "Extra Address Line",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "city",
+              "label": "City",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "district",
+              "label": "District",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "state",
+              "label": "State",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_state_ind"
+            },
+            {
+              "key": "pin",
+              "label": "PIN",
+              "type": "numeric",
+              "required": true,
+              "validation": "NNNNNN",
+              "displayFormat": "NNNNNN"
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdCardType",
+              "label": "National Id Card Type",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "national_id_type_ind"
+            },
+            {
+              "key": "nationalId",
+              "label": "National Id",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "10 digits format",
+              "digitsMin": 10,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [
+        {
+          "code": "PAN",
+          "name": "Permanent Account Number",
+          "displayFormat": "XXXXXXXXXX",
+          "regex": "[A-Z]{5}[\\d]{4}[A-Z]{1}"
+        },
+        {
+          "code": "AAD",
+          "name": "AADHAR",
+          "displayFormat": "NNNNNNNNNNNN",
+          "regex": "[\\d]{12}"
+        },
+        {
+          "code": "VOT",
+          "name": "Voter ID",
+          "displayFormat": "AAANNNNNNN",
+          "regex": "[A-Z]{3}[\\d]{7}"
+        },
+        {
+          "code": "DLIC",
+          "name": "Driver's License",
+          "displayFormat": "AAAAAAAAAAAAAAA",
+          "regex": "[A-Z0-9]{15}"
+        }
+      ],
+      "payComponents": [
+        {
+          "id": 122,
+          "code": "IND_ANN_BASE",
+          "name": "IND_AnnualBase",
+          "frequencyCode": "ANN",
+          "frequencyName": "Annual",
+          "currency": "INR",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 123,
+          "code": "IND_HRLY_BASE",
+          "name": "IND_HourlyBase",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "INR",
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "MEX": {
+      "country": "MEX",
+      "sections": {
+        "additionalInfo": null,
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "streetAndHouseNumber",
+              "label": "Street and House Number",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "apartment",
+              "label": "Apartment",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "district",
+              "label": "District",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "region",
+              "label": "Region",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_region_mex"
+            },
+            {
+              "key": "municipality",
+              "label": "Municipality",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "city",
+              "label": "City",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "postalCode",
+              "label": "Postal Code",
+              "type": "numeric",
+              "required": true,
+              "validation": "NNNNN",
+              "displayFormat": "NNNNN"
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdCardType",
+              "label": "National Id Card Type",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "nationalId",
+              "label": "National Id",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "10 digits format",
+              "digitsMin": 10,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [],
+      "payComponents": [
+        {
+          "id": 128,
+          "code": "MEX_SM_Base",
+          "name": "MEX_SemiMonthlyBase",
+          "frequencyCode": "SMT",
+          "frequencyName": "Semi-monthly",
+          "currency": "MXN",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "PAN": {
+      "country": "PAN",
+      "sections": {
+        "additionalInfo": null,
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "streetName",
+              "label": "Street Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "buildingNeighborhoodName",
+              "label": "Building/Neighborhood Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "apartmentNumberHouseNumber",
+              "label": "Apartment Number/House Number",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "city",
+              "label": "City",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "province",
+              "label": "Province",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_province_pan"
+            }
+          ]
+        },
+        "nationalIds": null,
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "8 digits format",
+              "digitsMin": 8,
+              "digitsMax": 8,
+              "displayFormat": "________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [],
+      "payComponents": [
+        {
+          "id": 135,
+          "code": "PAN_HRLY_BASE",
+          "name": "PAN_HourlyBase",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "PAB",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 136,
+          "code": "PAN_SM_BASE",
+          "name": "PAN_SemiMonthlyBase",
+          "frequencyCode": "SMT",
+          "frequencyName": "Semi-monthly",
+          "currency": "PAB",
+          "defaultOnOffer": false,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "PHL": {
+      "country": "PHL",
+      "sections": {
+        "additionalInfo": {
+          "title": "Additional Personal Information",
+          "fields": [
+            {
+              "key": "placeOfBirth",
+              "label": "Place Of Birth",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "degreeOfChallenge",
+              "label": "Degree Of Challenge",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "typeOfChallenge",
+              "label": "Type Of Challenge",
+              "type": "picklist",
+              "required": false,
+              "picklistCode": "phl_challenge_type"
+            },
+            {
+              "key": "mothersMaidenFirstName",
+              "label": "Mother's Maiden First Name",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "mothersMaidenMiddleName",
+              "label": "Mother's Maiden Middle Name",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "mothersMaidenLastName",
+              "label": "Mother's Maiden Last Name",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "houseNumber",
+              "label": "House Number",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "streetVillageSubdivisionBarangay",
+              "label": "Street/Village/Subdivision/Barangay",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "zipCode",
+              "label": "Zip Code",
+              "type": "numeric",
+              "required": true,
+              "validation": "NNNN",
+              "displayFormat": "NNNN"
+            },
+            {
+              "key": "city",
+              "label": "City",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "province",
+              "label": "Province",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_province_phl"
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdCardType",
+              "label": "National Id Card Type",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "national_id_type_phl"
+            },
+            {
+              "key": "nationalId",
+              "label": "National Id",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "10 digits format",
+              "digitsMin": 10,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [
+        {
+          "code": "PAG",
+          "name": "PAG-IBIG Number",
+          "displayFormat": "NNNN-NNNNNN-NN",
+          "regex": "[\\d]{4}-[\\d]{6}-[\\d]{2}"
+        },
+        {
+          "code": "PHI",
+          "name": "PHILHEALTH Number",
+          "displayFormat": "NN-NNNNNNNNN-N",
+          "regex": "[\\d]{2}-[\\d]{9}-[\\d]{1}"
+        },
+        {
+          "code": "TIN",
+          "name": "TIN",
+          "displayFormat": "NNN-NNN-NNN",
+          "regex": "[\\d]{3}-[\\d]{3}-[\\d]{3}"
+        },
+        {
+          "code": "SSS",
+          "name": "SSS Number",
+          "displayFormat": "NN-NNNNNNN-N",
+          "regex": "[\\d]{2}-[\\d]{7}-[\\d]{1}"
+        }
+      ],
+      "payComponents": [
+        {
+          "id": 137,
+          "code": "PHL_ANN_BASE",
+          "name": "PHL_AnnualBase",
+          "frequencyCode": "ANN",
+          "frequencyName": "Annual",
+          "currency": "PHP",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 138,
+          "code": "PHL_HRLY_BASE",
+          "name": "PHL_HourlyBase",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "PHP",
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 139,
+          "code": "PHL_LocationPrem_HRLY",
+          "name": "PHL_LocationPremium_Hourly",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "PHP",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 140,
+          "code": "PHL_LocationPrem_SAL",
+          "name": "PHL_LocationPremium_Salaried",
+          "frequencyCode": "ANN",
+          "frequencyName": "Annual",
+          "currency": "PHP",
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 141,
+          "code": "PHL_SkillPrem_HRLY",
+          "name": "PHL_SkillPremium_HRLY",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "PHP",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 142,
+          "code": "PHL_SkillPrem_SAL",
+          "name": "PHL_SkillPremium_SAL",
+          "frequencyCode": "ANN",
+          "frequencyName": "Annual",
+          "currency": "PHP",
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "POL": {
+      "country": "POL",
+      "sections": {
+        "additionalInfo": null,
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "street",
+              "label": "Street",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "houseNumber",
+              "label": "House Number",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "apartment",
+              "label": "Apartment",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "community",
+              "label": "Community",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "city",
+              "label": "City",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "district",
+              "label": "District",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "region",
+              "label": "Region",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_region_pol"
+            },
+            {
+              "key": "postalCode",
+              "label": "Postal Code",
+              "type": "numeric",
+              "required": true,
+              "validation": "NN-NNN",
+              "displayFormat": "NN-NNN"
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdCardType",
+              "label": "National Id Card Type",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "national_id_type_pol"
+            },
+            {
+              "key": "nationalId",
+              "label": "National Id",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "9 digits format",
+              "digitsMin": 9,
+              "digitsMax": 9,
+              "displayFormat": "_________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [
+        {
+          "code": "PESEL",
+          "name": "Powszechny Elektroniczny System Ewidencji Ludno\u015bci",
+          "displayFormat": "YYMMDDNNNNN",
+          "regex": null
+        }
+      ],
+      "payComponents": [
+        {
+          "id": 143,
+          "code": "POL_MON_Base",
+          "name": "POL_MonthlyBase",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": "PLN",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "TTO": {
+      "country": "TTO",
+      "sections": {
+        "additionalInfo": {
+          "title": "Additional Personal Information",
+          "fields": [
+            {
+              "key": "nationalInsuranceNumberTt",
+              "label": "National Insurance Number TT",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "birTt",
+              "label": "BIR TT",
+              "type": "text",
+              "required": false
+            }
+          ]
+        },
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "streetAndHouseNumber",
+              "label": "Street and House Number",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "city",
+              "label": "City",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdCardType",
+              "label": "National Id Card Type",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "national_id_type_tto"
+            },
+            {
+              "key": "nationalId",
+              "label": "National Id",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "7 digits format",
+              "digitsMin": 7,
+              "digitsMax": 7,
+              "displayFormat": "_______"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [
+        {
+          "code": "NID",
+          "name": "National Identification Card",
+          "displayFormat": "YYYYMMDDXXX",
+          "regex": "[\\d]{11}"
+        },
+        {
+          "code": "PASSPORT",
+          "name": "Passport",
+          "displayFormat": "AANNNNNN",
+          "regex": "[A-Za-z]{2}[\\d]{6}"
+        }
+      ],
+      "payComponents": [
+        {
+          "id": 146,
+          "code": "TTO_BIWEEK_BASE",
+          "name": "TTO_BiweeklyBase",
+          "frequencyCode": "BWK",
+          "frequencyName": "Bi-weekly",
+          "currency": "TTD",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 147,
+          "code": "TTO_HRLY_BASE",
+          "name": "TTO_HourlyBase",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "TTD",
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 204,
+          "code": "TTO_SkillPrem_BWK",
+          "name": "TTO_SkillPremium_BWK",
+          "frequencyCode": "BWK",
+          "frequencyName": "Bi-weekly",
+          "currency": "TTD",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 203,
+          "code": "TTO_SkillPrem_HRLY",
+          "name": "TTO_SkillPremium_HRLY",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "TTD",
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    },
+    "USA": {
+      "country": "USA",
+      "sections": {
+        "additionalInfo": {
+          "title": "Additional Personal Information",
+          "fields": [
+            {
+              "key": "race",
+              "label": "Race",
+              "type": "picklist",
+              "required": false,
+              "picklistCode": "usa_race"
+            },
+            {
+              "key": "ethnicity",
+              "label": "Ethnicity",
+              "type": "picklist",
+              "required": false,
+              "picklistCode": "usa_ethnicity"
+            },
+            {
+              "key": "veteran",
+              "label": "Veteran",
+              "type": "picklist",
+              "required": false,
+              "picklistCode": "usa_veteran"
+            },
+            {
+              "key": "doYouHaveADisability",
+              "label": "Do You Have A Disability?",
+              "type": "picklist",
+              "required": false,
+              "picklistCode": "usa_disability"
+            }
+          ]
+        },
+        "address": {
+          "title": "Address Information",
+          "fields": [
+            {
+              "key": "addressLine1",
+              "label": "Address Line 1",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "addressLine2",
+              "label": "Address Line 2",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "apartmentNumber",
+              "label": "Apartment Number",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "city",
+              "label": "City",
+              "type": "text",
+              "required": true
+            },
+            {
+              "key": "county",
+              "label": "County",
+              "type": "text",
+              "required": false
+            },
+            {
+              "key": "state",
+              "label": "State",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "geo_picklist_state_usa"
+            },
+            {
+              "key": "zip",
+              "label": "ZIP",
+              "type": "numeric",
+              "required": true,
+              "digitsMin": 5,
+              "digitsMax": 5,
+              "displayFormat": "NNNNN"
+            }
+          ]
+        },
+        "nationalIds": {
+          "title": "National ID",
+          "fields": [
+            {
+              "key": "nationalIdCardType",
+              "label": "National Id Card Type",
+              "type": "picklist",
+              "required": true,
+              "picklistCode": "national_id_type_usa"
+            },
+            {
+              "key": "nationalId",
+              "label": "National Id",
+              "type": "text",
+              "required": true
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact Information",
+          "fields": [
+            {
+              "key": "mobilePrimaryPhone",
+              "label": "Primary Mobile Phone",
+              "type": "numeric",
+              "required": true,
+              "validation": "10 digits format",
+              "digitsMin": 10,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            },
+            {
+              "key": "secondaryPhone",
+              "label": "Secondary Phone",
+              "type": "numeric",
+              "required": false,
+              "validation": "7-10 digits format",
+              "digitsMin": 7,
+              "digitsMax": 10,
+              "displayFormat": "__________"
+            }
+          ]
+        }
+      },
+      "nationalIdTypes": [
+        {
+          "code": "SSN",
+          "name": "Social Security Number",
+          "displayFormat": "XXX-XX-XXXX",
+          "regex": "[\\d]{3}-[\\d]{2}-[\\d]{4}"
+        }
+      ],
+      "payComponents": [
+        {
+          "id": 148,
+          "code": "USA_ANN_BASE",
+          "name": "USA_AnnualBase",
+          "frequencyCode": "ANN",
+          "frequencyName": "Annual",
+          "currency": "USD",
+          "defaultOnOffer": true,
+          "removable": false,
+          "isRecurring": true
+        },
+        {
+          "id": 149,
+          "code": "USA_HRLY_BASE",
+          "name": "USA_HourlyBase",
+          "frequencyCode": "HOURLY",
+          "frequencyName": "Hourly",
+          "currency": "USD",
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 107,
+          "code": "GLB_LANG_PREM_MON",
+          "name": "GLB_LanguagePremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 112,
+          "code": "GLB_OTHER_PREM_MON",
+          "name": "GLB_OtherPremium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 117,
+          "code": "GLB_SHIFT_PREM_MON",
+          "name": "GLB Shift Premium",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": true,
+          "removable": true,
+          "isRecurring": true
+        },
+        {
+          "id": 129,
+          "code": "NR_RELO_GLB",
+          "name": "Relocation Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 130,
+          "code": "NR_RETEN_GLB",
+          "name": "Retention Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 131,
+          "code": "NR_SIGNON1_GLB",
+          "name": "Sign-On Bonus1",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 132,
+          "code": "NR_SIGNON2_GLB",
+          "name": "Sign-On Bonus2",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 133,
+          "code": "NR_SIGNON3_GLB",
+          "name": "Sign-On Bonus3",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        },
+        {
+          "id": 134,
+          "code": "NR_SPOT_GLB",
+          "name": "Spot Bonus",
+          "frequencyCode": "MON",
+          "frequencyName": "Monthly",
+          "currency": null,
+          "defaultOnOffer": false,
+          "removable": true,
+          "isRecurring": false
+        }
+      ]
+    }
+  },
+  "picklistCatalogs": {
+    "national_id_type_can": [
+      {
+        "code": "SIN",
+        "name": "Social Insurance Number",
+        "displayFormat": "XXX-XXX-XXX",
+        "regex": "[\\d]{3}-[\\d]{3}-[\\d]{3}"
+      }
+    ],
+    "national_id_type_hkg": [
+      {
+        "code": "HKID",
+        "name": "HKID Number",
+        "displayFormat": "ANNNNNNX"
+      }
+    ],
+    "national_id_type_ind": [
+      {
+        "code": "PAN",
+        "name": "Permanent Account Number",
+        "displayFormat": "XXXXXXXXXX",
+        "regex": "[A-Z]{5}[\\d]{4}[A-Z]{1}"
+      },
+      {
+        "code": "AAD",
+        "name": "AADHAR",
+        "displayFormat": "NNNNNNNNNNNN",
+        "regex": "[\\d]{12}"
+      },
+      {
+        "code": "VOT",
+        "name": "Voter ID",
+        "displayFormat": "AAANNNNNNN",
+        "regex": "[A-Z]{3}[\\d]{7}"
+      },
+      {
+        "code": "DLIC",
+        "name": "Driver's License",
+        "displayFormat": "AAAAAAAAAAAAAAA",
+        "regex": "[A-Z0-9]{15}"
+      }
+    ],
+    "national_id_type_tto": [
+      {
+        "code": "NID",
+        "name": "National Identification Card",
+        "displayFormat": "YYYYMMDDXXX",
+        "regex": "[\\d]{11}"
+      },
+      {
+        "code": "PASSPORT",
+        "name": "Passport",
+        "displayFormat": "AANNNNNN",
+        "regex": "[A-Za-z]{2}[\\d]{6}"
+      }
+    ],
+    "national_id_type_usa": [
+      {
+        "code": "SSN",
+        "name": "Social Security Number",
+        "displayFormat": "XXX-XX-XXXX",
+        "regex": "[\\d]{3}-[\\d]{2}-[\\d]{4}"
+      }
+    ],
+    "geo_picklist_state_aus": [
+      {
+        "code": "NSW",
+        "name": "New South Wales"
+      },
+      {
+        "code": "VIC",
+        "name": "Victoria"
+      },
+      {
+        "code": "QLD",
+        "name": "Queensland"
+      },
+      {
+        "code": "WA",
+        "name": "Western Australia"
+      },
+      {
+        "code": "SA",
+        "name": "South Australia"
+      },
+      {
+        "code": "TAS",
+        "name": "Tasmania"
+      },
+      {
+        "code": "ACT",
+        "name": "Australian Capital Territory"
+      },
+      {
+        "code": "NT",
+        "name": "Northern Territory"
+      }
+    ],
+    "geo_picklist_province_can": [
+      {
+        "code": "AB",
+        "name": "Alberta"
+      },
+      {
+        "code": "BC",
+        "name": "British Columbia"
+      },
+      {
+        "code": "MB",
+        "name": "Manitoba"
+      },
+      {
+        "code": "NB",
+        "name": "New Brunswick"
+      },
+      {
+        "code": "NL",
+        "name": "Newfoundland and Labrador"
+      },
+      {
+        "code": "NS",
+        "name": "Nova Scotia"
+      },
+      {
+        "code": "ON",
+        "name": "Ontario"
+      },
+      {
+        "code": "PE",
+        "name": "Prince Edward Island"
+      },
+      {
+        "code": "QC",
+        "name": "Quebec"
+      },
+      {
+        "code": "SK",
+        "name": "Saskatchewan"
+      },
+      {
+        "code": "NT",
+        "name": "Northwest Territories"
+      },
+      {
+        "code": "NU",
+        "name": "Nunavut"
+      },
+      {
+        "code": "YT",
+        "name": "Yukon"
+      }
+    ],
+    "geo_picklist_department_col": [
+      {
+        "code": "AMAZONAS",
+        "name": "Amazonas"
+      },
+      {
+        "code": "ANTIOQUIA",
+        "name": "Antioquia"
+      },
+      {
+        "code": "ARAUCA",
+        "name": "Arauca"
+      },
+      {
+        "code": "ATL_NTICO",
+        "name": "Atl\u00e1ntico"
+      },
+      {
+        "code": "BOL_VAR",
+        "name": "Bol\u00edvar"
+      },
+      {
+        "code": "BOYAC_",
+        "name": "Boyac\u00e1"
+      },
+      {
+        "code": "CALDAS",
+        "name": "Caldas"
+      },
+      {
+        "code": "CAQUET_",
+        "name": "Caquet\u00e1"
+      },
+      {
+        "code": "CASANARE",
+        "name": "Casanare"
+      },
+      {
+        "code": "CAUCA",
+        "name": "Cauca"
+      },
+      {
+        "code": "CESAR",
+        "name": "Cesar"
+      },
+      {
+        "code": "CHOC_",
+        "name": "Choc\u00f3"
+      },
+      {
+        "code": "C_RDOBA",
+        "name": "C\u00f3rdoba"
+      },
+      {
+        "code": "CUNDINAMARCA",
+        "name": "Cundinamarca"
+      },
+      {
+        "code": "GUAIN_A",
+        "name": "Guain\u00eda"
+      },
+      {
+        "code": "GUAVIARE",
+        "name": "Guaviare"
+      },
+      {
+        "code": "HUILA",
+        "name": "Huila"
+      },
+      {
+        "code": "LA_GUAJIRA",
+        "name": "La Guajira"
+      },
+      {
+        "code": "MAGDALENA",
+        "name": "Magdalena"
+      },
+      {
+        "code": "META",
+        "name": "Meta"
+      },
+      {
+        "code": "NARI_O",
+        "name": "Nari\u00f1o"
+      },
+      {
+        "code": "NORTE_DE_SANTANDER",
+        "name": "Norte de Santander"
+      },
+      {
+        "code": "PUTUMAYO",
+        "name": "Putumayo"
+      },
+      {
+        "code": "QUIND_O",
+        "name": "Quind\u00edo"
+      },
+      {
+        "code": "RISARALDA",
+        "name": "Risaralda"
+      },
+      {
+        "code": "SAN_ANDR_S_Y_PROVIDENCIA",
+        "name": "San Andr\u00e9s y Providencia"
+      },
+      {
+        "code": "SANTANDER",
+        "name": "Santander"
+      },
+      {
+        "code": "SUCRE",
+        "name": "Sucre"
+      },
+      {
+        "code": "TOLIMA",
+        "name": "Tolima"
+      },
+      {
+        "code": "VALLE_DEL_CAUCA",
+        "name": "Valle del Cauca"
+      },
+      {
+        "code": "VAUP_S",
+        "name": "Vaup\u00e9s"
+      },
+      {
+        "code": "VICHADA",
+        "name": "Vichada"
+      },
+      {
+        "code": "BOGOT__D_C_",
+        "name": "Bogot\u00e1 D.C."
+      }
+    ],
+    "geo_picklist_governorate_egy": [
+      {
+        "code": "CAIRO",
+        "name": "Cairo"
+      },
+      {
+        "code": "ALEXANDRIA",
+        "name": "Alexandria"
+      },
+      {
+        "code": "GIZA",
+        "name": "Giza"
+      },
+      {
+        "code": "QALYUBIA",
+        "name": "Qalyubia"
+      },
+      {
+        "code": "PORT_SAID",
+        "name": "Port Said"
+      },
+      {
+        "code": "SUEZ",
+        "name": "Suez"
+      },
+      {
+        "code": "DAKAHLIA",
+        "name": "Dakahlia"
+      },
+      {
+        "code": "SHARQIA",
+        "name": "Sharqia"
+      },
+      {
+        "code": "KAFR_EL_SHEIKH",
+        "name": "Kafr El Sheikh"
+      },
+      {
+        "code": "GHARBIA",
+        "name": "Gharbia"
+      },
+      {
+        "code": "MONUFIA",
+        "name": "Monufia"
+      },
+      {
+        "code": "BEHEIRA",
+        "name": "Beheira"
+      },
+      {
+        "code": "ISMAILIA",
+        "name": "Ismailia"
+      },
+      {
+        "code": "FAIYUM",
+        "name": "Faiyum"
+      },
+      {
+        "code": "BENI_SUEF",
+        "name": "Beni Suef"
+      },
+      {
+        "code": "MINYA",
+        "name": "Minya"
+      },
+      {
+        "code": "ASYUT",
+        "name": "Asyut"
+      },
+      {
+        "code": "SOHAG",
+        "name": "Sohag"
+      },
+      {
+        "code": "QENA",
+        "name": "Qena"
+      },
+      {
+        "code": "ASWAN",
+        "name": "Aswan"
+      },
+      {
+        "code": "LUXOR",
+        "name": "Luxor"
+      },
+      {
+        "code": "RED_SEA",
+        "name": "Red Sea"
+      },
+      {
+        "code": "NEW_VALLEY",
+        "name": "New Valley"
+      },
+      {
+        "code": "MATRUH",
+        "name": "Matruh"
+      },
+      {
+        "code": "NORTH_SINAI",
+        "name": "North Sinai"
+      },
+      {
+        "code": "SOUTH_SINAI",
+        "name": "South Sinai"
+      },
+      {
+        "code": "DAMIETTA",
+        "name": "Damietta"
+      }
+    ],
+    "geo_picklist_city_egy": [
+      {
+        "code": "CAIRO",
+        "name": "Cairo"
+      },
+      {
+        "code": "ALEXANDRIA",
+        "name": "Alexandria"
+      },
+      {
+        "code": "GIZA",
+        "name": "Giza"
+      },
+      {
+        "code": "SHUBRA_EL_KHEIMA",
+        "name": "Shubra El Kheima"
+      },
+      {
+        "code": "PORT_SAID",
+        "name": "Port Said"
+      },
+      {
+        "code": "SUEZ",
+        "name": "Suez"
+      },
+      {
+        "code": "MANSOURA",
+        "name": "Mansoura"
+      },
+      {
+        "code": "TANTA",
+        "name": "Tanta"
+      },
+      {
+        "code": "ASYUT",
+        "name": "Asyut"
+      },
+      {
+        "code": "ISMAILIA",
+        "name": "Ismailia"
+      },
+      {
+        "code": "FAIYUM",
+        "name": "Faiyum"
+      },
+      {
+        "code": "ZAGAZIG",
+        "name": "Zagazig"
+      },
+      {
+        "code": "ASWAN",
+        "name": "Aswan"
+      },
+      {
+        "code": "DAMIETTA",
+        "name": "Damietta"
+      },
+      {
+        "code": "DAMANHUR",
+        "name": "Damanhur"
+      },
+      {
+        "code": "MINYA",
+        "name": "Minya"
+      },
+      {
+        "code": "BENI_SUEF",
+        "name": "Beni Suef"
+      },
+      {
+        "code": "QENA",
+        "name": "Qena"
+      },
+      {
+        "code": "SOHAG",
+        "name": "Sohag"
+      },
+      {
+        "code": "HURGHADA",
+        "name": "Hurghada"
+      },
+      {
+        "code": "LUXOR",
+        "name": "Luxor"
+      },
+      {
+        "code": "_TH_OF_OCTOBER_CITY",
+        "name": "6th of October City"
+      },
+      {
+        "code": "NEW_CAIRO",
+        "name": "New Cairo"
+      },
+      {
+        "code": "SHARM_EL_SHEIKH",
+        "name": "Sharm El Sheikh"
+      }
+    ],
+    "egy_religion": [
+      {
+        "code": "MUSLIM",
+        "name": "Muslim"
+      },
+      {
+        "code": "CHRISTIAN",
+        "name": "Christian"
+      },
+      {
+        "code": "OTHER",
+        "name": "Other"
+      }
+    ],
+    "egy_military_status": [
+      {
+        "code": "EXEMPTED",
+        "name": "Exempted"
+      },
+      {
+        "code": "COMPLETED",
+        "name": "Completed"
+      },
+      {
+        "code": "POSTPONED",
+        "name": "Postponed"
+      },
+      {
+        "code": "NOT_APPLICABLE",
+        "name": "Not Applicable"
+      }
+    ],
+    "egy_graduate": [
+      {
+        "code": "YES",
+        "name": "Yes"
+      },
+      {
+        "code": "NO",
+        "name": "No"
+      }
+    ],
+    "egy_graduation_year": [
+      {
+        "code": "2026",
+        "name": "2026"
+      },
+      {
+        "code": "2025",
+        "name": "2025"
+      },
+      {
+        "code": "2024",
+        "name": "2024"
+      },
+      {
+        "code": "2023",
+        "name": "2023"
+      },
+      {
+        "code": "2022",
+        "name": "2022"
+      },
+      {
+        "code": "2021",
+        "name": "2021"
+      },
+      {
+        "code": "2020",
+        "name": "2020"
+      },
+      {
+        "code": "2019",
+        "name": "2019"
+      },
+      {
+        "code": "2018",
+        "name": "2018"
+      },
+      {
+        "code": "2017",
+        "name": "2017"
+      },
+      {
+        "code": "2016",
+        "name": "2016"
+      },
+      {
+        "code": "2015",
+        "name": "2015"
+      },
+      {
+        "code": "2014",
+        "name": "2014"
+      },
+      {
+        "code": "2013",
+        "name": "2013"
+      },
+      {
+        "code": "2012",
+        "name": "2012"
+      },
+      {
+        "code": "2011",
+        "name": "2011"
+      },
+      {
+        "code": "2010",
+        "name": "2010"
+      },
+      {
+        "code": "2009",
+        "name": "2009"
+      },
+      {
+        "code": "2008",
+        "name": "2008"
+      },
+      {
+        "code": "2007",
+        "name": "2007"
+      },
+      {
+        "code": "2006",
+        "name": "2006"
+      },
+      {
+        "code": "2005",
+        "name": "2005"
+      },
+      {
+        "code": "2004",
+        "name": "2004"
+      },
+      {
+        "code": "2003",
+        "name": "2003"
+      },
+      {
+        "code": "2002",
+        "name": "2002"
+      },
+      {
+        "code": "2001",
+        "name": "2001"
+      },
+      {
+        "code": "2000",
+        "name": "2000"
+      },
+      {
+        "code": "1999",
+        "name": "1999"
+      },
+      {
+        "code": "1998",
+        "name": "1998"
+      },
+      {
+        "code": "1997",
+        "name": "1997"
+      },
+      {
+        "code": "1996",
+        "name": "1996"
+      },
+      {
+        "code": "1995",
+        "name": "1995"
+      },
+      {
+        "code": "1994",
+        "name": "1994"
+      },
+      {
+        "code": "1993",
+        "name": "1993"
+      },
+      {
+        "code": "1992",
+        "name": "1992"
+      },
+      {
+        "code": "1991",
+        "name": "1991"
+      },
+      {
+        "code": "1990",
+        "name": "1990"
+      },
+      {
+        "code": "1989",
+        "name": "1989"
+      },
+      {
+        "code": "1988",
+        "name": "1988"
+      },
+      {
+        "code": "1987",
+        "name": "1987"
+      },
+      {
+        "code": "1986",
+        "name": "1986"
+      },
+      {
+        "code": "1985",
+        "name": "1985"
+      },
+      {
+        "code": "1984",
+        "name": "1984"
+      },
+      {
+        "code": "1983",
+        "name": "1983"
+      },
+      {
+        "code": "1982",
+        "name": "1982"
+      },
+      {
+        "code": "1981",
+        "name": "1981"
+      },
+      {
+        "code": "1980",
+        "name": "1980"
+      },
+      {
+        "code": "1979",
+        "name": "1979"
+      },
+      {
+        "code": "1978",
+        "name": "1978"
+      },
+      {
+        "code": "1977",
+        "name": "1977"
+      },
+      {
+        "code": "1976",
+        "name": "1976"
+      },
+      {
+        "code": "1975",
+        "name": "1975"
+      },
+      {
+        "code": "1974",
+        "name": "1974"
+      },
+      {
+        "code": "1973",
+        "name": "1973"
+      },
+      {
+        "code": "1972",
+        "name": "1972"
+      },
+      {
+        "code": "1971",
+        "name": "1971"
+      },
+      {
+        "code": "1970",
+        "name": "1970"
+      },
+      {
+        "code": "1969",
+        "name": "1969"
+      },
+      {
+        "code": "1968",
+        "name": "1968"
+      },
+      {
+        "code": "1967",
+        "name": "1967"
+      },
+      {
+        "code": "1966",
+        "name": "1966"
+      }
+    ],
+    "geo_picklist_state_ind": [
+      {
+        "code": "ANDHRA_PRADESH",
+        "name": "Andhra Pradesh"
+      },
+      {
+        "code": "ARUNACHAL_PRADESH",
+        "name": "Arunachal Pradesh"
+      },
+      {
+        "code": "ASSAM",
+        "name": "Assam"
+      },
+      {
+        "code": "BIHAR",
+        "name": "Bihar"
+      },
+      {
+        "code": "CHHATTISGARH",
+        "name": "Chhattisgarh"
+      },
+      {
+        "code": "GOA",
+        "name": "Goa"
+      },
+      {
+        "code": "GUJARAT",
+        "name": "Gujarat"
+      },
+      {
+        "code": "HARYANA",
+        "name": "Haryana"
+      },
+      {
+        "code": "HIMACHAL_PRADESH",
+        "name": "Himachal Pradesh"
+      },
+      {
+        "code": "JHARKHAND",
+        "name": "Jharkhand"
+      },
+      {
+        "code": "KARNATAKA",
+        "name": "Karnataka"
+      },
+      {
+        "code": "KERALA",
+        "name": "Kerala"
+      },
+      {
+        "code": "MADHYA_PRADESH",
+        "name": "Madhya Pradesh"
+      },
+      {
+        "code": "MAHARASHTRA",
+        "name": "Maharashtra"
+      },
+      {
+        "code": "MANIPUR",
+        "name": "Manipur"
+      },
+      {
+        "code": "MEGHALAYA",
+        "name": "Meghalaya"
+      },
+      {
+        "code": "MIZORAM",
+        "name": "Mizoram"
+      },
+      {
+        "code": "NAGALAND",
+        "name": "Nagaland"
+      },
+      {
+        "code": "ODISHA",
+        "name": "Odisha"
+      },
+      {
+        "code": "PUNJAB",
+        "name": "Punjab"
+      },
+      {
+        "code": "RAJASTHAN",
+        "name": "Rajasthan"
+      },
+      {
+        "code": "SIKKIM",
+        "name": "Sikkim"
+      },
+      {
+        "code": "TAMIL_NADU",
+        "name": "Tamil Nadu"
+      },
+      {
+        "code": "TELANGANA",
+        "name": "Telangana"
+      },
+      {
+        "code": "TRIPURA",
+        "name": "Tripura"
+      },
+      {
+        "code": "UTTAR_PRADESH",
+        "name": "Uttar Pradesh"
+      },
+      {
+        "code": "UTTARAKHAND",
+        "name": "Uttarakhand"
+      },
+      {
+        "code": "WEST_BENGAL",
+        "name": "West Bengal"
+      },
+      {
+        "code": "ANDAMAN_AND_NICOBAR_ISLANDS",
+        "name": "Andaman and Nicobar Islands"
+      },
+      {
+        "code": "CHANDIGARH",
+        "name": "Chandigarh"
+      },
+      {
+        "code": "DADRA_AND_NAGAR_HAVELI_AND_DAMAN_AND_DIU",
+        "name": "Dadra and Nagar Haveli and Daman and Diu"
+      },
+      {
+        "code": "DELHI",
+        "name": "Delhi"
+      },
+      {
+        "code": "JAMMU_AND_KASHMIR",
+        "name": "Jammu and Kashmir"
+      },
+      {
+        "code": "LADAKH",
+        "name": "Ladakh"
+      },
+      {
+        "code": "LAKSHADWEEP",
+        "name": "Lakshadweep"
+      },
+      {
+        "code": "PUDUCHERRY",
+        "name": "Puducherry"
+      }
+    ],
+    "geo_picklist_region_mex": [
+      {
+        "code": "AGUASCALIENTES",
+        "name": "Aguascalientes"
+      },
+      {
+        "code": "BAJA_CALIFORNIA",
+        "name": "Baja California"
+      },
+      {
+        "code": "BAJA_CALIFORNIA_SUR",
+        "name": "Baja California Sur"
+      },
+      {
+        "code": "CAMPECHE",
+        "name": "Campeche"
+      },
+      {
+        "code": "CHIAPAS",
+        "name": "Chiapas"
+      },
+      {
+        "code": "CHIHUAHUA",
+        "name": "Chihuahua"
+      },
+      {
+        "code": "CIUDAD_DE_M_XICO",
+        "name": "Ciudad de M\u00e9xico"
+      },
+      {
+        "code": "COAHUILA",
+        "name": "Coahuila"
+      },
+      {
+        "code": "COLIMA",
+        "name": "Colima"
+      },
+      {
+        "code": "DURANGO",
+        "name": "Durango"
+      },
+      {
+        "code": "GUANAJUATO",
+        "name": "Guanajuato"
+      },
+      {
+        "code": "GUERRERO",
+        "name": "Guerrero"
+      },
+      {
+        "code": "HIDALGO",
+        "name": "Hidalgo"
+      },
+      {
+        "code": "JALISCO",
+        "name": "Jalisco"
+      },
+      {
+        "code": "M_XICO",
+        "name": "M\u00e9xico"
+      },
+      {
+        "code": "MICHOAC_N",
+        "name": "Michoac\u00e1n"
+      },
+      {
+        "code": "MORELOS",
+        "name": "Morelos"
+      },
+      {
+        "code": "NAYARIT",
+        "name": "Nayarit"
+      },
+      {
+        "code": "NUEVO_LE_N",
+        "name": "Nuevo Le\u00f3n"
+      },
+      {
+        "code": "OAXACA",
+        "name": "Oaxaca"
+      },
+      {
+        "code": "PUEBLA",
+        "name": "Puebla"
+      },
+      {
+        "code": "QUER_TARO",
+        "name": "Quer\u00e9taro"
+      },
+      {
+        "code": "QUINTANA_ROO",
+        "name": "Quintana Roo"
+      },
+      {
+        "code": "SAN_LUIS_POTOS_",
+        "name": "San Luis Potos\u00ed"
+      },
+      {
+        "code": "SINALOA",
+        "name": "Sinaloa"
+      },
+      {
+        "code": "SONORA",
+        "name": "Sonora"
+      },
+      {
+        "code": "TABASCO",
+        "name": "Tabasco"
+      },
+      {
+        "code": "TAMAULIPAS",
+        "name": "Tamaulipas"
+      },
+      {
+        "code": "TLAXCALA",
+        "name": "Tlaxcala"
+      },
+      {
+        "code": "VERACRUZ",
+        "name": "Veracruz"
+      },
+      {
+        "code": "YUCAT_N",
+        "name": "Yucat\u00e1n"
+      },
+      {
+        "code": "ZACATECAS",
+        "name": "Zacatecas"
+      }
+    ],
+    "geo_picklist_province_pan": [
+      {
+        "code": "BOCAS_DEL_TORO",
+        "name": "Bocas del Toro"
+      },
+      {
+        "code": "CHIRIQU_",
+        "name": "Chiriqu\u00ed"
+      },
+      {
+        "code": "COCL_",
+        "name": "Cocl\u00e9"
+      },
+      {
+        "code": "COL_N",
+        "name": "Col\u00f3n"
+      },
+      {
+        "code": "DARI_N",
+        "name": "Dari\u00e9n"
+      },
+      {
+        "code": "HERRERA",
+        "name": "Herrera"
+      },
+      {
+        "code": "LOS_SANTOS",
+        "name": "Los Santos"
+      },
+      {
+        "code": "PANAM_",
+        "name": "Panam\u00e1"
+      },
+      {
+        "code": "PANAM__OESTE",
+        "name": "Panam\u00e1 Oeste"
+      },
+      {
+        "code": "VERAGUAS",
+        "name": "Veraguas"
+      },
+      {
+        "code": "EMBER__WOUNAAN",
+        "name": "Ember\u00e1-Wounaan"
+      },
+      {
+        "code": "GUNA_YALA",
+        "name": "Guna Yala"
+      },
+      {
+        "code": "NG_BE_BUGL_",
+        "name": "Ng\u00e4be-Bugl\u00e9"
+      }
+    ],
+    "geo_picklist_province_phl": [
+      {
+        "code": "ABRA",
+        "name": "Abra"
+      },
+      {
+        "code": "AGUSAN_DEL_NORTE",
+        "name": "Agusan del Norte"
+      },
+      {
+        "code": "AGUSAN_DEL_SUR",
+        "name": "Agusan del Sur"
+      },
+      {
+        "code": "AKLAN",
+        "name": "Aklan"
+      },
+      {
+        "code": "ALBAY",
+        "name": "Albay"
+      },
+      {
+        "code": "ANTIQUE",
+        "name": "Antique"
+      },
+      {
+        "code": "APAYAO",
+        "name": "Apayao"
+      },
+      {
+        "code": "AURORA",
+        "name": "Aurora"
+      },
+      {
+        "code": "BASILAN",
+        "name": "Basilan"
+      },
+      {
+        "code": "BATAAN",
+        "name": "Bataan"
+      },
+      {
+        "code": "BATANES",
+        "name": "Batanes"
+      },
+      {
+        "code": "BATANGAS",
+        "name": "Batangas"
+      },
+      {
+        "code": "BENGUET",
+        "name": "Benguet"
+      },
+      {
+        "code": "BILIRAN",
+        "name": "Biliran"
+      },
+      {
+        "code": "BOHOL",
+        "name": "Bohol"
+      },
+      {
+        "code": "BUKIDNON",
+        "name": "Bukidnon"
+      },
+      {
+        "code": "BULACAN",
+        "name": "Bulacan"
+      },
+      {
+        "code": "CAGAYAN",
+        "name": "Cagayan"
+      },
+      {
+        "code": "CAMARINES_NORTE",
+        "name": "Camarines Norte"
+      },
+      {
+        "code": "CAMARINES_SUR",
+        "name": "Camarines Sur"
+      },
+      {
+        "code": "CAMIGUIN",
+        "name": "Camiguin"
+      },
+      {
+        "code": "CAPIZ",
+        "name": "Capiz"
+      },
+      {
+        "code": "CATANDUANES",
+        "name": "Catanduanes"
+      },
+      {
+        "code": "CAVITE",
+        "name": "Cavite"
+      },
+      {
+        "code": "CEBU",
+        "name": "Cebu"
+      },
+      {
+        "code": "COTABATO",
+        "name": "Cotabato"
+      },
+      {
+        "code": "DAVAO_DE_ORO",
+        "name": "Davao de Oro"
+      },
+      {
+        "code": "DAVAO_DEL_NORTE",
+        "name": "Davao del Norte"
+      },
+      {
+        "code": "DAVAO_DEL_SUR",
+        "name": "Davao del Sur"
+      },
+      {
+        "code": "DAVAO_OCCIDENTAL",
+        "name": "Davao Occidental"
+      },
+      {
+        "code": "DAVAO_ORIENTAL",
+        "name": "Davao Oriental"
+      },
+      {
+        "code": "DINAGAT_ISLANDS",
+        "name": "Dinagat Islands"
+      },
+      {
+        "code": "EASTERN_SAMAR",
+        "name": "Eastern Samar"
+      },
+      {
+        "code": "GUIMARAS",
+        "name": "Guimaras"
+      },
+      {
+        "code": "IFUGAO",
+        "name": "Ifugao"
+      },
+      {
+        "code": "ILOCOS_NORTE",
+        "name": "Ilocos Norte"
+      },
+      {
+        "code": "ILOCOS_SUR",
+        "name": "Ilocos Sur"
+      },
+      {
+        "code": "ILOILO",
+        "name": "Iloilo"
+      },
+      {
+        "code": "ISABELA",
+        "name": "Isabela"
+      },
+      {
+        "code": "KALINGA",
+        "name": "Kalinga"
+      },
+      {
+        "code": "LA_UNION",
+        "name": "La Union"
+      },
+      {
+        "code": "LAGUNA",
+        "name": "Laguna"
+      },
+      {
+        "code": "LANAO_DEL_NORTE",
+        "name": "Lanao del Norte"
+      },
+      {
+        "code": "LANAO_DEL_SUR",
+        "name": "Lanao del Sur"
+      },
+      {
+        "code": "LEYTE",
+        "name": "Leyte"
+      },
+      {
+        "code": "MAGUINDANAO_DEL_NORTE",
+        "name": "Maguindanao del Norte"
+      },
+      {
+        "code": "MAGUINDANAO_DEL_SUR",
+        "name": "Maguindanao del Sur"
+      },
+      {
+        "code": "MARINDUQUE",
+        "name": "Marinduque"
+      },
+      {
+        "code": "MASBATE",
+        "name": "Masbate"
+      },
+      {
+        "code": "METRO_MANILA",
+        "name": "Metro Manila"
+      },
+      {
+        "code": "MISAMIS_OCCIDENTAL",
+        "name": "Misamis Occidental"
+      },
+      {
+        "code": "MISAMIS_ORIENTAL",
+        "name": "Misamis Oriental"
+      },
+      {
+        "code": "MOUNTAIN_PROVINCE",
+        "name": "Mountain Province"
+      },
+      {
+        "code": "NEGROS_OCCIDENTAL",
+        "name": "Negros Occidental"
+      },
+      {
+        "code": "NEGROS_ORIENTAL",
+        "name": "Negros Oriental"
+      },
+      {
+        "code": "NORTHERN_SAMAR",
+        "name": "Northern Samar"
+      },
+      {
+        "code": "NUEVA_ECIJA",
+        "name": "Nueva Ecija"
+      },
+      {
+        "code": "NUEVA_VIZCAYA",
+        "name": "Nueva Vizcaya"
+      },
+      {
+        "code": "OCCIDENTAL_MINDORO",
+        "name": "Occidental Mindoro"
+      },
+      {
+        "code": "ORIENTAL_MINDORO",
+        "name": "Oriental Mindoro"
+      },
+      {
+        "code": "PALAWAN",
+        "name": "Palawan"
+      },
+      {
+        "code": "PAMPANGA",
+        "name": "Pampanga"
+      },
+      {
+        "code": "PANGASINAN",
+        "name": "Pangasinan"
+      },
+      {
+        "code": "QUEZON",
+        "name": "Quezon"
+      },
+      {
+        "code": "QUIRINO",
+        "name": "Quirino"
+      },
+      {
+        "code": "RIZAL",
+        "name": "Rizal"
+      },
+      {
+        "code": "ROMBLON",
+        "name": "Romblon"
+      },
+      {
+        "code": "SAMAR",
+        "name": "Samar"
+      },
+      {
+        "code": "SARANGANI",
+        "name": "Sarangani"
+      },
+      {
+        "code": "SIQUIJOR",
+        "name": "Siquijor"
+      },
+      {
+        "code": "SORSOGON",
+        "name": "Sorsogon"
+      },
+      {
+        "code": "SOUTH_COTABATO",
+        "name": "South Cotabato"
+      },
+      {
+        "code": "SOUTHERN_LEYTE",
+        "name": "Southern Leyte"
+      },
+      {
+        "code": "SULTAN_KUDARAT",
+        "name": "Sultan Kudarat"
+      },
+      {
+        "code": "SULU",
+        "name": "Sulu"
+      },
+      {
+        "code": "SURIGAO_DEL_NORTE",
+        "name": "Surigao del Norte"
+      },
+      {
+        "code": "SURIGAO_DEL_SUR",
+        "name": "Surigao del Sur"
+      },
+      {
+        "code": "TARLAC",
+        "name": "Tarlac"
+      },
+      {
+        "code": "TAWI_TAWI",
+        "name": "Tawi-Tawi"
+      },
+      {
+        "code": "ZAMBALES",
+        "name": "Zambales"
+      },
+      {
+        "code": "ZAMBOANGA_DEL_NORTE",
+        "name": "Zamboanga del Norte"
+      },
+      {
+        "code": "ZAMBOANGA_DEL_SUR",
+        "name": "Zamboanga del Sur"
+      },
+      {
+        "code": "ZAMBOANGA_SIBUGAY",
+        "name": "Zamboanga Sibugay"
+      }
+    ],
+    "phl_challenge_type": [
+      {
+        "code": "HEARING",
+        "name": "Hearing"
+      },
+      {
+        "code": "VISUAL",
+        "name": "Visual"
+      },
+      {
+        "code": "MOBILITY",
+        "name": "Mobility"
+      },
+      {
+        "code": "COGNITIVE",
+        "name": "Cognitive"
+      },
+      {
+        "code": "SPEECH",
+        "name": "Speech"
+      },
+      {
+        "code": "OTHER",
+        "name": "Other"
+      }
+    ],
+    "geo_picklist_region_pol": [
+      {
+        "code": "DOLNO_L_SKIE",
+        "name": "Dolno\u015bl\u0105skie"
+      },
+      {
+        "code": "KUJAWSKO_POMORSKIE",
+        "name": "Kujawsko-Pomorskie"
+      },
+      {
+        "code": "LUBELSKIE",
+        "name": "Lubelskie"
+      },
+      {
+        "code": "LUBUSKIE",
+        "name": "Lubuskie"
+      },
+      {
+        "code": "__DZKIE",
+        "name": "\u0141\u00f3dzkie"
+      },
+      {
+        "code": "MA_OPOLSKIE",
+        "name": "Ma\u0142opolskie"
+      },
+      {
+        "code": "MAZOWIECKIE",
+        "name": "Mazowieckie"
+      },
+      {
+        "code": "OPOLSKIE",
+        "name": "Opolskie"
+      },
+      {
+        "code": "PODKARPACKIE",
+        "name": "Podkarpackie"
+      },
+      {
+        "code": "PODLASKIE",
+        "name": "Podlaskie"
+      },
+      {
+        "code": "POMORSKIE",
+        "name": "Pomorskie"
+      },
+      {
+        "code": "_L_SKIE",
+        "name": "\u015al\u0105skie"
+      },
+      {
+        "code": "_WI_TOKRZYSKIE",
+        "name": "\u015awi\u0119tokrzyskie"
+      },
+      {
+        "code": "WARMI_SKO_MAZURSKIE",
+        "name": "Warmi\u0144sko-Mazurskie"
+      },
+      {
+        "code": "WIELKOPOLSKIE",
+        "name": "Wielkopolskie"
+      },
+      {
+        "code": "ZACHODNIOPOMORSKIE",
+        "name": "Zachodniopomorskie"
+      }
+    ],
+    "geo_picklist_state_usa": [
+      {
+        "code": "AL",
+        "name": "Alabama"
+      },
+      {
+        "code": "AK",
+        "name": "Alaska"
+      },
+      {
+        "code": "AZ",
+        "name": "Arizona"
+      },
+      {
+        "code": "AR",
+        "name": "Arkansas"
+      },
+      {
+        "code": "CA",
+        "name": "California"
+      },
+      {
+        "code": "CO",
+        "name": "Colorado"
+      },
+      {
+        "code": "CT",
+        "name": "Connecticut"
+      },
+      {
+        "code": "DE",
+        "name": "Delaware"
+      },
+      {
+        "code": "DC",
+        "name": "District of Columbia"
+      },
+      {
+        "code": "FL",
+        "name": "Florida"
+      },
+      {
+        "code": "GA",
+        "name": "Georgia"
+      },
+      {
+        "code": "HI",
+        "name": "Hawaii"
+      },
+      {
+        "code": "ID",
+        "name": "Idaho"
+      },
+      {
+        "code": "IL",
+        "name": "Illinois"
+      },
+      {
+        "code": "IN",
+        "name": "Indiana"
+      },
+      {
+        "code": "IA",
+        "name": "Iowa"
+      },
+      {
+        "code": "KS",
+        "name": "Kansas"
+      },
+      {
+        "code": "KY",
+        "name": "Kentucky"
+      },
+      {
+        "code": "LA",
+        "name": "Louisiana"
+      },
+      {
+        "code": "ME",
+        "name": "Maine"
+      },
+      {
+        "code": "MD",
+        "name": "Maryland"
+      },
+      {
+        "code": "MA",
+        "name": "Massachusetts"
+      },
+      {
+        "code": "MI",
+        "name": "Michigan"
+      },
+      {
+        "code": "MN",
+        "name": "Minnesota"
+      },
+      {
+        "code": "MS",
+        "name": "Mississippi"
+      },
+      {
+        "code": "MO",
+        "name": "Missouri"
+      },
+      {
+        "code": "MT",
+        "name": "Montana"
+      },
+      {
+        "code": "NE",
+        "name": "Nebraska"
+      },
+      {
+        "code": "NV",
+        "name": "Nevada"
+      },
+      {
+        "code": "NH",
+        "name": "New Hampshire"
+      },
+      {
+        "code": "NJ",
+        "name": "New Jersey"
+      },
+      {
+        "code": "NM",
+        "name": "New Mexico"
+      },
+      {
+        "code": "NY",
+        "name": "New York"
+      },
+      {
+        "code": "NC",
+        "name": "North Carolina"
+      },
+      {
+        "code": "ND",
+        "name": "North Dakota"
+      },
+      {
+        "code": "OH",
+        "name": "Ohio"
+      },
+      {
+        "code": "OK",
+        "name": "Oklahoma"
+      },
+      {
+        "code": "OR",
+        "name": "Oregon"
+      },
+      {
+        "code": "PA",
+        "name": "Pennsylvania"
+      },
+      {
+        "code": "RI",
+        "name": "Rhode Island"
+      },
+      {
+        "code": "SC",
+        "name": "South Carolina"
+      },
+      {
+        "code": "SD",
+        "name": "South Dakota"
+      },
+      {
+        "code": "TN",
+        "name": "Tennessee"
+      },
+      {
+        "code": "TX",
+        "name": "Texas"
+      },
+      {
+        "code": "UT",
+        "name": "Utah"
+      },
+      {
+        "code": "VT",
+        "name": "Vermont"
+      },
+      {
+        "code": "VA",
+        "name": "Virginia"
+      },
+      {
+        "code": "WA",
+        "name": "Washington"
+      },
+      {
+        "code": "WV",
+        "name": "West Virginia"
+      },
+      {
+        "code": "WI",
+        "name": "Wisconsin"
+      },
+      {
+        "code": "WY",
+        "name": "Wyoming"
+      }
+    ],
+    "usa_race": [
+      {
+        "code": "AMERICAN_INDIAN_OR_ALASKA_NATIVE",
+        "name": "American Indian or Alaska Native"
+      },
+      {
+        "code": "ASIAN",
+        "name": "Asian"
+      },
+      {
+        "code": "BLACK_OR_AFRICAN_AMERICAN",
+        "name": "Black or African American"
+      },
+      {
+        "code": "NATIVE_HAWAIIAN_OR_OTHER_PACIFIC_ISLANDER",
+        "name": "Native Hawaiian or Other Pacific Islander"
+      },
+      {
+        "code": "WHITE",
+        "name": "White"
+      },
+      {
+        "code": "TWO_OR_MORE_RACES",
+        "name": "Two or More Races"
+      },
+      {
+        "code": "DECLINE_TO_SELF_IDENTIFY",
+        "name": "Decline to Self-Identify"
+      }
+    ],
+    "usa_ethnicity": [
+      {
+        "code": "HISPANIC_OR_LATINO",
+        "name": "Hispanic or Latino"
+      },
+      {
+        "code": "NOT_HISPANIC_OR_LATINO",
+        "name": "Not Hispanic or Latino"
+      },
+      {
+        "code": "DECLINE_TO_SELF_IDENTIFY",
+        "name": "Decline to Self-Identify"
+      }
+    ],
+    "usa_veteran": [
+      {
+        "code": "I_AM_NOT_A_PROTECTED_VETERAN",
+        "name": "I am not a Protected Veteran"
+      },
+      {
+        "code": "I_AM_A_PROTECTED_VETERAN",
+        "name": "I am a Protected Veteran"
+      },
+      {
+        "code": "I_DO_NOT_WISH_TO_ANSWER",
+        "name": "I do not wish to answer"
+      }
+    ],
+    "usa_disability": [
+      {
+        "code": "YES_I_HAVE_A_DISABILITY_OR_PREVIOUSLY_HAD_A_DISABILITY",
+        "name": "Yes, I have a disability (or previously had a disability)"
+      },
+      {
+        "code": "NO_I_DO_NOT_HAVE_A_DISABILITY",
+        "name": "No, I do not have a disability"
+      },
+      {
+        "code": "I_DO_NOT_WISH_TO_ANSWER",
+        "name": "I do not wish to answer"
+      }
+    ],
+    "national_id_type_col": [
+      {
+        "code": "Cedula",
+        "name": "Cedula",
+        "displayFormat": "NNNNNNNNNNNNNNN"
+      }
+    ],
+    "national_id_type_phl": [
+      {
+        "code": "PAG",
+        "name": "PAG-IBIG Number",
+        "displayFormat": "NNNN-NNNNNN-NN",
+        "regex": "[\\d]{4}-[\\d]{6}-[\\d]{2}"
+      },
+      {
+        "code": "PHI",
+        "name": "PHILHEALTH Number",
+        "displayFormat": "NN-NNNNNNNNN-N",
+        "regex": "[\\d]{2}-[\\d]{9}-[\\d]{1}"
+      },
+      {
+        "code": "TIN",
+        "name": "TIN",
+        "displayFormat": "NNN-NNN-NNN",
+        "regex": "[\\d]{3}-[\\d]{3}-[\\d]{3}"
+      },
+      {
+        "code": "SSS",
+        "name": "SSS Number",
+        "displayFormat": "NN-NNNNNNN-N",
+        "regex": "[\\d]{2}-[\\d]{7}-[\\d]{1}"
+      }
+    ],
+    "national_id_type_pol": [
+      {
+        "code": "PESEL",
+        "name": "Powszechny Elektroniczny System Ewidencji Ludno\u015bci",
+        "displayFormat": "YYMMDDNNNNN"
+      }
+    ]
+  }
+}

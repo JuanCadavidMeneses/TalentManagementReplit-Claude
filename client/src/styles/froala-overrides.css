@@ -1,0 +1,285 @@
+/* Froala Editor Overrides */
+.letter-template-editor .fr-box {
+  border: none !important;
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 !important;
+  min-height: 0 !important;
+  resize: none !important;
+}
+
+.letter-template-editor .fr-box *,
+.letter-template-editor textarea {
+  resize: none !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar {
+  background-color: var(--background-paper-main) !important;
+  border: none !important;
+  border-bottom: var(--stroke-1) solid var(--border-neutral-soft) !important;
+  border-radius: 0 !important;
+  padding: var(--spacing-4) var(--spacing-8) !important;
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 100 !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .ai-button-portal {
+  display: flex !important;
+  align-items: center !important;
+  margin-left: auto !important;
+  flex-shrink: 0 !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn-grp {
+  margin: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: var(--spacing-8) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn-grp + .fr-btn-grp::before {
+  content: "" !important;
+  display: block !important;
+  width: var(--stroke-1) !important;
+  height: var(--spacing-24) !important;
+  background-color: var(--border-neutral-soft) !important;
+  flex-shrink: 0 !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn-grp > .fr-command.fr-btn {
+  margin: 0 !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-more-toolbar {
+  background-color: var(--background-neutral-subtle) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-more-toolbar > .fr-command.fr-btn {
+  margin-left: var(--spacing-2) !important;
+  margin-right: var(--spacing-2) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-command.fr-btn.fr-open:not(:hover):not(:focus):not(:active) {
+  background: var(--background-neutral-subtle) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-separator {
+  background-color: var(--border-neutral-soft) !important;
+  display: block !important;
+  width: 1px !important;
+  height: 20px !important;
+  margin: 0 var(--spacing-4) !important;
+  float: none !important;
+  vertical-align: middle !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-separator.fr-vs {
+  display: inline-block !important;
+  width: 1px !important;
+  height: 20px !important;
+  float: none !important;
+  vertical-align: middle !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn {
+  color: var(--text-primary-main) !important;
+  padding: var(--spacing-4) !important;
+  width: auto !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  border-radius: var(--border-radius-4) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn > svg,
+.letter-template-editor .fr-box .fr-toolbar .fr-btn > i,
+.letter-template-editor .fr-box .fr-toolbar .fr-btn > img {
+  margin: 0 !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn:hover {
+  background-color: var(--action-primary-hovered) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn.fr-active {
+  background-color: var(--action-primary-hovered) !important;
+  color: var(--text-primary-main) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-command.fr-btn[data-cmd="fontFamily"],
+.letter-template-editor .fr-box .fr-toolbar .fr-command.fr-btn[data-cmd="fontSize"] {
+  font-family: var(--font-family) !important;
+  color: var(--text-primary-main) !important;
+  text-transform: none !important;
+  min-width: auto !important;
+  padding: var(--spacing-4) var(--spacing-8) !important;
+  border-radius: var(--border-radius-4) !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: var(--spacing-2) !important;
+  flex-direction: row !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-command.fr-btn[data-cmd="fontFamily"] > span,
+.letter-template-editor .fr-box .fr-toolbar .fr-command.fr-btn[data-cmd="fontSize"] > span {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-4) !important;
+  font-weight: var(--font-weight-regular) !important;
+  line-height: var(--line-height-default) !important;
+  color: var(--text-primary-main) !important;
+  float: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  padding: 0 !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-command.fr-btn[data-cmd="fontFamily"]:hover,
+.letter-template-editor .fr-box .fr-toolbar .fr-command.fr-btn[data-cmd="fontSize"]:hover {
+  background-color: var(--background-neutral-soft) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-command.fr-btn[data-cmd="fontFamily"] .fr-arrow,
+.letter-template-editor .fr-box .fr-toolbar .fr-command.fr-btn[data-cmd="fontSize"] .fr-arrow {
+  border-top-color: var(--text-primary-main) !important;
+  position: static !important;
+  float: none !important;
+  display: inline-block !important;
+  margin: 0 !important;
+  top: auto !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn .fr-asset-icon {
+  width: var(--spacing-24) !important;
+  height: var(--spacing-24) !important;
+  display: block !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn svg.fr-asset-icon {
+  width: var(--spacing-24) !important;
+  height: var(--spacing-24) !important;
+  display: block !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn .fr-svg {
+  fill: var(--icon-primary-main) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn svg path {
+  fill: var(--icon-primary-main) !important;
+}
+
+.letter-template-editor .fr-box .fr-toolbar .fr-btn svg {
+  width: var(--spacing-24) !important;
+  height: var(--spacing-24) !important;
+  display: block !important;
+}
+
+.fr-tooltip {
+  font-family: var(--font-family) !important;
+  font-size: var(--font-size-4) !important;
+  font-weight: var(--font-weight-medium) !important;
+  line-height: var(--line-height-default) !important;
+  background: var(--background-neutral-hard) !important;
+  color: var(--text-softer) !important;
+  border-radius: var(--border-radius-4) !important;
+  padding: var(--spacing-4) var(--spacing-8) !important;
+  opacity: 1 !important;
+}
+
+.fr-tooltip::after {
+  content: "" !important;
+  position: absolute !important;
+  top: -5px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  border-width: 0 5px 5px 5px !important;
+  border-style: solid !important;
+  border-color: transparent transparent var(--background-neutral-hard) transparent !important;
+}
+
+.letter-template-editor .fr-box .fr-newline {
+  display: none !important;
+}
+
+.letter-template-editor .fr-box .fr-wrapper {
+  flex: 1 !important;
+  min-height: 0 !important;
+  overflow: auto !important;
+  border: none !important;
+  background-color: var(--background-paper-main) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.letter-template-editor .fr-box .fr-wrapper .fr-element {
+  min-height: 100% !important;
+  font-family: var(--font-family) !important;
+  color: var(--text-primary-main) !important;
+  padding: var(--spacing-24) var(--spacing-40) !important;
+  margin: 0 !important;
+  resize: none !important;
+  box-sizing: border-box !important;
+}
+
+.letter-template-editor .fr-box .fr-wrapper .fr-element > div[style*="max-width"] {
+  max-width: none !important;
+}
+
+.letter-template-editor .fr-box .fr-second-toolbar {
+  display: none !important;
+}
+
+.letter-template-editor .fr-box .fr-wrapper a[href="https://froala.com/wysiwyg-editor"],
+.letter-template-editor .fr-box .fr-wrapper a[href*="froala.com"],
+.letter-template-editor .fr-box .fr-wrapper > div[style*="z-index"] {
+  display: none !important;
+}
+
+.letter-template-editor .fr-box .fr-element p[data-f-id="pbf"],
+p[data-f-id="pbf"] {
+  display: none !important;
+}
+
+/* Drop target highlight while dragging panel items into the editor */
+.letter-template-editor.is-drag-active .fr-wrapper {
+  position: relative;
+  outline: 2px dashed var(--border-primary-main) !important;
+  outline-offset: -4px;
+  background-color: var(--action-primary-hovered, rgba(37, 99, 235, 0.04)) !important;
+  transition: outline-color 120ms ease, background-color 120ms ease;
+}
+
+.letter-template-editor.is-drag-active .fr-element {
+  caret-color: transparent;
+}
+
+/* Children should not interfere with drag events (prevents flicker).
+ * Only applied for panel drags; internal reorder drags need native pointer
+ * events so the browser can place the caret/drop target correctly. */
+.letter-template-editor.is-drag-active.is-drag-panel .fr-element * {
+  pointer-events: none;
+}
+
+/* Custom caret bar that follows the pointer during drag */
+.v4-drop-indicator {
+  position: fixed;
+  width: 2px;
+  background-color: var(--border-primary-main);
+  border-radius: 1px;
+  pointer-events: none;
+  z-index: 2147483647;
+  box-shadow: 0 0 0 1px rgba(37, 99, 235, 0.25);
+  opacity: 0;
+  transition: opacity 80ms ease;
+}
+
+.v4-drop-indicator.is-visible {
+  opacity: 1;
+  animation: v4-drop-indicator-blink 1s ease-in-out infinite;
+}
+
+@keyframes v4-drop-indicator-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

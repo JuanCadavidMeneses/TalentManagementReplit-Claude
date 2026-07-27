@@ -1,0 +1,44 @@
+#!/bin/bash
+# Auto-installed by scripts/post-merge.sh.
+# Verifies that db-docs/schema_tables.sql is up to date with the live DB
+# schema, and that any regenerated db-docs/ files have been staged.
+
+set -e
+
+# Only run the check when files that could affect the schema are staged,
+# or when db-docs/ files themselves are part of the commit. This keeps
+# everyday commits fast.
+STAGED="$(git diff --cached --name-only)"
+NEEDS_CHECK=0
+case "$STAGED" in
+  *lib/db/*|*db-docs/*|*scripts/src/generateDataDictionary*|*scripts/src/lib/dataDictionary*)
+    NEEDS_CHECK=1
+    ;;
+esac
+
+if [ "$NEEDS_CHECK" = "0" ]; then
+  exit 0
+fi
+
+if [ -z "$DATABASE_URL" ]; then
+  echo "pre-commit: DATABASE_URL not set; skipping data dictionary check." >&2
+  exit 0
+fi
+
+if ! pnpm --silent --filter @workspace/scripts run db:check; then
+  echo "" >&2
+  echo "pre-commit: data dictionary is out of sync." >&2
+  echo "Run 'pnpm --filter @workspace/scripts run db:dump' and stage db-docs/." >&2
+  exit 1
+fi
+
+# If db-docs/ has unstaged modifications after the check (e.g. someone ran
+# db:dump but forgot to stage), block the commit.
+if ! git diff --quiet -- db-docs/; then
+  echo "" >&2
+  echo "pre-commit: db-docs/ has unstaged changes." >&2
+  echo "Stage them with: git add db-docs/" >&2
+  exit 1
+fi
+
+exit 0
