@@ -1,0 +1,14 @@
+- [Requisition posting denormalization](requisition-posting-denormalization.md) — `requisitions.posting_status` + `jobPostingLinkId`/`Type`/`EndDate` are a cache of `job_postings`; recompute owns them and any new consumer must go through it.
+- [Job posting end_date hygiene](job-posting-end-date-hygiene.md) — `end_date` is text and can be NULL or ''; every read predicate must accept both, every write must canonicalize ''→null at the API boundary.
+- [Drizzle SQL array params](drizzle-sql-array-params.md) — `sql\`${jsArray}\`` expands as a tuple of placeholders, not a single `text[]` param; never use it inside `UNNEST(...)`.
+- [Seed idempotent reconcile](seed-idempotent-reconcile.md) — requisition seed only inserts missing rows; to force a specific row to a known state on every boot, add a targeted reconcile at top of `seedRequisitions()`.
+- [MUI styling in CSS](mui-styling-in-css.md) — no createTheme; MUI component base styles are plain CSS in iqor_tokens.css + `StyledEngineProvider injectFirst`. Keep size-small guards.
+- [Icon mask vs emoji](icon-mask-vs-emoji.md) — monochrome `assets/icons/*.svg` recolored via quoted `mask` shorthand (unquoted longhand → solid square); colored `assets/emojis/*.png` rendered as `<img>`.
+- [Vite HMR-off re-optimize crash](vite-hmr-off-reoptimize.md) — HMR now ON via hmr:{server:httpServer} on the Express server; never set hmr:false (unhandled WS rejections trip the crash overlay). Keep optimizeDeps.include.
+- [AI theming vs violet overload](ai-theming-violet-overload.md) — AI accent = extended-blue→red gradient; never blanket-swap violet (also Contingent Worker/Verified/Legal/Notes/Teams) — re-theme AI surfaces only.
+- [Talent Pipeline typology→flow](talent-pipeline-typology-flow.md) — interview flow keys ONLY on `pipelineMode==='Agent/Hourly'`; all 4 selectors (cards/substatus/actions/panel) must agree or stage idx goes -1.
+- [Candidate Application ID numeric](candidate-application-id-numeric.md) — applicationId must be digits-only; several create paths + a strip-non-digits boot backfill must stay in lockstep.
+- [Seed FK target self-containment](seed-fk-self-containment.md) — child seeds must own/create their req FK targets or reuse only earlier-seeded reqs; UI-created req IDs vanish on SEED_RESET.
+- [Candidate detail surfaces](candidate-detail-surfaces.md) — CandidateDetailPanel is the live detail UI; CandidateDetailView.tsx is unmounted legacy — recruiter-visible changes must land in the panel.
+- [AI doc verification](ai-doc-verification.md) — status=AI-driven, verificationStatus=manual-only & trumps display; results in metadata.ai; archiver v8 named exports; drizzle ne() drops NULL rows.
+- [Drizzle push rename prompt](drizzle-push-rename-prompt.md) — column renames crash non-TTY `db push`; ALTER TABLE ... RENAME via SQL first, then push shows "No changes".

@@ -1,0 +1,227 @@
+/* =====================================================================
+   MUI component base styles (moved out of the createTheme block that
+   used to live in App.tsx). These CONSUME the semantic tokens defined in
+   iqor_tokens_V1.5.css and style MUI components directly — no tokens are
+   defined here. main.tsx imports this file after iqor_tokens_V1.5.css and
+   wraps the app in <StyledEngineProvider injectFirst> so MUI's own
+   emotion styles are injected first and these rules win at equal
+   specificity, while component-level `sx` overrides can still take
+   precedence.
+
+   The `:not(.MuiInputBase-sizeSmall)` guards keep compact 40px filter
+   widgets untouched; `:not(.MuiInputBase-multiline)` lets textareas grow.
+   ===================================================================== */
+
+/* --- Alert --- */
+.MuiAlert-root {
+  border-radius: var(--border-radius-12);
+  color: var(--text-softer);
+}
+.MuiAlert-root .MuiAlert-icon {
+  color: var(--text-softer);
+}
+.MuiAlert-root .MuiAlert-action {
+  color: var(--text-softer);
+}
+.MuiAlert-standardSuccess,
+.MuiAlert-filledSuccess {
+  font-family: var(--font-family);
+  font-size: var(--font-size-6);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-default);
+}
+.MuiAlert-standardSuccess {
+  background-color: var(--background-success-main);
+}
+.MuiAlert-standardError {
+  background-color: var(--background-error-main);
+}
+.MuiAlert-standardWarning {
+  background-color: var(--background-warning-main);
+}
+.MuiAlert-standardInfo {
+  background-color: var(--background-info-main);
+}
+.MuiAlert-filledSuccess {
+  background-color: var(--background-success-main);
+}
+.MuiAlert-filledError {
+  background-color: var(--background-error-main);
+}
+.MuiAlert-filledWarning {
+  background-color: var(--background-warning-main);
+}
+.MuiAlert-filledInfo {
+  background-color: var(--background-info-main);
+}
+
+/* --- Tooltip --- */
+.MuiTooltip-tooltip {
+  background-color: var(--background-paper-hard);
+  color: var(--text-softer);
+  /* font-style-9: 14px regular */
+  font-family: var(--font-family);
+  font-size: var(--font-size-5);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-default);
+}
+.MuiTooltip-arrow {
+  color: var(--background-paper-hard);
+}
+
+/* --- OutlinedInput (form input baseline) --- */
+.MuiOutlinedInput-input {
+  font-family: var(--font-family);
+  font-size: var(--font-size-6);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-default);
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall) {
+  border-radius: var(--border-radius-8);
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall) .MuiOutlinedInput-notchedOutline {
+  border-color: var(--border-primary-soft);
+  border-width: var(--stroke-1);
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall):hover .MuiOutlinedInput-notchedOutline {
+  border-color: var(--border-primary-soft);
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall).Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--border-primary-soft);
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall).Mui-error .MuiOutlinedInput-notchedOutline {
+  border-color: var(--border-error-main);
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall).Mui-error:hover .MuiOutlinedInput-notchedOutline {
+  border-color: var(--border-error-main);
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall).Mui-error.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: var(--border-error-main);
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall):not(.MuiInputBase-multiline) {
+  height: var(--spacing-48);
+}
+.MuiOutlinedInput-root.MuiInputBase-multiline:not(.MuiInputBase-sizeSmall) {
+  padding: 0;
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall) .MuiInputBase-input {
+  color: var(--text-primary-main);
+  padding: var(--spacing-12);
+}
+.MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall) .MuiInputBase-input::placeholder {
+  color: var(--text-primary-soft);
+  opacity: 1;
+}
+.MuiOutlinedInput-root.Mui-disabled:not(.MuiInputBase-sizeSmall) {
+  background-color: var(--background-neutral-soft);
+  cursor: not-allowed;
+}
+.MuiOutlinedInput-root.Mui-disabled:not(.MuiInputBase-sizeSmall) .MuiOutlinedInput-notchedOutline {
+  border-color: var(--border-neutral-soft);
+}
+.MuiOutlinedInput-root.Mui-disabled:not(.MuiInputBase-sizeSmall):hover .MuiOutlinedInput-notchedOutline {
+  border-color: var(--border-neutral-soft);
+}
+.MuiOutlinedInput-root.Mui-disabled:not(.MuiInputBase-sizeSmall) .MuiInputBase-input {
+  color: var(--text-disabled);
+  -webkit-text-fill-color: var(--text-disabled);
+  cursor: not-allowed;
+}
+.MuiOutlinedInput-root.Mui-disabled:not(.MuiInputBase-sizeSmall) .MuiInputBase-input.Mui-disabled {
+  color: var(--text-disabled);
+  -webkit-text-fill-color: var(--text-disabled);
+  cursor: not-allowed;
+}
+.MuiOutlinedInput-root.Mui-disabled:not(.MuiInputBase-sizeSmall) .MuiInputBase-input::placeholder {
+  color: var(--text-disabled);
+  -webkit-text-fill-color: var(--text-disabled);
+  opacity: 1;
+}
+
+/* --- Select --- */
+.MuiSelect-select.MuiInputBase-input:not(.MuiInputBase-inputSizeSmall) {
+  color: var(--text-primary-main);
+}
+.MuiSelect-select.MuiInputBase-input.Mui-disabled:not(.MuiInputBase-inputSizeSmall) {
+  color: var(--text-disabled);
+  -webkit-text-fill-color: var(--text-disabled);
+  cursor: not-allowed;
+}
+.MuiInputBase-root.Mui-disabled .MuiSelect-icon {
+  opacity: 0.5;
+}
+
+/* --- Radio / Checkbox (disabled) --- */
+.MuiRadio-root.Mui-disabled {
+  color: var(--text-disabled);
+  cursor: not-allowed;
+}
+.MuiCheckbox-root.Mui-disabled {
+  color: var(--text-disabled);
+  cursor: not-allowed;
+}
+
+/* --- FormControlLabel --- */
+.MuiFormControlLabel-label {
+  font-family: var(--font-family);
+  font-size: var(--font-size-5);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-default);
+}
+.MuiFormControlLabel-root.Mui-disabled {
+  cursor: not-allowed;
+}
+.MuiFormControlLabel-root.Mui-disabled .MuiFormControlLabel-label,
+.MuiFormControlLabel-label.Mui-disabled {
+  color: var(--text-disabled);
+}
+
+/* --- MenuItem --- */
+.MuiMenuItem-root {
+  padding: var(--spacing-12);
+  border-radius: var(--border-radius-8);
+  min-height: var(--spacing-40);
+  white-space: normal;
+  word-break: break-word;
+}
+.MuiMenuItem-root:hover {
+  background-color: var(--action-primary-hovered);
+}
+.MuiMenuItem-root.Mui-selected,
+.MuiMenuItem-root.Mui-selected:hover {
+  background-color: var(--action-primary-selected);
+  color: var(--text-softer);
+}
+
+/* --- Autocomplete --- */
+.MuiAutocomplete-input {
+  font-family: var(--font-family);
+  font-size: var(--font-size-6);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-default);
+  padding: 0 !important;
+}
+.MuiAutocomplete-root .MuiOutlinedInput-root:not(.MuiInputBase-sizeSmall) {
+  height: auto !important;
+  min-height: var(--spacing-48);
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: var(--spacing-4);
+  padding-top: var(--spacing-4);
+  padding-bottom: var(--spacing-4);
+}
+
+/* --- Record-count soft chip (page-header "N Records" counts) --- */
+.MuiChip-root.iqor-chip-record-count {
+  background-color: var(--background-neutral-soft);
+  color: var(--text-primary-soft);
+  border-radius: var(--border-radius-pill);
+  height: var(--spacing-24);
+}
+.MuiChip-root.iqor-chip-record-count .MuiChip-label {
+  font-family: var(--font-family);
+  font-size: var(--font-size-5);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-default);
+  padding: 0 var(--spacing-8);
+}

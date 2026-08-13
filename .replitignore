@@ -1,0 +1,44 @@
+# Build outputs / caches
+.local
+.cache
+node_modules
+tmp
+out-tsc
+*.tsbuildinfo
+
+# Lockfiles (already managed by pnpm)
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Binary assets the Agent never needs to read
+client/src/assets/icons/**
+client/src/assets/thumbnails/**
+client/src/assets/avatars/**
+client/src/assets/emojis/**
+client/src/assets/logos/**
+client/src/assets/fonts/**
+client/public/**
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.ico
+*.ttf
+*.woff
+*.woff2
+*.svg
+
+# Generated database documentation
+db-docs/DML.sql
+db-docs/schema_tables.sql
+
+# Seed data (large JSON, the Agent should read the seeder code instead)
+server/seed/foundationObjectsData.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

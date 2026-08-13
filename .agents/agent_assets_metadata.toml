@@ -1,0 +1,91 @@
+uploads = []
+
+[[generated]]
+id = "mqvlRisoxwAY1LUEZ7o0q"
+uri = "file://client/src/assets/emojis/AIFixGrammarTextEmoji.png"
+type = "image"
+title = "fix grammar emoji"
+
+[[outputs]]
+id = "MbNgMLDSM6UrgdHU31PRU"
+uri = "file://client/docs/talent-pipeline-module.md"
+type = "text"
+title = "Talent Pipeline Module — Full Specification"
+
+[[outputs]]
+id = "uFfdt9Z8U1ut_wpeE9ere"
+uri = "file://client/docs/requisitions-module.md"
+type = "text"
+title = "Requisitions Module — Full Specification"
+
+[[outputs]]
+id = "dhC1JWLE4C6zfEgssbiuq"
+uri = "file://docs/talent-management-feature.md"
+type = "text"
+title = "Talent Management (Talent Pipeline) — Feature Specification"
+
+[[outputs]]
+id = "uDVb9ZN3FKVJtj953W-3C"
+uri = "file://docs/TalentPipeline_UserStories.docx"
+type = "word_document"
+title = "Talent Pipeline — User Stories (Word Document)"
+
+[[outputs]]
+id = "Hap7nVRnSepaAhhXdH964"
+uri = "file://docs/Requisitions_Module_Backlog.docx"
+type = "word_document"
+title = "Requisitions Module — Product Backlog (User Stories)"
+
+[[outputs]]
+id = "BYPEGJvDSstX6oBJEKQ60"
+uri = "file://client/docs/requisition-form-dropdowns.md"
+type = "text"
+title = "Requisition Form Dropdowns & Data"
+
+[[outputs]]
+id = "kNdabz_jq0tb5EjKXg_BO"
+uri = "file://client/docs/requisition-actions-by-status.md"
+type = "text"
+title = "Requisition Actions by Status & Type"
+
+[[outputs]]
+id = "btMmwDYfx1HriZo9PlFl5"
+uri = "file://client/docs/iqor-design-system-starter-kit.md"
+type = "text"
+title = "iQor Design System — Starter Kit"
+
+[[outputs]]
+id = "KP8WaEPZpgt33K-TbNIhC"
+uri = "file://client/docs/ui-component-gallery.md"
+type = "text"
+title = "iQor UI Component Gallery"
+
+[[outputs]]
+id = "7pD0ZiU5sFxEBhX44fmts"
+uri = "file://docs/azure-devops-user-stories.md"
+type = "text"
+title = "Azure DevOps User Stories — iQor Talent App"
+
+[[outputs]]
+id = "7apaR5SEYBqcxx7vJbyaa"
+uri = "file://client/docs/talent-pipeline-report.md"
+type = "text"
+title = "Talent Pipeline — Documentación completa"
+
+[[outputs]]
+id = "mA74kFAROzgAA-ZSv9G54"
+uri = "file://exports/TalentPipeline.tsx.txt"
+type = "text"
+title = "TalentPipeline.tsx (código completo, 4416 líneas)"
+
+[[outputs]]
+id = "Wy2r2LPCEHwv1FP9Rs_Tv"
+uri = "file://client/docs/requisitions-actions-reference.md"
+type = "text"
+title = "Requisitions Actions Reference"
+
+[[outputs]]
+id = "2KehRfIlWSJenUol-0rjH"
+uri = "file://project-code.zip"
+type = "unspecified"
+title = "Project code (zip)"

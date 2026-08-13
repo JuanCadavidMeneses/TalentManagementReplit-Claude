@@ -1,0 +1,3648 @@
+{
+  "job_title": [
+    {
+      "code": "51302942",
+      "name": "Account Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 1,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000617",
+      "name": "Acting Assistant Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 2,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000551",
+      "name": "Acting Operations Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 3,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000000",
+      "name": "Agent",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 4,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000385",
+      "name": "Agent SME",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 5,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51084920",
+      "name": "Agent Team Lead",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 6,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000552",
+      "name": "Agent Team Lead - Training",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 7,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000612",
+      "name": "Analytics Manager Digital Recruiting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 8,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000524",
+      "name": "Assistant Creative Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 9,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51111028",
+      "name": "Assistant Manager Accounting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 10,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000002",
+      "name": "Assistant Manager Accounts Payable",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 11,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000004",
+      "name": "Assistant Manager Admin",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 12,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000288",
+      "name": "Assistant Manager Business Analysts",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 13,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000005",
+      "name": "Assistant Manager Client Services",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 14,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000578",
+      "name": "Assistant Manager Compensation",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 15,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000624",
+      "name": "Assistant Manager Digital Recruiting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 16,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51110230",
+      "name": "Assistant Manager Facilities",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 17,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000007",
+      "name": "Assistant Manager Finance",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 18,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000006",
+      "name": "Assistant Manager Funds Control",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 19,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51084582",
+      "name": "Assistant Manager HR",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 20,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000307",
+      "name": "Assistant Manager HR Benefits",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 21,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000008",
+      "name": "Assistant Manager HR Information Systems",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 22,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51084917",
+      "name": "Assistant Manager IT",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 23,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000009",
+      "name": "Assistant Manager Management Information Systems",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 24,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000376",
+      "name": "Assistant Manager Operations - Back Office",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 25,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000010",
+      "name": "Assistant Manager Operations - Call Center",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 26,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000377",
+      "name": "Assistant Manager Operations - Care",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 27,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000378",
+      "name": "Assistant Manager Operations - Collection",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 28,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000504",
+      "name": "Assistant Manager Operations - Sales",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 29,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000011",
+      "name": "Assistant Manager Processing",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 30,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000012",
+      "name": "Assistant Manager Quality - Call Center",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 31,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000013",
+      "name": "Assistant Manager Regulatory Compliance",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 32,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000302",
+      "name": "Assistant Manager Security",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 33,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000309",
+      "name": "Assistant Manager Training and Quality",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 34,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016577",
+      "name": "Assistant Manager Workforce Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 35,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000356",
+      "name": "Assistant Manager Workforce Management - Planning",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 36,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000358",
+      "name": "Assistant Manager Workforce Management - Reporting & Analytics",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 37,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000357",
+      "name": "Assistant Manager Workforce Management - Scheduling",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 38,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000300",
+      "name": "Assistant Marketing Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 39,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000615",
+      "name": "Assistant Product Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 40,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000369",
+      "name": "Assistant Recruiting Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 41,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000601",
+      "name": "Client Success Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 42,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000569",
+      "name": "Communications Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 43,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000608",
+      "name": "Content Marketing Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 44,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000294",
+      "name": "Creative Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 45,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000029",
+      "name": "Customer Integrations Project Manager I",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 46,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000030",
+      "name": "Customer Integrations Project Manager II",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 47,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000480",
+      "name": "DevOps Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 48,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000625",
+      "name": "Director Employee Engagement",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 49,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000050",
+      "name": "Director Facilities Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 50,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000512",
+      "name": "Director of Competitive Intelligence and Analyst Engagement",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 51,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000255",
+      "name": "Director Proposal Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 52,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000254",
+      "name": "Director Workforce Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 53,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000348",
+      "name": "Director Workforce Management - Planning & Analytics",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 54,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000515",
+      "name": "Document Management Specialist",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 55,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51004739",
+      "name": "Engagement Planner I",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 56,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51004740",
+      "name": "Engagement Planner II",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 57,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000429",
+      "name": "Enterprise IT Asset Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 58,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000412",
+      "name": "Enterprise Reporting Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 59,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000283",
+      "name": "HR Information Systems Program Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 60,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000308",
+      "name": "HR Project Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 61,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000460",
+      "name": "Incident Management Specialist II",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 62,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000645",
+      "name": "Incident Management Specialist III",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 63,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51083910",
+      "name": "IT Program Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 64,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51023589",
+      "name": "IT Project Manager I",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 65,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51083917",
+      "name": "IT Project Manager II",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 66,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51083914",
+      "name": "IT Project Manager III",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 67,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000495",
+      "name": "Learning Systems Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 68,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000082",
+      "name": "Management Information Systems Specialist",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 69,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016110",
+      "name": "Manager Accounting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 70,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000083",
+      "name": "Manager Accounts Payable",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 71,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000084",
+      "name": "Manager Accounts Receivable",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 72,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000375",
+      "name": "Manager Administration",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 73,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000430",
+      "name": "Manager Application Configuration",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 74,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000085",
+      "name": "Manager Assistant Controller",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 75,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000086",
+      "name": "Manager Billing",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 76,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000521",
+      "name": "Manager Business Analysis",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 77,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016464",
+      "name": "Manager Business Analysts",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 78,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016151",
+      "name": "Manager Business Development",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 79,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51231575",
+      "name": "Manager Call Center Services",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 80,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000537",
+      "name": "Manager - Client Services",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 81,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000088",
+      "name": "Manager Compliance",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 82,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51298843",
+      "name": "Manager Customer Care Services",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 83,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000090",
+      "name": "Manager Customer Solutions",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 84,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000432",
+      "name": "Manager Database",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 85,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000431",
+      "name": "Manager Data Integration",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 86,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000433",
+      "name": "Manager Desktop",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 87,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000312",
+      "name": "Manager Dialer",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 88,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000577",
+      "name": "Manager Digital Recruiting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 89,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016449",
+      "name": "Manager Facilities",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 90,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016104",
+      "name": "Manager Finance",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 91,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000092",
+      "name": "Manager Finance Reporting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 92,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51126461",
+      "name": "Manager Financial Systems",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 93,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000224",
+      "name": "Manager Funds Control",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 94,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016276",
+      "name": "Manager HR",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 95,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000267",
+      "name": "Manager HR Benefits",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 96,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51358573",
+      "name": "Manager HR Information Systems",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 97,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000434",
+      "name": "Manager Incident Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 98,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51083909",
+      "name": "Manager Information Services",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 99,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51039777",
+      "name": "Manager IT",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 100,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000094",
+      "name": "Manager IT Development",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 101,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000396",
+      "name": "Manager Leadership Development",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 102,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000096",
+      "name": "Manager Legal",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 103,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51579822",
+      "name": "Manager Maintenance",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 104,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000435",
+      "name": "Manager Messaging & Collaboration Tools",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 105,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000436",
+      "name": "Manager Network Services",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 106,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000437",
+      "name": "Manager NOC IT",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 107,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000390",
+      "name": "Manager of Quality and Compliance",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 108,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000346",
+      "name": "Manager Operations - Back Office",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 109,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000097",
+      "name": "Manager Operations - Call Center",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 110,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000343",
+      "name": "Manager Operations - Care",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 111,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000345",
+      "name": "Manager Operations - Chat",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 112,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000344",
+      "name": "Manager Operations - Collection",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 113,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000342",
+      "name": "Manager Operations - Sales",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 114,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51137985",
+      "name": "Manager Payroll",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 115,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000305",
+      "name": "Manager Processing",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 116,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51570955",
+      "name": "Manager Quality - Call Center",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 117,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000099",
+      "name": "Manager Recruiting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 118,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51039785",
+      "name": "Manager Sales Marketing",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 119,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000603",
+      "name": "Manager Sales Operations",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 120,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51024501",
+      "name": "Manager Security",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 121,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000095",
+      "name": "Manager Security Operations",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 122,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000438",
+      "name": "Manager Service Desk",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 123,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000101",
+      "name": "Manager Site Controller",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 124,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016200",
+      "name": "Manager Site IT",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 125,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000102",
+      "name": "Manager Social Media",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 126,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51088142",
+      "name": "Manager Software Engineering",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 127,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000232",
+      "name": "Manager Solutions",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 128,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000103",
+      "name": "Manager Strategic Research and Business Intelligence",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 129,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000315",
+      "name": "Manager Taxation",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 130,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51083913",
+      "name": "Manager Technology",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 131,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016284",
+      "name": "Manager Training",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 132,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000226",
+      "name": "Manager Training and Quality",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 133,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51084597",
+      "name": "Manager Treasury",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 134,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000106",
+      "name": "Manager Workforce Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 135,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000372",
+      "name": "Manager Workforce Management - Dialer",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 136,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000353",
+      "name": "Manager Workforce Management - Planning",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 137,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000355",
+      "name": "Manager Workforce Management - Reporting & Analytics",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 138,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000352",
+      "name": "Manager Workforce Management - RTM",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 139,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000354",
+      "name": "Manager Workforce Management - Scheduling",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 140,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000301",
+      "name": "Marketing Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 141,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000582",
+      "name": "Marketing Project Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 142,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000527",
+      "name": "Mentor Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 143,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000111",
+      "name": "Office Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 144,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51020468",
+      "name": "Operations Project Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 145,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000675",
+      "name": "Organizational Development Analytics Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 146,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000319",
+      "name": "Organizational Development Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 147,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000679",
+      "name": "Performance Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 148,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000389",
+      "name": "Product Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 149,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51292559",
+      "name": "Program Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 150,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000408",
+      "name": "Project Management Director",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 151,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000409",
+      "name": "Project Manager I",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 152,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000410",
+      "name": "Project Manager II",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 153,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000563",
+      "name": "Proposal Operations Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 154,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000413",
+      "name": "Reporting Project Manager II",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 155,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000123",
+      "name": "Senior Agent",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 156,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000386",
+      "name": "Senior Agent SME",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 157,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51084919",
+      "name": "Senior Agent Team Lead",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 158,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000553",
+      "name": "Senior Agent Team Lead - Training",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 159,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000295",
+      "name": "Senior Creative Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 160,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000628",
+      "name": "Senior Database Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 161,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000414",
+      "name": "Senior Data Engineering Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 162,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000481",
+      "name": "Senior DevOps Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 163,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000520",
+      "name": "Senior Director Facilities Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 164,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000518",
+      "name": "Senior Director Workforce Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 165,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000519",
+      "name": "Senior Director Workforce Management - Planning & Analytics",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 166,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000636",
+      "name": "Senior IT Program Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 167,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000399",
+      "name": "Senior IT Recruiting Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 168,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000335",
+      "name": "Senior Manager Accounting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 169,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000131",
+      "name": "Senior Manager Accounts Payable",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 170,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000132",
+      "name": "Senior Manager Accounts Receivable",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 171,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000325",
+      "name": "Senior Manager Active Learning Classroom",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 172,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000326",
+      "name": "Senior Manager Active Learning Programs",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 173,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000133",
+      "name": "Senior Manager Administration",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 174,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000134",
+      "name": "Senior Manager Billing",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 175,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000289",
+      "name": "Senior Manager Business Analysts",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 176,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000544",
+      "name": "Senior Manager - Client Services",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 177,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000327",
+      "name": "Senior Manager Coaching & Development",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 178,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000263",
+      "name": "Senior Manager Communications",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 179,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51591705",
+      "name": "Senior Manager Compensation",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 180,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000135",
+      "name": "Senior Manager Compliance",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 181,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000575",
+      "name": "Senior Manager Corporate Recruiting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 182,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000440",
+      "name": "Senior Manager Datacenter",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 183,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000439",
+      "name": "Senior Manager Data Integration",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 184,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000548",
+      "name": "Senior Manager - Deal Process Administration",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 185,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000441",
+      "name": "Senior Manager Desktop",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 186,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000592",
+      "name": "Senior Manager Digital Recruiting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 187,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000415",
+      "name": "Senior Manager Enterprise Reporting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 188,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000669",
+      "name": "Senior Manager, Events",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 189,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000273",
+      "name": "Senior Manager Facilities",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 190,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51570623",
+      "name": "Senior Manager Financial Controls",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 191,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51298907",
+      "name": "Senior Manager Financial Planning and Analysis",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 192,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51565480",
+      "name": "Senior Manager Financial Systems",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 193,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000336",
+      "name": "Senior Manager Funds Control",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 194,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51569090",
+      "name": "Senior Manager HR",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 195,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000303",
+      "name": "Senior Manager HR Benefits",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 196,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000138",
+      "name": "Senior Manager HR Information Systems",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 197,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000442",
+      "name": "Senior Manager Infrastructure",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 198,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51016517",
+      "name": "Senior Manager IT",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 199,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000270",
+      "name": "Senior Manager IT Audit and Compliance",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 200,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000647",
+      "name": "Senior Manager IT Infrastructure Operations",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 201,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000395",
+      "name": "Senior Manager Leadership Development",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 202,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000140",
+      "name": "Senior Manager Legal Operations",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 203,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000646",
+      "name": "Senior Manager NOC IT",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 204,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000370",
+      "name": "Senior Manager of Continuous Improvement",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 205,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000381",
+      "name": "Senior Manager Operations - Back Office",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 206,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000141",
+      "name": "Senior Manager Operations - Call Center",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 207,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000379",
+      "name": "Senior Manager Operations - Care",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 208,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000380",
+      "name": "Senior Manager Operations - Collection",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 209,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000143",
+      "name": "Senior Manager Operations Talent",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 210,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000145",
+      "name": "Senior Manager Payroll",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 211,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000228",
+      "name": "Senior Manager Quality - Call Center",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 212,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51527351",
+      "name": "Senior Manager Recruiting",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 213,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000639",
+      "name": "Senior Manager Security Operations",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 214,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51634168",
+      "name": "Senior Manager Shared Services",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 215,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000146",
+      "name": "Senior Manager Site Controller",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 216,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000443",
+      "name": "Senior Manager Storage Support",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 217,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51128247",
+      "name": "Senior Manager Supply Chain",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 218,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000148",
+      "name": "Senior Manager Tax Reporting and Compliance",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 219,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000444",
+      "name": "Senior Manager Telephony",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 220,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000144",
+      "name": "Senior Manager Training",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 221,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000320",
+      "name": "Senior Manager Training and Quality",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 222,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000564",
+      "name": "Senior Manager Treasury",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 223,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000445",
+      "name": "Senior Manager Virtualization",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 224,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000149",
+      "name": "Senior Manager Workforce Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 225,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000349",
+      "name": "Senior Manager Workforce Management - Planning",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 226,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000350",
+      "name": "Senior Manager Workforce Management - Reporting & Analytics",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 227,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000241",
+      "name": "Senior Marketing Project Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 228,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51524356",
+      "name": "Senior Program Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 229,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000411",
+      "name": "Senior Project Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 230,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000523",
+      "name": "Senior Social Media Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 231,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000579",
+      "name": "Senior Technical Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 232,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000265",
+      "name": "Senior Training Manager WAH Support and Optimization",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 233,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51004737",
+      "name": "Senior Treasury Project Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 234,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000401",
+      "name": "Senior UX Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 235,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000231",
+      "name": "Senior Vice President Account Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 236,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000668",
+      "name": "Social Media and Reputation Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 237,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000572",
+      "name": "Sourcing Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 238,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000464",
+      "name": "Storage Support Engineer II",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 239,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51152383",
+      "name": "Strategist Employee Engagement",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 240,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000177",
+      "name": "Supervisor Workforce Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 241,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000373",
+      "name": "Supervisor Workforce Management - Dialer",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 242,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000360",
+      "name": "Supervisor Workforce Management - Planning",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 243,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000362",
+      "name": "Supervisor Workforce Management - Reporting & Analytics",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 244,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000359",
+      "name": "Supervisor Workforce Management - RTM",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 245,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000361",
+      "name": "Supervisor Workforce Management - Scheduling",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 246,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000672",
+      "name": "SVP, WorkForce Management & AI Optimization",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 247,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000589",
+      "name": "UX Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 248,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000310",
+      "name": "Vice president Account Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 249,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000590",
+      "name": "Vice President Employee Engagement",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 250,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000568",
+      "name": "Vice President Head of Workforce Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 251,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000567",
+      "name": "Vice President Workforce Management",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 252,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000667",
+      "name": "Video Design Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 253,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000331",
+      "name": "Virtual Support Manager",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 254,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "52000212",
+      "name": "Workforce Management Analyst I",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 255,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51004732",
+      "name": "Workforce Management Analyst II",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 256,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51004735",
+      "name": "Workforce Management Analyst III",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 257,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "51004738",
+      "name": "Workforce Management Associate",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 258,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    }
+  ],
+  "requisition_type": [
+    {
+      "code": "ATTRITION_REPLACEMENT",
+      "name": "Attrition Replacement",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 1,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "CAREER_ADVANCEMENT_REPLACEMENT",
+      "name": "Career Advancement Replacement",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 2,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "GROWTH_RAMP",
+      "name": "Growth-Ramp",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 3,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "GROWTH_URGENT",
+      "name": "Growth-Urgent",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 4,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "PRIOR_RECRUITING_DEFICIT",
+      "name": "Prior Recruiting Deficit",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 5,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    }
+  ],
+  "work_location": [
+    {
+      "code": "USCT01",
+      "name": "East Hartford",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 1,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USAZ01",
+      "name": "Tempe",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 2,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "MXDF02",
+      "name": "Mexico City 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 3,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "MEX"
+      }
+    },
+    {
+      "code": "USFL07",
+      "name": "Fort Lauderdale 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 4,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "TTSJ01",
+      "name": "Barataria",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 5,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "TTO"
+      }
+    },
+    {
+      "code": "TTCH01",
+      "name": "Chaguanas",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 6,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "TTO"
+      }
+    },
+    {
+      "code": "TTAR01",
+      "name": "Wallerfield",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 7,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "TTO"
+      }
+    },
+    {
+      "code": "PAPN01",
+      "name": "Panama City",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 8,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PAN"
+      }
+    },
+    {
+      "code": "USGA01",
+      "name": "Atlanta",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 9,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "MXDF03",
+      "name": "Mexico City 03",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 10,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "MEX"
+      }
+    },
+    {
+      "code": "HKKC01",
+      "name": "Hong Kong",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 11,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "HKG"
+      }
+    },
+    {
+      "code": "INUP01",
+      "name": "Noida",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 12,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "IND"
+      }
+    },
+    {
+      "code": "INUP02",
+      "name": "Noida 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 13,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "IND"
+      }
+    },
+    {
+      "code": "PHNC02",
+      "name": "Bacolod City",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 14,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHPM01",
+      "name": "Clark 01",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 15,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHPM02",
+      "name": "Clark 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 16,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHPM03",
+      "name": "Clark 03",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 17,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHPM48",
+      "name": "Clark 05",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 18,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHCV01",
+      "name": "Dasmarinas 01",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 19,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHCV02",
+      "name": "Dasmarinas 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 20,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHDS01",
+      "name": "Davao",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 21,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHDS10",
+      "name": "Davao 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 22,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHMM01",
+      "name": "Fairview",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 23,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHMM02",
+      "name": "Fairview 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 24,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHII01",
+      "name": "Iloilo",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 25,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHII06",
+      "name": "Iloilo 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 26,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHII07",
+      "name": "Iloilo 03",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 27,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHII10",
+      "name": "Iloilo 03B",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 28,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHII09",
+      "name": "Iloilo 04",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 29,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHLG01",
+      "name": "Santa Rosa",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 30,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "PHNC01",
+      "name": "Talisay City",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 31,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "COAN01",
+      "name": "Medellin",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 32,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "COL"
+      }
+    },
+    {
+      "code": "USOH02",
+      "name": "Richfield",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 33,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "PHMM04",
+      "name": "Fairview 04",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 34,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "USPA03",
+      "name": "Allentown",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 35,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USNY02",
+      "name": "Buffalo",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 36,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USNC01",
+      "name": "Charlotte",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 37,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USTX01",
+      "name": "Houston 01",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 38,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USMS02",
+      "name": "Meridian",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 39,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USMS03",
+      "name": "Meridian 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 40,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USIL01",
+      "name": "Naperville",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 41,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USTN04",
+      "name": "Nashville",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 42,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USTX07",
+      "name": "Plano 07",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 43,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USCO01",
+      "name": "Pueblo",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 44,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "CAON02",
+      "name": "Toronto 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 45,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "CAN"
+      }
+    },
+    {
+      "code": "PLMZ01",
+      "name": "Warsaw",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 46,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "POL"
+      }
+    },
+    {
+      "code": "EGCA01",
+      "name": "Cairo",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 48,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "EGY"
+      }
+    },
+    {
+      "code": "CAQC01",
+      "name": "Montreal",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 49,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "CAN"
+      }
+    },
+    {
+      "code": "PHLG02",
+      "name": "Santa Rosa 02",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 50,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "PHL"
+      }
+    },
+    {
+      "code": "USNJ03",
+      "name": "Summit",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 51,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "USCA02",
+      "name": "Westlake Village",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 52,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "USA"
+      }
+    },
+    {
+      "code": "AUVI01",
+      "name": "Melbourne",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 53,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null,
+        "iso_country_code": "AUS"
+      }
+    }
+  ],
+  "legal_entity": [
+    {
+      "code": "1720",
+      "name": "iQor Holdings US LLC",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 1,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "5812",
+      "name": "RMS Collect Phils. Inc.",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 2,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "2912",
+      "name": "iQor Trinidad Limited",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 3,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "7310",
+      "name": "iQor Egypt LLC",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 4,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "6210",
+      "name": "Receivable Management Services (HK) Limited",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 5,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "4810",
+      "name": "iQor Colombia S.A.S.",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 6,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "9898",
+      "name": "iQor Australia Pty Ltd",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 7,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "5511",
+      "name": "Receivable Management Services de Mexico S. de R. L. de C.V.",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 8,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "2910",
+      "name": "iQor Canada Ltd",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 9,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "1810",
+      "name": "iQor India Services Private Limited",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 10,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    },
+    {
+      "code": "1729",
+      "name": "iQor Panama Inc",
+      "metadata": {
+        "isActive": true,
+        "sortOrder": 11,
+        "sourceSystem": "User-provided list, ChatGPT conversation, 2026-05-13",
+        "createdBy": "seed:iQor_foundation_objects_v1",
+        "notes": null
+      }
+    }
+  ]
+}
