@@ -2,9 +2,11 @@ import { useState } from "react";
 import { Box, Tab, Tabs } from "@mui/material";
 import OfferLetters from "./OfferLetters";
 import SalaryCalculator from "./SalaryCalculator";
+import EmailTemplates from "./EmailTemplates";
 
 const ADMIN_TABS = [
   { id: "offer-letters", label: "Offer Letters" },
+  { id: "email-templates", label: "Email Templates" },
   { id: "salary-calculator", label: "Salary Calculator" },
 ];
 
@@ -87,7 +89,13 @@ export default function AdminPage() {
         data-testid={`admin-page__tabpanel-${activeTab}`}
         sx={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column" }}
       >
-        {activeTab === "salary-calculator" ? <SalaryCalculator /> : <OfferLetters />}
+        {activeTab === "salary-calculator" ? (
+          <SalaryCalculator />
+        ) : activeTab === "email-templates" ? (
+          <EmailTemplates />
+        ) : (
+          <OfferLetters />
+        )}
       </Box>
     </Box>
   );

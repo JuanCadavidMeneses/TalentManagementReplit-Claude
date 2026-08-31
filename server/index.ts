@@ -12,6 +12,7 @@ import { seedFoundationObjects } from "./seed/seedFoundationObjects.js";
 import { seedFoundationObjectsImport } from "./seed/seedFoundationObjectsImport.js";
 import { seedCountryFieldSchemas } from "./seed/seedCountryFieldSchemas.js";
 import { seedLetterTemplates } from "./seed/seedLetterTemplates.js";
+import { seedEmailTemplates } from "./seed/seedEmailTemplates.js";
 import { seedSalaryCalculatorConfig } from "./seed/seedSalaryCalculatorConfig.js";
 import { seedJobTitlesByCategory } from "./seed/seedJobTitlesByCategory.js";
 import { seedReferenceData } from "./seed/seedReferenceData.js";
@@ -100,6 +101,7 @@ async function main() {
       await seedJobTitlesByCategory();
       await seedCountryFieldSchemas();
       await seedLetterTemplates();
+      await seedEmailTemplates();
       await seedSalaryCalculatorConfig();
       await seedRequisitions();
       await seedAdditionalRequisitions();

@@ -5,7 +5,8 @@
       "name": "talent-app",
       "runtimeExecutable": "pnpm.cmd",
       "runtimeArgs": ["run", "dev:local"],
-      "port": 5000
+      "port": 5050,
+      "autoPort": true
     }
   ]
 }

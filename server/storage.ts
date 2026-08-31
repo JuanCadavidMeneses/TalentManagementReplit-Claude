@@ -10,6 +10,7 @@ import {
   foundationObjects,
   jobPostings,
   letterTemplates,
+  emailTemplates,
   offerApprovals,
   recruitmentRoles,
   roleUsers,
@@ -858,6 +859,62 @@ export class LetterTemplateStorage {
 
   static async forceDelete(id: string) {
     await db.delete(letterTemplates).where(eq(letterTemplates.id, id));
+  }
+}
+
+
+const activeEmailTemplates = isNull(emailTemplates.deletedAt);
+
+export class EmailTemplateStorage {
+  static async count() {
+    const [row] = await db
+      .select({ c: sql<number>`count(*)::int` })
+      .from(emailTemplates)
+      .where(activeEmailTemplates);
+    return row?.c ?? 0;
+  }
+
+  static async getAll() {
+    return await db
+      .select()
+      .from(emailTemplates)
+      .where(activeEmailTemplates)
+      .orderBy(desc(emailTemplates.updatedAt));
+  }
+
+  static async getById(id: string) {
+    const result = await db
+      .select()
+      .from(emailTemplates)
+      .where(and(eq(emailTemplates.id, id), activeEmailTemplates));
+    return result[0];
+  }
+
+  static async create(template: any) {
+    const result = await db.insert(emailTemplates).values(template).returning();
+    return result[0];
+  }
+
+  static async update(id: string, updates: any) {
+    const result = await db
+      .update(emailTemplates)
+      .set({ ...updates, updatedAt: new Date() })
+      .where(and(eq(emailTemplates.id, id), activeEmailTemplates))
+      .returning();
+    return result[0];
+  }
+
+  static async delete(id: string) {
+    const result = await db
+      .update(emailTemplates)
+      .set({ deletedAt: new Date() })
+      .where(and(eq(emailTemplates.id, id), activeEmailTemplates))
+      .returning();
+    return result[0];
+  }
+
+  static async forceDelete(id: string) {
+    await db.delete(emailTemplates).where(eq(emailTemplates.id, id));
   }
 }
 

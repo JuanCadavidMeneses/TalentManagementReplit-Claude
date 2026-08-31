@@ -474,6 +474,36 @@ export const letterTemplates = pgTable(
 export type LetterTemplateDB = typeof letterTemplates.$inferSelect;
 export type NewLetterTemplateDB = typeof letterTemplates.$inferInsert;
 
+export const emailTemplates = pgTable(
+  'email_templates',
+  {
+    id: text('id').primaryKey(),
+    name: text('name').notNull(),
+    event: text('event').notNull(),
+    recipient: text('recipient').notNull(),
+    // Scope: 'All' means the template applies to every GEO / work location.
+    geo: text('geo').notNull().default('All'),
+    workLocation: text('work_location').notNull().default('All'),
+    subject: text('subject').notNull().default(''),
+    content: text('content'),
+    status: text('status').notNull().default('Draft'),
+    createdAt: timestamp('created_at').notNull().defaultNow(),
+    updatedAt: timestamp('updated_at').notNull().defaultNow(),
+    deletedAt: timestamp('deleted_at'),
+  },
+  (table) => [
+    index('email_templates_event_idx').on(table.event),
+    index('email_templates_recipient_idx').on(table.recipient),
+    index('email_templates_geo_idx').on(table.geo),
+    index('email_templates_work_location_idx').on(table.workLocation),
+    index('email_templates_status_idx').on(table.status),
+    index('email_templates_deleted_at_idx').on(table.deletedAt),
+  ],
+);
+
+export type EmailTemplateDB = typeof emailTemplates.$inferSelect;
+export type NewEmailTemplateDB = typeof emailTemplates.$inferInsert;
+
 export const salaryCalculatorConfig = pgTable(
   'salary_calculator_config',
   {
